@@ -28,7 +28,7 @@ Criterios de Aceptación:
 - Al crear un nuevo producto por defecto se le asigna valor 0.
 - Se debe guardar el usuario que elimine un producto.
 
-### USER 2: ABM nueva categoría
+### USER 2: ABM categoría
 
 Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
@@ -41,7 +41,7 @@ Criterios de aceptación:
 - Si se elimina una categoría, se debe guardar la fecha y hora de eliminación.
 - Debe ser posible editar una categoría.
 
-### USER 3: ABM nueva marca
+### USER 3: ABM marca
 
 Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
 
@@ -93,7 +93,7 @@ Criterios de Aceptación:
 
 ### GESTIÓN DE SUCURSALES
 
-### USER 1: Registro de sucursales
+### USER 7: ABM sucursal
 
 Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
@@ -110,7 +110,7 @@ Criterios de Aceptación:
 
 ### **GESTIÓN DE USUARIOS**
 
-### USER 1: Registro de usuario
+### USER 8: Registro de usuario
 
 Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de pedidos.
 
@@ -125,7 +125,7 @@ Criterios de Aceptación:
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
 - Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
 
-### USER 2: Actualización de información personal
+### USER 9: Actualización de información personal
 
 Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
 
@@ -136,7 +136,7 @@ Criterios de Aceptación:
 - Los cambios deben ser guardados y actualizados en la base de datos.
 - La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
 
-### USER 3: Recuperación de contraseña
+### USER 10: Recuperación de contraseña
 
 Como cliente, quiero recuperar mi contraseña en caso de olvido para acceder nuevamente a mi cuenta.
 
@@ -147,7 +147,7 @@ Criterios de Aceptación:
 - Al hacer clic en el enlace de restablecimiento, el cliente debe ser redirigido a una página donde pueda ingresar una nueva contraseña.
 - La nueva contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
 
-### USER 4: Gestión de privacidad de usuario
+### USER 11: Gestión de privacidad de usuario
 
 Como cliente que se preocupa por su privacidad, quiero que mi sesión en la aplicación esté protegida contra posibles intentos de suplantación de identidad o secuestro de sesión, para poder utilizarla con confianza.
 
@@ -156,7 +156,7 @@ Criterios de aceptación:
 - La sesión del usuario está protegida mediante técnicas de tokens de sesión seguros
 - La sesión del usuario se cerrará cada vez que este salga de la página.
 
-### USER 5: Gestión de usuarios
+### USER 12: Gestión de usuarios
 
 Como administrador de la aplicación, quiero poder gestionar los roles de usuario y sus permisos correspondientes, para asegurar que cada usuario tenga acceso solo a las funcionalidades y datos necesarios para su trabajo.
 
@@ -167,7 +167,7 @@ Criterios de aceptación:
 - El administrador puede crear, modificar y eliminar los roles.
 - Un rol no se puede eliminar si tiene usuario utilizando el mismo.
 
-### USER 6: Gestión de actividad de usuarios
+### USER 13: Gestión de actividad de usuarios
 
 Como auditor de seguridad, quiero poder revisar un registro detallado de todas las actividades relacionadas con el inicio de sesión, para detectar y responder rápidamente a cualquier comportamiento anómalo o sospechoso.
 
@@ -176,7 +176,7 @@ Criterios de aceptación:
 - Se deberá mantener un registro detallado de todas las actividades relacionadas con el inicio de sesión (fecha y hora de inicio de sesión, fecha hora en que se recuperó una contraseña, fecha y hora de inicios de sesión fallidos)
 - Se proporcionan filtros por fecha y hora, nombre o email de usuario, actividad (inicio de sesión exitoso, inicio de sesión fallido, recuperación de contraseña)
 
-### USER 7: Gestión de historial de compras
+### USER 14: Gestión de historial de compras
 
 Como administrador quiero visualizar el historial de compras de un usuario para tener un control sobre los movimientos del negocio
 
@@ -187,7 +187,7 @@ Criterios de aceptación:
 
 ### **GESTIÓN DE PEDIDOS**
 
-### USER 1: Carrito de compras
+### USER 15: Carrito de compras
 
 Como cliente, quiero poder agregar productos a mi carrito de compras y proceder al pago para completar mi compra.
 
@@ -201,7 +201,7 @@ Criterios de Aceptación:
 - Para confirmar la compra se deberá contar con al menos un producto dentro del carrito
 - Se podrá seleccionar solo una forma de pago
 
-### USER 2: Gestión de estado de pedidos
+### USER 16: Gestión de estado de pedidos
 
 Como administrador, quiero ver y gestionar el estado de todos los pedidos para asegurarme de que se procesen correctamente.
 
@@ -212,7 +212,7 @@ Criterios de Aceptación:
 - Los cambios en el estado del pedido deben notificarse a los clientes por correo electrónico.
 - Debe existir la posibilidad de ver el historial de pedidos y detalles de cada pedido.
 
-### User 3: ABM de estados
+### User 17: ABM estado
 
 Como administrador quiero registrar, modificar o eliminar un estado de pedido para poder hacer un seguimiento del mismo.
 
@@ -227,7 +227,7 @@ Criterios de aceptación:
 
 ### **GESTIÓN DE STOCK**
 
-### USER 1: Alertas de stock
+### USER 18: Alertas de stock
 
 Como administrador, quiero recibir alertas cuando los niveles de Stock de un producto sean bajos para reabastecer a tiempo.
 
@@ -236,7 +236,7 @@ Criterios de Aceptación:
 - El sistema debe enviar alertas cuando el stock de un producto cae por debajo de un umbral definido.
 - Cuando se ingrese al stock de un producto, se debe poder visualizar un cartel con una alerta por un nivel bajo de stock.
 
-### USER 2: Registro de entradas y salidas de stock
+### USER 19: Registro de entradas y salidas de stock
 
 Como administrador, quiero registrar entradas y salidas de stock para mantener un control preciso.
 
@@ -250,7 +250,7 @@ Criterios de Aceptación:
 - Se deberá calcular y mostrar el nuevo stock del producto
 - Se debe confirmar la operación y actualizar el stock del producto en la base de datos
 
-### USER 3: Gestión de stock de variantes
+### USER 20: Gestión de stock de variantes
 
 Como administrador, quiero gestionar inventarios para productos con variantes como tamaños o colores diferentes.
 
@@ -260,7 +260,7 @@ Criterios de Aceptación:
 - Cada variante debe tener su propio nivel de inventario.
 - Las variantes deben ser visibles en la página de producto para que los clientes puedan seleccionarlas antes de agregar al carrito.
 
-### USER 4: Consultar stock de productos
+### USER 21: Consultar stock de productos
 
 Como administrador quiero visualizar el un listado de productos con su respectivo stock y nivel de reposición de los mismos (bajo, medio, alto) de un usuario para tener un mayor control de inventario.
 
@@ -271,7 +271,7 @@ Criterios de aceptación:
 
 ### **GESTIÓN DE PROMOCIONES Y DESCUENTOS**
 
-### USER 1: Registrar nueva promoción
+### USER 22: ABM promoción
 
 Como administrador, quiero crear y gestionar promociones para aumentar las ventas en períodos específicos.
 
@@ -282,7 +282,7 @@ Criterios de Aceptación:
 - Se deberá generar automáticamente un código alfanumérico asociado a la promoción
 - Las promociones deben ser aplicables automáticamente durante el período válido.
 
-### USER 2: Utilizar código promocional
+### USER 23: Utilizar código promocional
 
 Como cliente, quiero aplicar códigos promocionales en mi compra para obtener descuentos.
 
@@ -292,7 +292,7 @@ Criterios de Aceptación:
 - Los códigos válidos deben aplicar descuentos automáticamente al total del pedido.
 - Los clientes deben recibir mensajes de error claros si ingresan códigos promocionales no válidos o caducados.
 
-### USER 3: Gestionar promociones
+### USER 24: Gestionar promociones
 
 Como administrador, quiero revisar el impacto de las promociones en las ventas para evaluar su efectividad.
 
@@ -304,7 +304,7 @@ Criterios de Aceptación:
 
 ### **GESTIÓN DE PAGOS**
 
-### USER 1: Pago con tarjeta de crédito/débito
+### USER 25: Pago con tarjeta de crédito/débito
 
 Como cliente, quiero seleccionar pago con tarjeta de crédito/débito para finalizar mi pedido.
 
@@ -317,7 +317,7 @@ Criterios de Aceptación:
 - En caso de que al momento de confirmar el pedido algún producto no tenga stock, se mostrará un mensaje de error indicando que el producto no está disponible.
 - Se deberá verificar la existencia, tipo y validez de la tarjeta ingresada (VISA, Mastercard)
 
-### USER 2: Pago con efectivo o transferencia
+### USER 26: Pago con efectivo o transferencia
 
 Como cliente quiero pagar en efectivo o transferencia el monto de mi compra para confirmar mi pedido.
 
@@ -328,7 +328,7 @@ Criterios de aceptación:
 - Si se elige transferencia se deberá mostrar los datos bancarios a donde realizar la transferencia (CBU, alias, banco, nombre del titular)
 - Al confirmar el pedido exitosamente se enviará un email al cliente con los datos de su compra: productos comprados, precio unitario, precio total.
 
-### USER 3: Pago con billetera virtual
+### USER 27: Pago con billetera virtual
 
 Como cliente quiero pagar con una billetera virtual (Mercado Pago o PayPal) el monto de mi compra para confirmar mi pedido.
 
@@ -340,7 +340,7 @@ Criterios de aceptación:
 - Se deberá generar y mostrar el QR asociado a la compra para que el cliente pueda escanearlo y abonar.
 - Al confirmar el pedido exitosamente se enviará un email al cliente con los datos de su compra: productos comprados, precio unitario, precio total.
 
-### USER 4: Gestión de cobros
+### USER 28: Gestión de cobros
 
 Como administrador, quiero ver el estado de los pagos de los pedidos para asegurarme de que se han procesado correctamente.
 
@@ -350,7 +350,7 @@ Criterios de Aceptación:
 - Los estados deben incluir: "Pagado", "Pendiente", "Fallido".
 - Debe ser posible revisar detalles del pago, incluyendo método de cobro, fecha, nombre y apellido del cliente.
 
-### USER 5: Gestión de errores transaccionales
+### USER 29: Gestión de errores transaccionales
 
 Como administrador, quiero manejar transacciones fallidas o pagos rechazados para resolver problemas con los clientes.
 
@@ -360,7 +360,7 @@ Criterios de Aceptación:
 - Debe ser posible ver y gestionar transacciones fallidas en el panel de administración.
 - Los clientes deben recibir notificaciones claras sobre problemas de pago y las acciones a seguir.
 
-### USER 6: Registrar venta
+### USER 30: Registrar venta
 
 Como administrador quiero registrar una venta para tener un control de stock y de salidas de productos.
 
@@ -373,7 +373,7 @@ Criterios de Aceptación:
 
 ### **GESTIÓN DE ENVÍOS**
 
-### USER 1: Envío de pedido
+### USER 31: Envío de pedido
 
 Como cliente quiero seleccionar un método de envío para poder recibir mi pedido
 
@@ -384,7 +384,7 @@ Criterios de aceptación:
 - Deberá ser obligatorio seleccionar una sola opción de envío
 - La opción seleccionada debe reflejarse en el resumen del pedido y la confirmación del pedido.
 
-### USER 2: Retiro por sucursal
+### USER 32: Retiro por sucursal
 
 Como cliente quiero retirar mi pedido en una de las sucursales de MegaStore para poder buscar mi pedido
 
@@ -394,7 +394,7 @@ Criterios de aceptación:
 - Deberá ser obligatorio seleccionar una sola opción de retiro.
 - La opción seleccionada debe reflejarse en el resumen del pedido y la confirmación del pedido.
 
-### USER 3: Seguimiento de pedido
+### USER 33: Seguimiento de pedido
 
 Como cliente, quiero rastrear el estado de mi envío en tiempo real para saber cuándo llegará mi pedido.
 
@@ -404,7 +404,7 @@ Criterios de Aceptación:
 - Debe haber una página de seguimiento donde los clientes puedan ingresar su número de seguimiento para ver el estado actual del envío.
 - La información de seguimiento debe actualizarse en tiempo real a partir de los datos proporcionados por el servicio de mensajería.
 
-### USER 4: Integración con servicio de distribución
+### USER 34: Integración con servicio de distribución
 
 Como administrador, quiero integrar el sistema con servicios de distribución para automatizar el cálculo de costos de envío y el seguimiento.
 
@@ -416,7 +416,7 @@ Criterios de Aceptación:
 
 ### **INFORMES Y ESTADÍSTICAS**
 
-### USER 1: Generación de informes de ventas
+### USER 35: Generación de informes de ventas
 
 Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
 
@@ -426,7 +426,7 @@ Criterios de Aceptación:
 - Los informes deben incluir métricas como ventas totales, número de pedidos, y productos más vendidos.
 - Los informes deben poder visualizarse en gráficos y tablas.
 
-### USER 2: Generación de informes de clientes
+### USER 36: Generación de informes de clientes
 
 Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
 
@@ -436,7 +436,7 @@ Criterios de Aceptación:
 - Las estadísticas deben ser visualizables en gráficos para facilitar la identificación de tendencias.
 - Los datos deben ser exportables para análisis más profundos.
 
-### USER 3: Exportación de informes
+### USER 37: Exportación de informes
 
 Como administrador, quiero exportar informes en formatos comunes como PDF o Excel para compartirlos con otros equipos.
 
@@ -448,7 +448,7 @@ Criterios de Aceptación:
 
 ### SOPORTE Y ATENCIÓN AL CLIENTE
 
-### USER 1: Envío de quejas
+### USER 38: Envío de quejas
 
 Como cliente, quiero enviar consultas o quejas a través del sistema para recibir asistencia.
 
@@ -458,7 +458,7 @@ Como cliente, quiero enviar consultas o quejas a través del sistema para recibi
 - Los clientes deben poder describir su consulta o queja, y adjuntar archivos si es necesario.
 - Las consultas deben ser enviadas al equipo de soporte y el cliente debe recibir una confirmación de recepción por email.
 
-### USER 2: Estado de quejas
+### USER 39: Estado de quejas
 
 Como cliente, quiero revisar el estado de mis consultas o quejas para saber si han sido atendidas.
 
@@ -469,7 +469,7 @@ Criterios de Aceptación:
 - Los clientes deben recibir notificaciones de actualización del estado por email.
 - Se debe permitir visualizar el listado de tickets de las compras realizadas por el cliente
 
-### USER 3: Gestión de quejas
+### USER 40: Gestión de quejas
 
 Como administrador, quiero gestionar las consultas y quejas recibidas para asegurarme de que se resuelvan de manera oportuna.
 
@@ -479,5 +479,5 @@ Criterios de Aceptación:
 - Cada consulta debe mostrar detalles como la fecha de envío, descripción del problema, el estado, nombre y DNI del cliente.
 - Debe ser posible asignar consultas a miembros del equipo de soporte y actualizar el estado a medida que se resuelvan.
 
-> TOTAL USERS: 36
+> TOTAL USERS: 40
 >
