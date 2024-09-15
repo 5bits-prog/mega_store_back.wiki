@@ -175,19 +175,20 @@ Criterios de aceptación:
 
 ### GESTIÓN DE PEDIDOS
 
-### USER 1: Carrito de compras
+### USER 15: Carrito de compras
 
 Como cliente, quiero poder agregar productos a mi carrito de compras y proceder al pago para completar mi compra.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - Los clientes deben poder agregar productos al carrito de compras.
 - El carrito de compras debe mostrar los productos agregados, incluyendo nombre, cantidad, precio y total.
-- Debe haber una opción para revisar el carrito.
+- Debe haber una opción para revisar el carrito
 - Los clientes deben poder eliminar productos o cambiar cantidades antes de proceder al pago.
 - El cliente deberá seleccionar una forma de pago para luego confirmar la compra.
-- Para confirmar la compra se deberá contar con al menos un producto dentro del carrito.
-- Se podrá seleccionar solo una forma de pago.
+- Para confirmar la compra se deberá contar con al menos un producto dentro del carrito
+- Se podrá seleccionar solo una forma de pago
+
 
 ### **GESTIÓN DE STOCK**
 
