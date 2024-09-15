@@ -2,31 +2,33 @@
 
 ### GESTIÓN DE PRODUCTOS
 
-### USER 1 : ABM producto
+USER 1 : ABM producto
 
-Como administrador, quiero poder agregar, modificar y eliminar productos a la página, incluyendo información detallada y fotos, para mantener actualizado el inventario.
+Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
 
 Criterios de Aceptación:
 
-- El formulario de creación de productos debe permitir ingresar: nombre, descripción, precio, foto, peso.
-- El formulario de creación debe poder permitir seleccionar una categoría y una sucursal.
-- Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
-- Debe ser posible asignar variantes a cada producto.
-- Los productos deben ser listados en la página después de ser agregados y guardados.
-- Antes de eliminar, se debe mostrar una confirmación para evitar eliminaciones accidentales.
-- Los productos eliminados no deben aparecer en la página de productos para los clientes.
-- Debe ser posible eliminar productos incluso si tienen stock en cero o son discontinuados.
-- Si se agrega un nuevo producto y no se especifican las categorías serán asignadas por defecto a la categoría “varios”.
-- Se deberá especificar un stock mínimo y un stock medio y estos podrán ser editados.
-- Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
-- La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
-- No se podrá ingresar mas de una foto por producto.
-- Nombre, precio, peso y categoría serán campos obligatorios
-- Nombre deberá ser un campo alfanumérico
-- Precio y peso deberán ser campos decimales y deberán tomar valores > 0
-- Stock mínimo y medio deberán ser campos enteros y ≥ 0
-- El stock medio debe ser >stock mínimo
-- Al crear un nuevo producto por defecto se le asigna valor 0
+    El formulario de creación de productos debe permitir ingresar: nombre, descripción, precio, foto, peso.
+    El formulario de creación debe poder permitir seleccionar una categoría, una sucursal, una marca, un talle y un color.
+    Se deberá guardar automáticamente la fecha y hora de creación
+    Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
+    Los productos deben ser listados en el catálogo después de ser agregados y guardados.
+    Antes de eliminar, se debe mostrar una confirmación para evitar eliminaciones accidentales.
+    Los productos eliminados no deben aparecer en el catálogo de productos para los clientes.
+    Debe ser posible eliminar productos incluso si tienen stock.
+    Si se elimina un producto, se debe guardar la fecha y hora de eliminación y el usuario que lo realizó.
+    Se deberá especificar un stock mínimo y un stock medio y estos podrán ser editados.
+    Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
+    La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
+    No se podrá ingresar mas de una foto por producto.
+    Nombre, precio, peso y categoría serán campos obligatorios.
+    Nombre y descripción deberán ser un campo alfanumérico.
+    Precio y peso deberán ser campos decimales y deberán tomar valores > 0.
+    Stock mínimo y medio deberán ser campos enteros y ≥ 0.
+    El stock medio debe ser >stock mínimo.
+    Al crear un nuevo producto por defecto se le asigna valor 0.
+    Se debe guardar el usuario que elimine un producto.
+
 
 ### USER 2: ABM nueva categoría
 
