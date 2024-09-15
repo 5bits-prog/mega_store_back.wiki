@@ -226,7 +226,7 @@ Criterios de aceptación:
 - Se podrá filtrar por producto y por nivel de reposición.
 ### **GESTIÓN DE INFORMES**
 
-### USER 1: Generación de informes de ventas
+### USER 35: Generación de informes de ventas
 
 Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
 
@@ -236,24 +236,25 @@ Criterios de Aceptación:
 - Los informes deben incluir métricas como ventas totales, número de pedidos, y productos más vendidos.
 - Los informes deben poder visualizarse en gráficos y tablas.
 
-### USER 2: Generación de informes de clientes
+### USER 36: Generación de informes de clientes
 
 Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio del pedido, y productos favoritos.
 - Las estadísticas deben ser visualizables en gráficos para facilitar la identificación de tendencias.
 - Los datos deben ser exportables para análisis más profundos.
 
-### USER 3: Exportación de informes
+### USER 37: Exportación de informes
 
 Como administrador, quiero exportar informes en formatos comunes como PDF o Excel para compartirlos con otros equipos.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - Todos los informes deben tener una opción para ser exportados a formatos PDF o Excel.
 - Los archivos exportados deben mantener la integridad de los datos y el formato.
-- Debe ser posible programar la generación y exportación de informes.
+- Debe ser posible programar la generación y exportación de informes
+
 
 > TOTAL USERS: 15
