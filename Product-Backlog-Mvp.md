@@ -125,33 +125,37 @@ Criterios de Aceptación
 
 ### GESTIÓN DE USUARIOS
 
-### USER 1: Registro de usuario
+### USER 8: Registro de usuario
 
-Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras.
+Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de pedidos.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
-- Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, contraseña y confirmación de contraseña. Todos son campos obligatorios.
-- El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email)
+- Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, dirección de envío, número de teléfono, contraseña y confirmación de contraseña.
+- Nombre y número de teléfono deberán ser una cadena de caracteres.
+- Dirección de envío deberá ser una cadena alfanumérica
+- Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
+- El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email).
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
+- Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
 
-### USER 2: Actualización de información personal
+### USER 9: Actualización de información personal
 
 Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - Debe existir una sección de "Perfil" donde los clientes puedan ver y editar su información personal.
 - Los campos editables deben incluir: nombre, dirección de correo electrónico, dirección de envío y número de teléfono.
 - Los cambios deben ser guardados y actualizados en la base de datos.
 - La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
 
-### USER 3: Recuperación de contraseña
+### USER 10: Recuperación de contraseña
 
 Como cliente, quiero recuperar mi contraseña en caso de olvido para acceder nuevamente a mi cuenta.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - Debe haber un enlace "¿Olvidaste tu contraseña?" en la página de inicio de sesión.
 - El cliente debe poder ingresar su dirección de correo electrónico para recibir un enlace de restablecimiento.
