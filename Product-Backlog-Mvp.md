@@ -111,7 +111,7 @@ Criterios de Aceptación:
 
 ### GESTIÓN DE SUCURSALES
 
-### USER 1: ABM sucursal
+### USER 7: ABM sucursal
 
 Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
