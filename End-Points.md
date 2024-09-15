@@ -1,0 +1,5 @@
+La API de Mega Store está diseñada para proporcionar un acceso eficiente y seguro a los recursos del sistema, facilitando la interacción entre el frontend y el backend. Cada uno de los endpoints expuestos permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) sobre las entidades clave del sistema, como productos, categorías, usuarios y órdenes.
+
+El sistema sigue una arquitectura RESTful, garantizando que cada recurso pueda ser accedido a través de rutas claramente definidas, utilizando métodos HTTP estándar como GET, POST, PUT y DELETE. Los endpoints están diseñados para ser intuitivos y seguir las mejores prácticas de desarrollo de APIs, asegurando una integración sencilla y eficiente con cualquier cliente o interfaz que consuma la API.
+
+A lo largo de esta sección, encontrarás una descripción detallada de cada uno de los endpoints, sus parámetros de entrada, tipos de respuesta, códigos de estado HTTP y ejemplos de uso. También se incluyen recomendaciones sobre el manejo de errores, destacando el uso de excepciones personalizadas para facilitar la identificación y resolución de problemas.
