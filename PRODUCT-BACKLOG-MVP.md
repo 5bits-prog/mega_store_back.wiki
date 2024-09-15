@@ -1,0 +1,232 @@
+**HISTORIAS INCLUIDAS EN EL MVP**
+
+### GESTIÓN DE PRODUCTOS
+
+### USER 1 : ABM producto
+
+Como administrador, quiero poder agregar, modificar y eliminar productos a la página, incluyendo información detallada y fotos, para mantener actualizado el inventario.
+
+Criterios de Aceptación:
+
+- El formulario de creación de productos debe permitir ingresar: nombre, descripción, precio, foto, peso.
+- El formulario de creación debe poder permitir seleccionar una categoría y una sucursal.
+- Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
+- Debe ser posible asignar variantes a cada producto.
+- Los productos deben ser listados en la página después de ser agregados y guardados.
+- Antes de eliminar, se debe mostrar una confirmación para evitar eliminaciones accidentales.
+- Los productos eliminados no deben aparecer en la página de productos para los clientes.
+- Debe ser posible eliminar productos incluso si tienen stock en cero o son discontinuados.
+- Si se agrega un nuevo producto y no se especifican las categorías serán asignadas por defecto a la categoría “varios”.
+- Se deberá especificar un stock mínimo y un stock medio y estos podrán ser editados.
+- Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
+- La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
+- No se podrá ingresar mas de una foto por producto.
+- Nombre, precio, peso y categoría serán campos obligatorios
+- Nombre deberá ser un campo alfanumérico
+- Precio y peso deberán ser campos decimales y deberán tomar valores > 0
+- Stock mínimo y medio deberán ser campos enteros y ≥ 0
+- El stock medio debe ser >stock mínimo
+- Al crear un nuevo producto por defecto se le asigna valor 0
+
+### USER 2: ABM nueva categoría
+
+Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
+
+Criterios de aceptación:
+
+- Se debe verificar que la categoría no se encuentre previamente registrada.
+- El nombre de categoría debe ser una cadena de caracteres.
+- No debe ser posible eliminar una categoría que se encuentre asignada a un producto.
+- Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
+- Debe ser posible editar una categoría.
+
+### USER 3: ABM nueva marca
+
+Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
+
+Criterios de aceptación:
+
+- Se debe verificar que la marca no se encuentre previamente registrada.
+- El nombre de la marca debe ser una cadena de caracteres.
+- No debe ser posible eliminar una marca que se encuentre asignada a un producto.
+- Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
+
+### USER 4: ABM talle
+
+Como administrador quiero registrar una nuevo talle de producto para poder categorizarlos.
+
+Criterios de aceptación:
+
+- Se debe verificar que el talle no se encuentre previamente registrado.
+- El talla debe ser una cadena de caracteres alfanumérico.
+- No debe ser posible eliminar un talle que se encuentre asignado a un producto existente.
+- Si algun talle es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
+- Debe ser posible editar una talle
+
+### USER 5: ABM color
+
+Como administrador quiero registrar un color de producto para poder categorizarlos.
+
+Criterios de aceptación:
+
+- Se debe verificar que el color no se encuentre previamente registrado.
+- El color debe ser una cadena alfanumérica.
+- No debe ser posible eliminar un color que se encuentre asignado a un producto existente.
+- Si algún color es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
+- Debe ser posible editar un color.
+
+### USER 6: Historial de precios
+
+Como administrador quiero tener un detalle de los cambios de precio de los productos para tener un mayor control.
+
+Criterios de Aceptación:
+
+- Se deberá poder visualizar todos los cambios de precio realizados a un producto.
+- Se deberá mostrar la fecha de modificación, el monto y el usuario que realizó el cambio.
+- Se podrá filtrar por fecha y usuario.
+- La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo)
+
+### GESTIÓN DE SUCURSALES
+
+### USER 1: Registro de sucursales
+
+Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
+
+Criterios de Aceptación
+
+- Debe existir un formulario de registro que incluya: Nombre, descripción.
+- El nombre de la sucursal debe ser único.
+- Se debe poder eliminar una sucursal a la cual no haya ningún producto asociado.
+- Se debe poder recuperar una sucursal eliminada.
+- Se debe poder modificar una sucursal.
+
+### GESTIÓN DE USUARIOS
+
+### USER 1: Registro de usuario
+
+Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras.
+
+Criterios de Aceptación
+
+- Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, contraseña y confirmación de contraseña. Todos son campos obligatorios.
+- El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email)
+- Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
+- Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
+
+### USER 2: Actualización de información personal
+
+Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
+
+Criterios de Aceptación
+
+- Debe existir una sección de "Perfil" donde los clientes puedan ver y editar su información personal.
+- Los campos editables deben incluir: nombre, dirección de correo electrónico, dirección de envío y número de teléfono.
+- Los cambios deben ser guardados y actualizados en la base de datos.
+- La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
+
+### USER 3: Recuperación de contraseña
+
+Como cliente, quiero recuperar mi contraseña en caso de olvido para acceder nuevamente a mi cuenta.
+
+Criterios de Aceptación
+
+- Debe haber un enlace "¿Olvidaste tu contraseña?" en la página de inicio de sesión.
+- El cliente debe poder ingresar su dirección de correo electrónico para recibir un enlace de restablecimiento.
+- Al hacer clic en el enlace de restablecimiento, el cliente debe ser redirigido a una página donde pueda ingresar una nueva contraseña.
+- La nueva contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
+
+### USER 4: Gestión de usuarios
+
+Como administrador de la aplicación, quiero poder gestionar los roles de usuario y sus permisos correspondientes, para asegurar que cada usuario tenga acceso solo a las funcionalidades y datos necesarios para su trabajo.
+
+Criterios de aceptación
+
+- El administrador puede asignar roles a los usuarios y modificar los permisos asociados a cada rol.
+- Los cambios en los roles y permisos se reflejan correctamente en el sistema y afectan al acceso de los usuarios a las diferentes funcionalidades.
+- El administrador puede crear, modificar y eliminar los roles.
+- Un rol no se puede eliminar si tiene usuario utilizando el mismo.
+
+### GESTIÓN DE PEDIDOS
+
+### USER 1: Carrito de compras
+
+Como cliente, quiero poder agregar productos a mi carrito de compras y proceder al pago para completar mi compra.
+
+Criterios de Aceptación
+
+- Los clientes deben poder agregar productos al carrito de compras.
+- El carrito de compras debe mostrar los productos agregados, incluyendo nombre, cantidad, precio y total.
+- Debe haber una opción para revisar el carrito.
+- Los clientes deben poder eliminar productos o cambiar cantidades antes de proceder al pago.
+- El cliente deberá seleccionar una forma de pago para luego confirmar la compra.
+- Para confirmar la compra se deberá contar con al menos un producto dentro del carrito.
+- Se podrá seleccionar solo una forma de pago.
+
+### **GESTIÓN DE STOCK**
+
+### USER 1: Alertas de stock
+
+Como administrador, quiero recibir alertas cuando los niveles de Stock de un producto sean bajos para reabastecer a tiempo.
+
+Criterios de Aceptación
+
+- El sistema debe enviar alertas cuando el stock de un producto cae por debajo de un umbral definido.
+- Las alertas deben poder ser enviadas por correo electrónico y/o notificadas en el panel de administración.
+- Debe ser posible definir y ajustar el umbral de stock bajo para cada producto.
+
+### USER 2: Registro de entradas y salidas de stock
+
+Como administrador, quiero registrar entradas y salidas de stock para mantener un control preciso.
+
+Criterios de Aceptación
+
+- Se deberá ingresar el ID o nombre del producto.
+- Se deberá seleccionar un producto y la opción modificar stock.
+- Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una).
+- Debe haber un formulario con los campos: Cantidad a ingresar o egresar, razón del ajuste.
+- Se deberá guardar la fecha y hora de modificación del stock de forma automática.
+- Se deberá calcular y mostrar el nuevo stock del producto.
+- Se debe confirmar la operación y actualizar el stock del producto en la base de datos.
+
+### USER 4: Consultar stock de productos
+
+Como administrador quiero visualizar el un listado de productos con su respectivo stock y nivel de reposición de los mismos (bajo, medio, alto) de un usuario para tener un mayor control de inventario.
+
+Criterios de aceptación:
+
+- Se deberá listar todos los productos junto con su stock actual y su nivel de reposición
+- Se podrá filtrar por producto y por nivel de reposición.
+
+### **GESTIÓN DE INFORMES**
+
+### USER 1: Generación de informes de ventas
+
+Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
+
+Criterios de Aceptación:
+
+- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual).
+- Los informes deben incluir métricas como ventas totales, número de pedidos, y productos más vendidos.
+- Los informes deben poder visualizarse en gráficos y tablas.
+
+### USER 2: Generación de informes de clientes
+
+Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
+
+Criterios de Aceptación
+
+- Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio del pedido, y productos favoritos.
+- Las estadísticas deben ser visualizables en gráficos para facilitar la identificación de tendencias.
+- Los datos deben ser exportables para análisis más profundos.
+
+### USER 3: Exportación de informes
+
+Como administrador, quiero exportar informes en formatos comunes como PDF o Excel para compartirlos con otros equipos.
+
+Criterios de Aceptación
+
+- Todos los informes deben tener una opción para ser exportados a formatos PDF o Excel.
+- Los archivos exportados deben mantener la integridad de los datos y el formato.
+- Debe ser posible programar la generación y exportación de informes.
+
+> TOTAL USERS: 15
