@@ -215,7 +215,8 @@ Criterios de Aceptación:
 - Se deberá calcular y mostrar el nuevo stock del producto
 - Se debe confirmar la operación y actualizar el stock del producto en la base de datos
 
-### USER 4: Consultar stock de productos
+
+### USER 21: Consultar stock de productos
 
 Como administrador quiero visualizar el un listado de productos con su respectivo stock y nivel de reposición de los mismos (bajo, medio, alto) de un usuario para tener un mayor control de inventario.
 
@@ -223,7 +224,6 @@ Criterios de aceptación:
 
 - Se deberá listar todos los productos junto con su stock actual y su nivel de reposición
 - Se podrá filtrar por producto y por nivel de reposición.
-
 ### **GESTIÓN DE INFORMES**
 
 ### USER 1: Generación de informes de ventas
