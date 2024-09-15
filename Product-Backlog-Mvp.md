@@ -162,11 +162,11 @@ Criterios de Aceptación:
 - Al hacer clic en el enlace de restablecimiento, el cliente debe ser redirigido a una página donde pueda ingresar una nueva contraseña.
 - La nueva contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
 
-### USER 4: Gestión de usuarios
+### USER 12: Gestión de usuarios
 
 Como administrador de la aplicación, quiero poder gestionar los roles de usuario y sus permisos correspondientes, para asegurar que cada usuario tenga acceso solo a las funcionalidades y datos necesarios para su trabajo.
 
-Criterios de aceptación
+Criterios de aceptación:
 
 - El administrador puede asignar roles a los usuarios y modificar los permisos asociados a cada rol.
 - Los cambios en los roles y permisos se reflejan correctamente en el sistema y afectan al acceso de los usuarios a las diferentes funcionalidades.
