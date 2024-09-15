@@ -40,7 +40,7 @@ Criterios de aceptación:
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 - Debe ser posible editar una categoría.
 
-### USER 3: ABM nueva marca
+### USER 3: ABM marca
 
 Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
 
@@ -88,7 +88,7 @@ Criterios de Aceptación:
 
 ### GESTIÓN DE SUCURSALES
 
-### USER 1: Registro de sucursales
+### USER 1: ABM sucursal
 
 Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
