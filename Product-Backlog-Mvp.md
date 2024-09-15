@@ -1,4 +1,4 @@
-**HISTORIAS INCLUIDAS EN EL MVP**
+                                                    ****HISTORIAS INCLUIDAS EN EL MVP****
 
 ### GESTIÓN DE PRODUCTOS
 ### USER 1 : ABM producto
@@ -236,4 +236,4 @@ Criterios de Aceptación:
 - Debe ser posible programar la generación y exportación de informes
 
 
-> TOTAL USERS: 15
+> TOTAL USERS: 18
