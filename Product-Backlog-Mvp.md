@@ -51,7 +51,7 @@ Criterios de Aceptación:
     
 
 
-### USER 2: ABM nueva categoría
+### USER 2: ABM categoría
 
 Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
