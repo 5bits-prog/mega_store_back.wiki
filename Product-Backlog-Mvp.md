@@ -8,7 +8,9 @@ Como administrador, quiero poder agregar, modificar y eliminar productos al cat�
 
 Criterios de Aceptación:
 -El formulario de creación de productos debe permitir ingresar: nombre, descripción, precio, foto, peso.
+
 -El formulario de creación debe poder permitir seleccionar una categoría, una sucursal, una marca, un talle y un color.
+
 -Se deberá guardar automáticamente la fecha y hora de creación
 -Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
 -Los productos deben ser listados en el catálogo después de ser agregados y guardados.
