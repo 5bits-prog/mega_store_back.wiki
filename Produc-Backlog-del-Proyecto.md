@@ -1,3 +1,6 @@
+**HISTORIAS DE USUARIO**
+
+### **GESTIÓN DE PRODUCTOS**
 ### USER 1 : ABM producto
 
 Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
