@@ -1,4 +1,3 @@
-# Documentacion de Excluciones
 **HISTORIAS NO INCLUIDAS EN EL MVP:**
 
 ### GESTIÓN DE USUARIOS
