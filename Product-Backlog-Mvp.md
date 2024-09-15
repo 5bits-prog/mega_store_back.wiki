@@ -192,29 +192,28 @@ Criterios de Aceptación:
 
 ### **GESTIÓN DE STOCK**
 
-### USER 1: Alertas de stock
+### USER 18: Alertas de stock
 
 Como administrador, quiero recibir alertas cuando los niveles de Stock de un producto sean bajos para reabastecer a tiempo.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
 - El sistema debe enviar alertas cuando el stock de un producto cae por debajo de un umbral definido.
-- Las alertas deben poder ser enviadas por correo electrónico y/o notificadas en el panel de administración.
-- Debe ser posible definir y ajustar el umbral de stock bajo para cada producto.
+- Cuando se ingrese al stock de un producto, se debe poder visualizar un cartel con una alerta por un nivel bajo de stock.
 
-### USER 2: Registro de entradas y salidas de stock
+### USER 19: Registro de entradas y salidas de stock
 
 Como administrador, quiero registrar entradas y salidas de stock para mantener un control preciso.
 
-Criterios de Aceptación
+Criterios de Aceptación:
 
-- Se deberá ingresar el ID o nombre del producto.
-- Se deberá seleccionar un producto y la opción modificar stock.
-- Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una).
+- Se deberá ingresar el ID o nombre del producto
+- Se deberá seleccionar un producto y la opción modificar stock
+- Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una)
 - Debe haber un formulario con los campos: Cantidad a ingresar o egresar, razón del ajuste.
-- Se deberá guardar la fecha y hora de modificación del stock de forma automática.
-- Se deberá calcular y mostrar el nuevo stock del producto.
-- Se debe confirmar la operación y actualizar el stock del producto en la base de datos.
+- Se deberá guardar la fecha y hora de modificación del stock de forma automática
+- Se deberá calcular y mostrar el nuevo stock del producto
+- Se debe confirmar la operación y actualizar el stock del producto en la base de datos
 
 ### USER 4: Consultar stock de productos
 
