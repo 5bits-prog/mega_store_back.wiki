@@ -8,4 +8,3 @@
 **[End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)**
 * [Products](https://github.com/juanpid2112/mega_store/wiki/Products)
 * * [Categoria](https://github.com/juanpid2112/mega_store/wiki/Categoria)
-***
