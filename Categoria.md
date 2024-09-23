@@ -59,7 +59,8 @@ Obtiene una lista de todas las categorías disponibles.
     }
   ],
   "error": null
-} json```
+}
+```
 
 # Testing
 
