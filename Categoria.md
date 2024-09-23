@@ -1,3 +1,34 @@
+# Modelo `Categoria`
+
+El modelo `Categoria` representa una entidad de una categoría en el sistema. A continuación, se describen sus atributos y métodos.
+
+## Atributos
+
+- **`id`** (`Integer`):
+  - Clave primaria de la categoría.
+  - Se genera automáticamente con la estrategia `GenerationType.IDENTITY`.
+
+- **`nombre`** (`String`):
+  - Nombre de la categoría.
+  - Tiene una longitud mínima de 1 carácter y máxima de 100 caracteres.
+  - No puede ser nulo.
+
+- **`fechaEliminacion`** (`LocalDateTime`):
+  - Representa la fecha en la que la categoría fue eliminada (si es que lo fue).
+  - Puede ser `null` si la categoría no está eliminada.
+
+## Métodos
+
+- **`eliminar()`**:
+  - Marca la categoría como eliminada estableciendo la fecha actual en el atributo `fechaEliminacion`.
+
+- **`recuperar()`**:
+  - Recupera una categoría eliminada, estableciendo `fechaEliminacion` a `null`.
+
+- **`esEliminado()`**:
+  - Retorna `true` si la categoría ha sido eliminada (si `fechaEliminacion` no es `null`), y `false` en caso contrario.
+
+
 # Testing
 
 ## 1. POST: Crear una categoría
