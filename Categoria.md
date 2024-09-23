@@ -28,6 +28,39 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
 - **`esEliminado()`**:
   - Retorna `true` si la categoría ha sido eliminada (si `fechaEliminacion` no es `null`), y `false` en caso contrario.
 
+# Endpoints de Categoría
+
+Esta sección describe los endpoints relacionados con la gestión de categorías en la API del sistema.
+
+---
+
+## **GET** `/products/categorias`
+
+### Descripción:
+Obtiene una lista de todas las categorías disponibles.
+
+### Respuesta:
+- **Código 200**: OK.
+  - Devuelve una lista de categorías en el cuerpo de la respuesta.
+
+### Ejemplo de respuesta:
+```json
+{
+  "statusCode": 200,
+  "message": "OK",
+  "data": [
+    {
+      "id": 1,
+      "nombre": "Electrónica"
+    },
+    {
+      "id": 2,
+      "nombre": "Ropa"
+    }
+  ],
+  "error": null
+}```
+
 
 # Testing
 
