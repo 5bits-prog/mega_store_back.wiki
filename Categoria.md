@@ -17,50 +17,82 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - Representa la fecha en la que la categoría fue eliminada (si es que lo fue).
   - Puede ser `null` si la categoría no está eliminada.
 
-## Métodos
+---
 
-- **`eliminar()`**:
-  - Marca la categoría como eliminada estableciendo la fecha actual en el atributo `fechaEliminacion`.
+# Documentación de Endpoints de Categoría
 
-- **`recuperar()`**:
-  - Recupera una categoría eliminada, estableciendo `fechaEliminacion` a `null`.
+## 1. Crear una Categoría
 
-- **`esEliminado()`**:
-  - Retorna `true` si la categoría ha sido eliminada (si `fechaEliminacion` no es `null`), y `false` en caso contrario.
-
-# Endpoints de Categoría
-
-Esta sección describe los endpoints relacionados con la gestión de categorías en la API del sistema.
+- **Endpoint:** `POST /products/categoria`
+- **Descripción:** Crea una nueva categoría en el sistema.
+- **Cuerpo de la Solicitud:**
+  - `nombre`: string (obligatorio, máximo 100 caracteres)
+- **Respuestas:**
+  - **201 Created**: Categoría creada exitosamente.
+  - **400 Bad Request**: 
+    - No se envió un nombre para la categoría.
+    - El nombre contiene caracteres no permitidos.
+    - Ya existe una categoría con este nombre.
+  - **400 Error inesperado**: Error en el servicio.
 
 ---
 
-## **GET** `/products/categorias`
+## 2. Actualizar una Categoría
 
-### Descripción:
-Obtiene una lista de todas las categorías disponibles.
+- **Endpoint:** `PUT /products/categoria`
+- **Descripción:** Actualiza una categoría existente en el sistema.
+- **Cuerpo de la Solicitud:**
+  - `id`: integer (obligatorio)
+  - `nombre`: string (obligatorio, máximo 100 caracteres)
+- **Respuestas:**
+  - **201 Created**: Categoría actualizada exitosamente.
+  - **404 Not Found**: El ID no corresponde a ninguna categoría.
+  - **400 Bad Request**: 
+    - La categoría no se puede modificar porque está eliminada.
+    - La categoría debe tener un nombre.
+    - El nombre contiene caracteres no permitidos.
+    - Ya existe una categoría con este nombre.
+  - **400 Error inesperado**: Error en el servicio.
 
-### Respuesta:
-- **Código 200**: OK.
-  - Devuelve una lista de categorías en el cuerpo de la respuesta.
+---
 
-### Ejemplo de respuesta:
-```json
-{
-  "statusCode": 200,
-  "message": "OK",
-  "data": [
-    {
-      "id": 1,
-      "nombre": "Electrónica"
-    },
-    {
-      "id": 2,
-      "nombre": "Ropa"
-    }
-  ],
-  "error": null
-}
-```
+## 3. Recuperar una Categoría Eliminada
+
+- **Endpoint:** `PUT /products/categoria/recuperar/{id}`
+- **Descripción:** Recupera una categoría que ha sido eliminada.
+- **Parámetros de Ruta:**
+  - `id`: integer (obligatorio)
+- **Respuestas:**
+  - **200 OK**: Categoría recuperada exitosamente.
+  - **400 Bad Request**: 
+    - La categoría no está eliminada.
+  - **404 Not Found**: El ID no corresponde a ninguna categoría.
+  - **400 Error inesperado**: Error en el servicio.
+
+---
+
+## 4. Obtener Todas las Categorías
+
+- **Endpoint:** `GET /products/categorias`
+- **Descripción:** Obtiene una lista de todas las categorías.
+- **Respuestas:**
+  - **200 OK**: Lista de categorías devuelta exitosamente.
+
+---
+
+## 5. Obtener Categoría por ID
+
+- **Endpoint:** `GET /products/categoria/{id}`
+- **Descripción:** Obtiene una categoría específica por su ID.
+- **Parámetros de Ruta:**
+  - `id`: integer (obligatorio)
+- **Respuestas:**
+  - **200 OK**: Categoría devuelta exitosamente.
+  - **400 Bad Request**: 
+    - No se encontró la categoría con el ID.
+    - No se puede traer un objeto que está eliminado.
+  - **400 Error inesperado**: Error en el servicio.
+
 
 # Testing
 
