@@ -19,7 +19,7 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
 
 ---
 
-# Documentación de Endpoints de Categoría
+# Endpoints
 
 ## 1. Crear una Categoría
 
