@@ -44,7 +44,7 @@ Obtiene una lista de todas las categorías disponibles.
   - Devuelve una lista de categorías en el cuerpo de la respuesta.
 
 ### Ejemplo de respuesta:
-'''json
+```json
 {
   "statusCode": 200,
   "message": "OK",
@@ -59,8 +59,7 @@ Obtiene una lista de todas las categorías disponibles.
     }
   ],
   "error": null
-}'''
-
+}```
 
 # Testing
 
