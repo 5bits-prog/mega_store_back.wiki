@@ -16,6 +16,7 @@ Criterios de Aceptación:
 - Los productos eliminados no deben aparecer en el catálogo de productos para los clientes.
 - Debe ser posible eliminar productos incluso si tienen stock.
 - Si se elimina un producto, se debe guardar la fecha y hora de eliminación y el usuario que lo realizó.
+- Si se crea un nuevo producto que ya fue eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto para evitar duplicaciones.  
 - Se deberá especificar un stock mínimo y un stock medio y estos podrán ser editados.
 - Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
 - La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
@@ -37,6 +38,7 @@ Criterios de aceptación:
 - Se debe verificar que la categoría no se encuentre previamente registrada.
 - El nombre de categoría debe ser una cadena de caracteres.
 - No debe ser posible eliminar una categoría que se encuentre asignada a un producto.
+- Si se crea una nueva categoría con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones). 
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 - Si se elimina una categoría, se debe guardar la fecha y hora de eliminación.
 - Debe ser posible editar una categoría.
@@ -51,6 +53,7 @@ Criterios de aceptación:
 - La marca debe ser una cadena de caracteres.
 - No debe ser posible eliminar una marca que se encuentre asignada a un producto.
 - Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
+- Si se crea una nueva marca con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones). 
 - Si se elimina una marca, se debe guardar la fecha y hora de eliminación.
 - Debe ser posible editar una marca.
 
@@ -63,6 +66,7 @@ Criterios de aceptación:
 - Se debe verificar que el talle no se encuentre previamente registrado.
 - El talle debe ser una cadena de caracteres alfanuméricos.
 - No debe ser posible eliminar un talle que se encuentre asignado a un producto existente.
+- Si se crea un nuevo talle con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones). 
 - Si algún talle es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
 - Si se elimina un talle, se debe guardar la fecha y hora de eliminación.
 - Debe ser posible editar un talle.
@@ -78,6 +82,7 @@ Criterios de aceptación:
 - No debe ser posible eliminar un color que se encuentre asignado a un producto existente.
 - Si algún color es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
 - Si se elimina un color, se debe guardar la fecha y hora de eliminación.
+- Si se crea un nuevo color con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones). 
 - Debe ser posible editar un color.
 
 ### USER 6: Historial de precios
@@ -106,6 +111,7 @@ Criterios de Aceptación:
 - Se debe poder eliminar una sucursal a la cual no haya ningún producto asociado.
 - Se debe poder recuperar una sucursal eliminada.
 - Se debe poder modificar una sucursal.
+- Si se crea una nueva sucursal con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones). 
 - Si se elimina una sucursal, se debe guardar la fecha y hora de eliminación.
 
 ### **GESTIÓN DE USUARIOS**
@@ -165,7 +171,7 @@ Criterios de aceptación:
 - El administrador puede asignar roles a los usuarios y modificar los permisos asociados a cada rol.
 - Los cambios en los roles y permisos se reflejan correctamente en el sistema y afectan al acceso de los usuarios a las diferentes funcionalidades.
 - El administrador puede crear, modificar y eliminar los roles.
-- Un rol no se puede eliminar si tiene usuario utilizando el mismo.
+- Un rol no se puede eliminar si tiene un usuario utilizando el mismo.
 
 ### USER 13: Gestión de actividad de usuarios
 
@@ -218,12 +224,13 @@ Como administrador quiero registrar, modificar o eliminar un estado de pedido pa
 
 Criterios de aceptación:
 
-- Se debe verificar que el estado no se encuentre previamente registrado
-- El nombre del estado debe ser una cadena de caracteres
-- Debe ser posible eliminar un estado y ocultarlo del administrador
-- Debe ser posible editar un estado
+- Se debe verificar que el estado no se encuentre previamente registrado.
+- El nombre del estado debe ser una cadena de caracteres.
+- Debe ser posible eliminar un estado y ocultarlo del administrador.
+- Debe ser posible editar un estado.
 - Un estado eliminado debe poder ser recuperado.
-- Si se elimina un estado se debe guardar la fecha y hora de eliminación
+- Si se elimina un estado se debe guardar la fecha y hora de eliminación.
+- Si se crea un nuevo estado con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones). 
 
 ### **GESTIÓN DE STOCK**
 
@@ -242,13 +249,13 @@ Como administrador, quiero registrar entradas y salidas de stock para mantener u
 
 Criterios de Aceptación:
 
-- Se deberá ingresar el ID o nombre del producto
-- Se deberá seleccionar un producto y la opción modificar stock
-- Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una)
+- Se deberá ingresar el ID o nombre del producto.
+- Se deberá seleccionar un producto y la opción modificar stock.
+- Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una).
 - Debe haber un formulario con los campos: Cantidad a ingresar o egresar, razón del ajuste.
-- Se deberá guardar la fecha y hora de modificación del stock de forma automática
-- Se deberá calcular y mostrar el nuevo stock del producto
-- Se debe confirmar la operación y actualizar el stock del producto en la base de datos
+- Se deberá guardar la fecha y hora de modificación del stock de forma automática.
+- Se deberá calcular y mostrar el nuevo stock del producto.
+- Se debe confirmar la operación y actualizar el stock del producto en la base de datos.
 
 ### USER 20: Gestión de stock de variantes
 
@@ -256,7 +263,7 @@ Como administrador, quiero gestionar inventarios para productos con variantes co
 
 Criterios de Aceptación:
 
-- Debe ser posible definir y gestionar variantes de productos (por ejemplo, talla, color).
+- Debe ser posible definir y gestionar variantes de productos (talle y color).
 - Cada variante debe tener su propio nivel de inventario.
 - Las variantes deben ser visibles en la página de producto para que los clientes puedan seleccionarlas antes de agregar al carrito.
 
@@ -266,7 +273,7 @@ Como administrador quiero visualizar el un listado de productos con su respectiv
 
 Criterios de aceptación:
 
-- Se deberá listar todos los productos junto con su stock actual y su nivel de reposición
+- Se deberá listar todos los productos junto con su stock actual y su nivel de reposición.
 - Se podrá filtrar por producto y por nivel de reposición.
 
 ### **GESTIÓN DE PROMOCIONES Y DESCUENTOS**
@@ -279,8 +286,9 @@ Criterios de Aceptación:
 
 - Debe existir una sección en el panel de administración para crear y gestionar promociones.
 - Las promociones deben incluir detalles como: tipo de descuento (porcentaje o cantidad fija), productos aplicables, y fechas de validez.
-- Se deberá generar automáticamente un código alfanumérico asociado a la promoción
+- Se deberá generar automáticamente un código alfanumérico asociado a la promoción.
 - Las promociones deben ser aplicables automáticamente durante el período válido.
+- Si se crea una nueva promoción con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones). 
 
 ### USER 23: Utilizar código promocional
 
@@ -315,7 +323,7 @@ Criterios de Aceptación:
 - Al confirmar el pedido debe registrarse el pago con la tarjeta utilizada.
 - Al confirmar el pedido exitosamente se mostrará un mensaje indicando la fecha aproximada de entrega y se enviará un email al cliente con los datos de su compra: productos comprados, precio unitario, precio total, costo del envío, dirección de entrega, fecha aproximada de entrega y los últimos 4 dígitos de la tarjeta utilizada.
 - En caso de que al momento de confirmar el pedido algún producto no tenga stock, se mostrará un mensaje de error indicando que el producto no está disponible.
-- Se deberá verificar la existencia, tipo y validez de la tarjeta ingresada (VISA, Mastercard)
+- Se deberá verificar la existencia, tipo y validez de la tarjeta ingresada (VISA, Mastercard).
 
 ### USER 26: Pago con efectivo o transferencia
 
@@ -323,9 +331,9 @@ Como cliente quiero pagar en efectivo o transferencia el monto de mi compra para
 
 Criterios de aceptación:
 
-- Se deberá seleccionar entre la opción efectivo o transferencia
-- Solo podrá ser seleccionada una única forma de pago
-- Si se elige transferencia se deberá mostrar los datos bancarios a donde realizar la transferencia (CBU, alias, banco, nombre del titular)
+- Se deberá seleccionar entre la opción efectivo o transferencia.
+- Solo podrá ser seleccionada una única forma de pago.
+- Si se elige transferencia se deberá mostrar los datos bancarios a donde realizar la transferencia (CBU, alias, banco, nombre del titular).
 - Al confirmar el pedido exitosamente se enviará un email al cliente con los datos de su compra: productos comprados, precio unitario, precio total.
 
 ### USER 27: Pago con billetera virtual
@@ -334,9 +342,9 @@ Como cliente quiero pagar con una billetera virtual (Mercado Pago o PayPal) el m
 
 Criterios de aceptación:
 
-- Se deberá seleccionar entre la opción Mercado Pago o Paypal
-- Solo podrá ser seleccionada una única forma de pago
-- Se deberá mostrar los datos de la cuenta para realizar el pago (CVU, alias, nombre del titular)
+- Se deberá seleccionar entre la opción Mercado Pago o Paypal.
+- Solo podrá ser seleccionada una única forma de pago.
+- Se deberá mostrar los datos de la cuenta para realizar el pago (CVU, alias, nombre del titular).
 - Se deberá generar y mostrar el QR asociado a la compra para que el cliente pueda escanearlo y abonar.
 - Al confirmar el pedido exitosamente se enviará un email al cliente con los datos de su compra: productos comprados, precio unitario, precio total.
 
@@ -366,9 +374,9 @@ Como administrador quiero registrar una venta para tener un control de stock y d
 
 Criterios de Aceptación:
 
-- Se debe registrar la venta de forma automática una vez que se verifique que el pago fue realizado
-- Al registrarse la venta, automaticamente tiene que modificarse el stock de todos los productos vendidos
-- Se debe registrar fecha y hora de la venta, nro de venta (generado automaticamente en serie), cliente, monto total y subtotal, dirección de envío,código postal, monto del envío, detalle de forma de pago, detalle de promociones y descuentos.
+- Se debe registrar la venta de forma automática una vez que se verifique que el pago fue realizado.
+- Al registrarse la venta, automáticamente tiene que modificarse el stock de todos los productos vendidos.
+- Se debe registrar fecha y hora de la venta, numero de venta (generado automáticamente en serie), cliente, monto total y subtotal, dirección de envío, código postal, monto del envío, detalle de forma de pago, detalle de promociones y descuentos.
 - Una vez registrada la venta esta no podrá ser eliminada ni modificada.
 
 ### **GESTIÓN DE ENVÍOS**
@@ -379,9 +387,9 @@ Como cliente quiero seleccionar un método de envío para poder recibir mi pedid
 
 Criterios de aceptación:
 
-- Se deberá ingresar el código postal de la localidad en la que se quiere recibir el pedido
+- Se deberá ingresar el código postal de la localidad en la que se quiere recibir el pedido.
 - Se deberá listar las opciones de envío correspondientes a ese código postal mostrando el centro de distribución, el valor de cada una de ellas (tomando en cuenta dos parámetros: código postal y peso), el tipo de envío (exprés, estándar, etc.) y el tiempo de demora aproximado.
-- Deberá ser obligatorio seleccionar una sola opción de envío
+- Deberá ser obligatorio seleccionar una sola opción de envío.
 - La opción seleccionada debe reflejarse en el resumen del pedido y la confirmación del pedido.
 
 ### USER 32: Retiro por sucursal
@@ -418,7 +426,7 @@ Criterios de Aceptación:
 
 ### USER 35: Generación de informes de ventas
 
-Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
+Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda.
 
 Criterios de Aceptación:
 
@@ -428,7 +436,7 @@ Criterios de Aceptación:
 
 ### USER 36: Generación de informes de clientes
 
-Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
+Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones.
 
 Criterios de Aceptación:
 
