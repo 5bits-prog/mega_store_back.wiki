@@ -16,6 +16,7 @@ Criterios de Aceptación:
 - Los productos eliminados no deben aparecer en el catálogo de productos para los clientes.
 - Debe ser posible eliminar productos incluso si tienen stock.
 - Si se elimina un producto, se debe guardar la fecha y hora de eliminación y el usuario que lo realizó.
+- Si se crea un nuevo producto que ya fue eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto para evitar duplicaciones.
 - Se deberá especificar un stock mínimo y un stock medio y estos podrán ser editados.
 - Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
 - La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
@@ -39,6 +40,7 @@ Criterios de aceptación:
 - Se debe verificar que la categoría no se encuentre previamente registrada.
 - El nombre de categoría debe ser una cadena de caracteres.
 - No debe ser posible eliminar una categoría que se encuentre asignada a un producto.
+- Si se crea una nueva categoría con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones).
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 - Debe ser posible editar una categoría.
 
@@ -52,6 +54,9 @@ Criterios de aceptación:
 - El nombre de la marca debe ser una cadena de caracteres.
 - No debe ser posible eliminar una marca que se encuentre asignada a un producto.
 - Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
+- Si se crea una nueva marca con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones).
+- Si se elimina una marca, se debe guardar la fecha y hora de eliminación.
+- Debe ser posible editar una marca.
 
 ### USER 4: ABM talle
 
@@ -62,8 +67,11 @@ Criterios de aceptación:
 - Se debe verificar que el talle no se encuentre previamente registrado.
 - El talla debe ser una cadena de caracteres alfanumérico.
 - No debe ser posible eliminar un talle que se encuentre asignado a un producto existente.
-- Si algun talle es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
-- Debe ser posible editar una talle
+- Si algún talle es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
+- Si se crea un nuevo talle con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones).
+- Si se elimina un talle, se debe guardar la fecha y hora de eliminación.
+- Debe ser posible editar una talle.
+
 
 ### USER 5: ABM color
 
@@ -75,6 +83,8 @@ Criterios de aceptación:
 - El color debe ser una cadena alfanumérica.
 - No debe ser posible eliminar un color que se encuentre asignado a un producto existente.
 - Si algún color es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
+- Si se elimina un color, se debe guardar la fecha y hora de eliminación.
+- Si se crea un nuevo color con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones).
 - Debe ser posible editar un color.
 
 ### USER 6: Historial de precios
@@ -86,7 +96,7 @@ Criterios de Aceptación:
 - Se deberá poder visualizar todos los cambios de precio realizados a un producto.
 - Se deberá mostrar la fecha de modificación, el monto y el usuario que realizó el cambio.
 - Se podrá filtrar por fecha y usuario.
-- La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo)
+- La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo).
 
 ### GESTIÓN DE SUCURSALES
 
@@ -97,10 +107,14 @@ Como administrador quiero poder registrar las distintas sucursales en la platafo
 Criterios de Aceptación
 
 - Debe existir un formulario de registro que incluya: Nombre, descripción.
+- Nombre y descripción deben ser campos de caracteres alfanuméricos.
 - El nombre de la sucursal debe ser único.
+- Nombre es un campo obligatorio.
 - Se debe poder eliminar una sucursal a la cual no haya ningún producto asociado.
 - Se debe poder recuperar una sucursal eliminada.
 - Se debe poder modificar una sucursal.
+- Si se crea una nueva sucursal con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones).
+- Si se elimina una sucursal, se debe guardar la fecha y hora de eliminación.
 
 ### GESTIÓN DE USUARIOS
 
