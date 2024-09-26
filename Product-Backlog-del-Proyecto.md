@@ -635,6 +635,11 @@ Criterios de Aceptación:
 - Los archivos exportados deben mantener la integridad de los datos y el formato.
 - Debe ser posible programar la generación y exportación de informes
 
+Esfuerzo: Bajo
+Complejidad: Medio
+Incertidumbre: Medio
+Puntos: 5
+
 ### SOPORTE Y ATENCIÓN AL CLIENTE
 
 ### USER 38: Envío de quejas
@@ -647,6 +652,11 @@ Como cliente, quiero enviar consultas o quejas a través del sistema para recibi
 - Los clientes deben poder describir su consulta o queja, y adjuntar archivos si es necesario.
 - Las consultas deben ser enviadas al equipo de soporte y el cliente debe recibir una confirmación de recepción por email.
 
+Esfuerzo: Bajo
+Complejidad: Bajo
+Incertidumbre: Bajo
+Puntos: 2
+
 ### USER 39: Estado de quejas
 
 Como cliente, quiero revisar el estado de mis consultas o quejas para saber si han sido atendidas.
@@ -658,6 +668,11 @@ Criterios de Aceptación:
 - Los clientes deben recibir notificaciones de actualización del estado por email.
 - Se debe permitir visualizar el listado de tickets de las compras realizadas por el cliente
 
+Esfuerzo: Medio
+Complejidad: Medio
+Incertidumbre: Medio
+Puntos: 5
+
 ### USER 40: Gestión de quejas
 
 Como administrador, quiero gestionar las consultas y quejas recibidas para asegurarme de que se resuelvan de manera oportuna.
@@ -667,6 +682,11 @@ Criterios de Aceptación:
 - Debe haber un panel de administración para ver y gestionar todas las consultas y quejas de los clientes.
 - Cada consulta debe mostrar detalles como la fecha de envío, descripción del problema, el estado, nombre y DNI del cliente.
 - Debe ser posible asignar consultas a miembros del equipo de soporte y actualizar el estado a medida que se resuelvan.
+
+Esfuerzo: Medio
+Complejidad: Medio
+Incertidumbre: Medio
+Puntos: 8
 
 > TOTAL USERS: 40
 >
