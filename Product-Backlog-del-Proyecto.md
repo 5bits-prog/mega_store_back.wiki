@@ -509,10 +509,10 @@ Criterios de Aceptación:
 - Debe ser posible ver y gestionar transacciones fallidas en el panel de administración.
 - Los clientes deben recibir notificaciones claras sobre problemas de pago y las acciones a seguir.
 
-Esfuerzo: Alto
-Complejidad: Alto
-Incertidumbre: Medio
-Puntos: 13
+Esfuerzo: Medio
+Complejidad: Medio
+Incertidumbre: Baja
+Puntos: 3
 
 ### USER 30: Registrar venta
 
@@ -524,6 +524,11 @@ Criterios de Aceptación:
 - Al registrarse la venta, automáticamente tiene que modificarse el stock de todos los productos vendidos.
 - Se debe registrar fecha y hora de la venta, numero de venta (generado automáticamente en serie), cliente, monto total y subtotal, dirección de envío, código postal, monto del envío, detalle de forma de pago, detalle de promociones y descuentos.
 - Una vez registrada la venta esta no podrá ser eliminada ni modificada.
+
+Esfuerzo: Alto
+Complejidad: Media
+Incertidumbre: Bajo
+Puntos: 5
 
 ### **GESTIÓN DE ENVÍOS**
 
@@ -538,6 +543,11 @@ Criterios de aceptación:
 - Deberá ser obligatorio seleccionar una sola opción de envío.
 - La opción seleccionada debe reflejarse en el resumen del pedido y la confirmación del pedido.
 
+Esfuerzo: Alto
+Complejidad: Alto
+Incertidumbre: Medio
+Puntos: 13
+
 ### USER 32: Retiro por sucursal
 
 Como cliente quiero retirar mi pedido en una de las sucursales de MegaStore para poder buscar mi pedido
@@ -547,6 +557,11 @@ Criterios de aceptación:
 - Se deberán listar todas las sucursales con sus correspondientes direcciones y horarios de atención.
 - Deberá ser obligatorio seleccionar una sola opción de retiro.
 - La opción seleccionada debe reflejarse en el resumen del pedido y la confirmación del pedido.
+
+Esfuerzo: Medio
+Complejidad: Meida
+Incertidumbre: Baja
+Puntos: 5
 
 ### USER 33: Seguimiento de pedido
 
@@ -558,6 +573,11 @@ Criterios de Aceptación:
 - Debe haber una página de seguimiento donde los clientes puedan ingresar su número de seguimiento para ver el estado actual del envío.
 - La información de seguimiento debe actualizarse en tiempo real a partir de los datos proporcionados por el servicio de mensajería.
 
+Esfuerzo: Alto
+Complejidad: Medio
+Incertidumbre: Baja
+Puntos: 5
+
 ### USER 34: Integración con servicio de distribución
 
 Como administrador, quiero integrar el sistema con servicios de distribución para automatizar el cálculo de costos de envío y el seguimiento.
@@ -567,6 +587,11 @@ Criterios de Aceptación:
 - El sistema debe estar integrado con al menos un servicio de distribución para calcular costos de envío en función del peso y la dirección de entrega.
 - El cálculo del costo de envío debe ser preciso y reflejarse durante el proceso de pago.
 - La información de seguimiento debe ser generada automáticamente y enviada a los clientes.
+
+Esfuerzo: Alto
+Complejidad: Alto
+Incertidumbre: Medio
+Puntos: 13
 
 ### **INFORMES Y ESTADÍSTICAS**
 
@@ -580,6 +605,11 @@ Criterios de Aceptación:
 - Los informes deben incluir métricas como ventas totales, número de pedidos, y productos más vendidos.
 - Los informes deben poder visualizarse en gráficos y tablas.
 
+Esfuerzo: Medio
+Complejidad: Medio
+Incertidumbre: Medio
+Puntos: 8
+
 ### USER 36: Generación de informes de clientes
 
 Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones.
@@ -589,6 +619,11 @@ Criterios de Aceptación:
 - Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio del pedido, y productos favoritos.
 - Las estadísticas deben ser visualizables en gráficos para facilitar la identificación de tendencias.
 - Los datos deben ser exportables para análisis más profundos.
+
+Esfuerzo: Medio
+Complejidad: Medio
+Incertidumbre: Medio
+Puntos: 8
 
 ### USER 37: Exportación de informes
 
