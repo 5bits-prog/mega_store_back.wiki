@@ -112,21 +112,24 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 201  
   - **And** La respuesta debe contener un objeto de categoría creado  
   - **And** El mensaje de respuesta debe ser "Created."
-**Probado **
+
+**Probado**
 
 - **Scenario**: Enviar un cuerpo sin un nombre  
   - **Given** Que el cuerpo del request no contiene un nombre  
   - **When** Realizo un POST a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "No se envió un nombre para la categoría."
-**Probado (pasa) **
+
+**Probado**
 
 - **Scenario**: Enviar un nombre con caracteres no válidos  
   - **Given** Que el cuerpo del request contiene un nombre con caracteres no permitidos (comas, puntos, signos matemáticos, caracteres especiales)
   - **When** Realizo un POST a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "El nombre debe estar formado únicamente por letras y números."
-**probado (corregir)**
+
+**Probado**
 
 - **Scenario**: Enviar un nombre que ya existe y está eliminado  
   - **Given** Que el cuerpo del request contiene un nombre de una categoría eliminada  
@@ -134,14 +137,16 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 201  
   - **And** La categoría debe ser recuperada  
   - **And** El mensaje de respuesta debe ser "Created."
-****probado** (corregir que no se pone null la fecha de eliminación y cambiar el orden de las validaciones)**
+
+**Probado**
 
 - **Scenario**: Enviar un nombre que ya existe y no está eliminado  
   - **Given** Que el cuerpo del request contiene un nombre de una categoría existente no eliminada  
   - **When** Realizo un POST a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Ya existe una categoría con este nombre."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Enviar una categoría sin formato correcto en el nombre  
   - **Given** Que el cuerpo del request contiene un nombre con formato incorrecto (espacios extra)  
@@ -149,7 +154,8 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 200  
   - **And** El nombre debe ser capitalizado y corregido  
   - **And** El mensaje de respuesta debe ser "Created."
-**probado (falla)**
+
+**Probado**
 
 - **Scenario**: Error inesperado durante la creación  
   - **Given** Que el servicio de categorías falla inesperadamente  
@@ -157,12 +163,15 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Error: Error inesperado."
 
+**Probado**
+
 - **Scenario**: Enviar un argumento de tipo incorrecto  
   - **Given** Que el nombre no es del tipo correcto en el cuerpo del request  
   - **When** Realizo un POST a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "El parámetro debe ser un número entero válido."
-**probado(cambiar el mensaje)**
+
+**Probado**
 
 ---
 
@@ -182,48 +191,56 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 201  
   - **And** La respuesta debe contener un objeto de categoría actualizado  
   - **And** El mensaje de respuesta debe ser "Created."
-**probado** (pasa)
+
+**Probado**
+
 - **Scenario**: Enviar una categoría sin ID  
   - **Given** Que el cuerpo del request no contiene un ID  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 404  
   - **And** El mensaje de respuesta debe ser "El ID no corresponde a ninguna categoría."
-**probado** **(pasa)**
+
+**Probado**
 
 - **Scenario**: Enviar una categoría con ID de una categoría eliminada  
   - **Given** Que el cuerpo del request contiene un ID de una categoría eliminada  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "La categoría no se puede modificar debido a que se encuentra eliminada."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Enviar una categoría sin nombre  
   - **Given** Que el cuerpo del request contiene un ID válido pero sin nombre  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "La categoría debe tener un nombre."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Enviar un nombre con caracteres no válidos  
   - **Given** Que el cuerpo del request contiene un ID válido y un nombre con caracteres no permitidos  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "El nombre debe estar formado únicamente por letras."
-**probado (corregir)**
+  - **And** El mensaje de respuesta debe ser "El nombre debe estar formado únicamente por letras y numeros."
+
+**Probado**
 
 - **Scenario**: Enviar un nombre de una categoría que ya existe  
   - **Given** Que el cuerpo del request contiene un ID válido y un nombre de una categoría existente  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Ya existe una categoría con este nombre, no puede haber dos categorías con el mismo nombre."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Error inesperado durante la actualización  
   - **Given** Que el servicio de categorías falla inesperadamente  
   - **When** Realizo un PUT a `/products/categoria`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Error: Error inesperado."
-**probado**
+
+**Probado**
 
 ---
 
@@ -242,21 +259,24 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **When** Realizo un PUT a `/products/categoria/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 200  
   - **And** El mensaje de respuesta debe ser "OK."
-**Probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Recuperar una categoría que no está eliminada  
   - **Given** Que la categoría con el ID proporcionado no está eliminada  
   - **When** Realizo un PUT a `/products/categoria/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "La categoría ya no se encuentra eliminada, se debe enviar el ID de una categoría eliminada."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Recuperar una categoría con un ID inexistente  
   - **Given** Que no existe una categoría con el ID proporcionado  
   - **When** Realizo un PUT a `/products/categoria/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 404  
   - **And** El mensaje de respuesta debe ser "El ID no corresponde a ninguna categoría."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Error inesperado durante la recuperación  
   - **Given** Que el servicio de categorías falla inesperadamente  
@@ -264,12 +284,15 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Error: Error inesperado."
 
+**Probado**
+
 - **Scenario**: Enviar un parámetro de tipo incorrecto para el ID  
   - **Given** Que el ID proporcionado no es un entero  
   - **When** Realizo un PUT a `/products/categoria/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "El parámetro '{id}' debe ser un número entero válido."
-**probado (pasa)**
+
+**Probado**
 
 ---
 
@@ -286,7 +309,9 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 200  
   - **And** El cuerpo de la respuesta debe contener una lista de categorías  
   - **And** Cada categoría debe tener atributos válidos como "id" y "nombre."
-**probado (pasa)**
+
+**Probado**
+
 - **Scenario**: Obtener todas las categorías exitosamente  
   - **Given** Soy un cliente  
   - **And** No existe ninguna categoría
@@ -294,7 +319,8 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
   - **Then** La respuesta debe ser un código 200  
   - **And** El cuerpo de la respuesta debe contener una lista vacía 
   - **And** El cuerpo de la respuesta debe contener el mensaje "No hay categorías creadas."
-agregar
+
+**Probado**
 
 ---
 
@@ -312,7 +338,8 @@ agregar
   - **Then** La respuesta debe ser un código 200  
   - **And** El cuerpo de la respuesta debe contener la categoría con ID 1  
   - **And** La categoría debe tener un atributo válido "nombre."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Obtener categoría con ID inexistente  
   - **Given** Soy un cliente  
@@ -320,7 +347,8 @@ agregar
   - **When** Envío un GET a `/products/categoria/999`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El cuerpo de la respuesta debe contener el mensaje "No se encontró la categoría con el ID."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Obtener categoría eliminada  
   - **Given** Soy un cliente  
@@ -328,13 +356,15 @@ agregar
   - **When** Envío un GET a `/products/categoria/2`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El cuerpo de la respuesta debe contener el mensaje "No se puede traer un objeto que esté eliminado."
-**probado (pasa)**
+
+**Probado**
 
 - **Scenario**: Obtener categoría con ID inválido  
   - **Given** Soy un cliente  
   - **When** Envío un GET a `/products/categoria/abc`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El cuerpo de la respuesta debe contener el mensaje "El parámetro 'id' debe ser un número entero válido."
-**probado (pasa)**
+
+**Probado**
 
 
