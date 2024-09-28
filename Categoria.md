@@ -34,7 +34,11 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
     - El nombre contiene caracteres no permitidos.
     - Ya existe una categoría con este nombre.
   - **400 Error inesperado**: Error en el servicio.
-
+```json
+{
+  "nombre": "nombre categoria" //String
+}
+```
 ---
 
 ## 2. Actualizar una Categoría
