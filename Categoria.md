@@ -4,18 +4,18 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
 
 ## Atributos
 
-- **`id`** (`Integer`):
-  - Clave primaria de la categoría.
-  - Se genera automáticamente con la estrategia `GenerationType.IDENTITY`.
+*  **`id`** (`Integer`):
+* *  Clave primaria de la categoría.
+* *  Se genera automáticamente con la estrategia `GenerationType.IDENTITY`.
 
-- **`nombre`** (`String`):
-  - Nombre de la categoría.
-  - Tiene una longitud mínima de 1 carácter y máxima de 100 caracteres.
-  - No puede ser nulo.
+*  **`nombre`** (`String`):
+* *  Nombre de la categoría.
+* *  Tiene una longitud mínima de 1 carácter y máxima de 100 caracteres.
+* *  No puede ser nulo.
 
-- **`fechaEliminacion`** (`LocalDateTime`):
-  - Representa la fecha en la que la categoría fue eliminada (si es que lo fue).
-  - Puede ser `null` si la categoría no está eliminada.
+*  **`fechaEliminacion`** (`LocalDateTime`):
+* *  Representa la fecha en la que la categoría fue eliminada (si es que lo fue).
+* *  Puede ser `null` si la categoría no está eliminada.
 
 ---
 
@@ -23,80 +23,375 @@ El modelo `Categoria` representa una entidad de una categoría en el sistema. A 
 
 ## 1. Crear una Categoría
 
-- **Endpoint:** `POST /products/categoria`
-- **Descripción:** Crea una nueva categoría en el sistema.
-- **Cuerpo de la Solicitud:**
-  - `nombre`: string (obligatorio, máximo 100 caracteres)
-- **Respuestas:**
-  - **201 Created**: Categoría creada exitosamente.
-  - **400 Bad Request**: 
-    - No se envió un nombre para la categoría.
-    - El nombre contiene caracteres no permitidos.
-    - Ya existe una categoría con este nombre.
-  - **400 Error inesperado**: Error en el servicio.
+*  **Endpoint:** `POST /products/categoria`
+*  **Descripción:** Crea una nueva categoría en el sistema.
+*  **Cuerpo de la Solicitud:**
+* *  `nombre`: string (obligatorio, máximo 100 caracteres)
 ```json
 {
   "nombre": "nombre categoria" //String
+}
+```
+*  **Respuestas:**
+*  **201 Created**: Categoría creada exitosamente (Esto aplica tanto para cuando se crea una categoria, o cuando se quiere crear una categoria con el mismo nombre que una categoria eliminada, en ese caso lo que se hace es recuperar dicha categoria).
+```json
+{
+  "status": 201,
+  "message": "Created.",
+  "data": {
+    "id": 1,
+    "nombre": "Electrónica"
+  },
+  "error": null
+}
+```
+*  **400 Bad Request**: 
+* *  No se envió un nombre para la categoría.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "No se envió un nombre para la categoría."
+}
+```
+* *  El nombre contiene caracteres no permitidos.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "El nombre debe estar formado únicamente por letras y números."
+}
+```
+* *  Ya existe una categoría con este nombre.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "Ya existe una categoría con este nombre."
+}
+```
+*  **400 Error inesperado**: Error en el servicio.
+```json
+{
+  "status": 400,
+  "message": "Error: Error inesperado.",
+  "data": null,
+  "error": "Descripción del error inesperado"
+}
+```
+*  **400 Error de tipo de argumento**: Cuando el dto enviado no tiene el formato correspondiente.
+```json
+{
+  "status": 400,
+  "message": "Error de tipo de argumento",
+  "data": null,
+  "error": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
 ---
 
 ## 2. Actualizar una Categoría
 
-- **Endpoint:** `PUT /products/categoria`
-- **Descripción:** Actualiza una categoría existente en el sistema.
-- **Cuerpo de la Solicitud:**
-  - `id`: integer (obligatorio)
-  - `nombre`: string (obligatorio, máximo 100 caracteres)
-- **Respuestas:**
-  - **201 Created**: Categoría actualizada exitosamente.
-  - **404 Not Found**: El ID no corresponde a ninguna categoría.
-  - **400 Bad Request**: 
-    - La categoría no se puede modificar porque está eliminada.
-    - La categoría debe tener un nombre.
-    - El nombre contiene caracteres no permitidos.
-    - Ya existe una categoría con este nombre.
-  - **400 Error inesperado**: Error en el servicio.
+*  **Endpoint:** `PUT /products/categoria`
+*  **Descripción:** Actualiza una categoría existente en el sistema.
+*  **Cuerpo de la Solicitud:**
+* *  `id`: integer (obligatorio)
+* *  `nombre`: string (obligatorio, máximo 100 caracteres)
+```json
+{
+  "id": 1, //int
+  "nombre": "nombre categoria" //String
+}
+```
+*  **Respuestas:**
+*  **201 Created**: Categoría actualizada exitosamente.
+```json
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "id": 1,
+    "nombre": "Electrónica"
+  },
+  "error": null
+}
+```
+*  **404 Not Found**: El ID no corresponde a ninguna categoría.
+```json
+{
+  "status": 404,
+  "message": "Error: Not Found",
+  "data": null,
+  "error": "No se encontró la categoría con el ID."
+}
+```
+*  **400 Bad Request**: 
+* *  La categoría no se puede modificar porque está eliminada.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "No se puede modificar un objeto que está eliminado."
+}
+```
+* *  La categoría debe tener un nombre.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "La categoria debe de tener un nombre."
+}
 
+```
+* *  El nombre contiene caracteres no permitidos.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "El nombre debe estar formado únicamente por letras y números."
+}
+```
+* *  Ya existe una categoría con este nombre.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "Ya existe una categoría con este nombre."
+}
+```
+*  **400 Error inesperado**: Error en el servicio.
+```json
+{
+  "status": 400,
+  "message": "Error: Error inesperado.",
+  "data": null,
+  "error": "Descripción del error inesperado"
+}
+```
+*  **400 Error de tipo de argumento**: Cuando el dto enviado no tiene el formato correspondiente.
+```json
+{
+  "status": 400,
+  "message": "Error de tipo de argumento",
+  "data": null,
+  "error": "El parámetro 'id' debe ser un número entero válido."
+}
+```
+---
+## 3. Eliminar una Categoría 
+
+*  **Endpoint:** `DELETE /products/categoria/{id}`
+*  **Descripción:** Eliminar una categoria.
+*  **Parámetros de Ruta:**
+* *  `id`: integer (obligatorio)
+*  **Respuestas:**
+*  **200 OK**: Categoría eliminada exitosamente.
+```json
+{
+  "status": 200,
+  "message": "OK.",
+  "data": {
+    "id": 1,
+    "nombre": "Electrónica",
+    "fechaEliminacion": "2024-09-28T12:34:56" 
+  },
+  "error": null
+}
+```
+*  **400 Bad Request**: 
+* *  La categoría ya está eliminada.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "La categoría ya se encuentra eliminada, se debe enviar el id de una categoría no eliminada."
+}
+```
+* *  **404 Not Found**: El ID no corresponde a ninguna categoría.
+```json
+{
+  "status": 404,
+  "message": "Error: Not Found.",
+  "data": null,
+  "error": "El id no corresponde a ninguna categoría, se debe enviar el id de una categoría existente."
+}
+```
+*  **500 Error inesperado**: Error en el servicio.
+```json
+```
+{
+  "status": 400,
+  "message": "Error: Error inesperado.",
+  "data": null,
+  "error": "Descripción del error inesperado"
+}
+*  **400 Error de tipo de argumento**: Cuando el id enviado no es un int.
+```json
+{
+  "status": 400,
+  "message": "Error de tipo de argumento",
+  "data": null,
+  "error": "El parámetro 'id' debe ser un número entero válido."
+}
+```
+---
+## 4. Recuperar una Categoría Eliminada
+
+*  **Endpoint:** `PUT /products/categoria/recuperar/{id}`
+*  **Descripción:** Recupera una categoría que ha sido eliminada.
+*  **Parámetros de Ruta:**
+* *  `id`: integer (obligatorio)
+*  **Respuestas:**
+*  **200 OK**: Categoría recuperada exitosamente.
+```json
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "id": 1,
+    "nombre": "Electrónica"
+  },
+  "error": null
+}
+```
+*  **400 Bad Request**: 
+* *  La categoría no está eliminada.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "La categoría no está eliminada."
+}
+```
+* *  **404 Not Found**: El ID no corresponde a ninguna categoría.
+```json
+{
+  "status": 404,
+  "message": "Error: Not Found",
+  "data": null,
+  "error": "No se encontró la categoría con el ID."
+}
+```
+*  **500 Error inesperado**: Error en el servicio.
+```json
+```
+{
+  "status": 400,
+  "message": "Error: Error inesperado.",
+  "data": null,
+  "error": "Descripción del error inesperado"
+}
+*  **400 Error de tipo de argumento**: Cuando el id enviado no es un int.
+```json
+{
+  "status": 400,
+  "message": "Error de tipo de argumento",
+  "data": null,
+  "error": "El parámetro 'id' debe ser un número entero válido."
+}
+```
 ---
 
-## 3. Recuperar una Categoría Eliminada
+## 5. Obtener Todas las Categorías
 
-- **Endpoint:** `PUT /products/categoria/recuperar/{id}`
-- **Descripción:** Recupera una categoría que ha sido eliminada.
-- **Parámetros de Ruta:**
-  - `id`: integer (obligatorio)
-- **Respuestas:**
-  - **200 OK**: Categoría recuperada exitosamente.
-  - **400 Bad Request**: 
-    - La categoría no está eliminada.
-  - **404 Not Found**: El ID no corresponde a ninguna categoría.
-  - **400 Error inesperado**: Error en el servicio.
-
+*  **Endpoint:** `GET /products/categorias`
+*  **Descripción:** Obtiene una lista de todas las categorías.
+*  **Respuestas:**
+*  **200 OK**: Lista de categorías devuelta exitosamente.
+```json
+{
+  "status": 200,
+  "message": "OK",
+  "data": [
+    {
+      "id": 1,
+      "nombre": "Electrónica"
+    },
+    {
+      "id": 2,
+      "nombre": "Ropa"
+    }
+  ],
+  "error": null
+}
+```
+*  **400 Bad Request**: 
+* *  No existen categorias.
+```json
+{
+  "status": 400,
+  "message": "Bad request",
+  "data": null,
+  "error": "No hay categorías creadas."
+}
+```
 ---
 
-## 4. Obtener Todas las Categorías
+## 6. Obtener Categoría por ID
 
-- **Endpoint:** `GET /products/categorias`
-- **Descripción:** Obtiene una lista de todas las categorías.
-- **Respuestas:**
-  - **200 OK**: Lista de categorías devuelta exitosamente.
-
----
-
-## 5. Obtener Categoría por ID
-
-- **Endpoint:** `GET /products/categoria/{id}`
-- **Descripción:** Obtiene una categoría específica por su ID.
-- **Parámetros de Ruta:**
-  - `id`: integer (obligatorio)
-- **Respuestas:**
-  - **200 OK**: Categoría devuelta exitosamente.
-  - **400 Bad Request**: 
-    - No se encontró la categoría con el ID.
-    - No se puede traer un objeto que está eliminado.
-  - **400 Error inesperado**: Error en el servicio.
-
+*  **Endpoint:** `GET /products/categoria/{id}`
+*  **Descripción:** Obtiene una categoría específica por su ID.
+*  **Parámetros de Ruta:**
+**   `id`: integer (obligatorio)
+*  **Respuestas:**
+*  **200 OK**: Categoría devuelta exitosamente.
+```json
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "id": 1,
+    "nombre": "Electrónica"
+  },
+  "error": null
+}
+```
+  *  **400 Bad Request**: 
+* * No se encontró la categoría con el ID.
+```json
+{
+  "status": 404,
+  "message": "Error: Not Found",
+  "data": null,
+  "error": "No se encontró la categoría con el ID."
+}
+```
+* * No se puede traer un objeto que está eliminado.
+```json
+{
+  "status": 400,
+  "message": "Error: Bad Request.",
+  "data": null,
+  "error": "No se puede traer un objeto que esté eliminado."
+}
+```
+* **400 Error inesperado**: Error en el servicio.
+```json
+{
+  "status": 400,
+  "message": "Error: Error inesperado.",
+  "data": null,
+  "error": "Descripción del error inesperado"
+}
+```
+*  **400 Error de tipo de argumento**: Cuando el id pasado no es un int.
+```json
+{
+  "status": 400,
+  "message": "Error de tipo de argumento",
+  "data": null,
+  "error": "El parámetro 'id' debe ser un número entero válido."
+}
+```
 
 # Testing
 
