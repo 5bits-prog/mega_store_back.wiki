@@ -42,7 +42,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
     "id": 1,
     "nombre": "Azul"
   },
-  "error": null
+  "errors": null
 }
 ```
 *  **400 Bad Request**: 
@@ -52,7 +52,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "No se envió un nombre para la talle."
+  "errors": "No se envió un nombre para la talle."
 }
 ```
   *  El nombre contiene caracteres no permitidos.
@@ -61,7 +61,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "El nombre debe estar formado únicamente por letras y números."
+  "errors": "El nombre debe estar formado únicamente por letras y números."
 }
 ```
   *  Ya existe una talle con este nombre.
@@ -70,7 +70,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "Ya existe una talle con este nombre."
+  "errors": "Ya existe una talle con este nombre."
 }
 ```
 *  **400 Error inesperado**: Error en el servicio.
@@ -79,7 +79,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Error inesperado.",
   "data": null,
-  "error": "Descripción del error inesperado"
+  "errors": "Descripción del errors inesperado"
 }
 ```
 *  **400 Error de tipo de argumento**: Cuando el dto enviado no tiene el formato correspondiente.
@@ -88,7 +88,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error de tipo de argumento",
   "data": null,
-  "error": "El parámetro 'id' debe ser un número entero válido."
+  "errors": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
   * * 
@@ -116,7 +116,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
     "id": 1,
     "nombre": "Azul"
   },
-  "error": null
+  "errors": null
 }
 ```
 *  **404 Not Found**: El ID no corresponde a ninguna talle.
@@ -125,7 +125,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "error": "No se encontró la talle con el ID."
+  "errors": "No se encontró la talle con el ID."
 }
 ```
 *  **400 Bad Request**: 
@@ -135,7 +135,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "No se puede modificar un objeto que está eliminado."
+  "errors": "No se puede modificar un objeto que está eliminado."
 }
 ```
   *  La talle debe tener un nombre.
@@ -144,7 +144,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "La talle debe de tener un nombre."
+  "errors": "La talle debe de tener un nombre."
 }
 
 ```
@@ -154,7 +154,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "El nombre debe estar formado únicamente por letras y números."
+  "errors": "El nombre debe estar formado únicamente por letras y números."
 }
 ```
   *  Ya existe una talle con este nombre.
@@ -163,7 +163,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "Ya existe una talle con este nombre."
+  "errors": "Ya existe una talle con este nombre."
 }
 ```
 *  **400 Error inesperado**: Error en el servicio.
@@ -172,7 +172,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Error inesperado.",
   "data": null,
-  "error": "Descripción del error inesperado"
+  "errors": "Descripción del errors inesperado"
 }
 ```
 *  **400 Error de tipo de argumento**: Cuando el dto enviado no tiene el formato correspondiente.
@@ -181,7 +181,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error de tipo de argumento",
   "data": null,
-  "error": "El parámetro 'id' debe ser un número entero válido."
+  "errors": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
   * * 
@@ -202,7 +202,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
     "nombre": "Azul",
     "fechaEliminacion": "2024* 09* 28T12:34:56" 
   },
-  "error": null
+  "errors": null
 }
 ```
 *  **400 Bad Request**: 
@@ -212,7 +212,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "La talle ya se encuentra eliminada, se debe enviar el id de una talle no eliminada."
+  "errors": "La talle ya se encuentra eliminada, se debe enviar el id de una talle no eliminada."
 }
 ```
   *  **404 Not Found**: El ID no corresponde a ninguna talle.
@@ -221,7 +221,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 404,
   "message": "Error: Not Found.",
   "data": null,
-  "error": "El id no corresponde a ninguna talle, se debe enviar el id de una talle existente."
+  "errors": "El id no corresponde a ninguna talle, se debe enviar el id de una talle existente."
 }
 ```
 *  **500 Error inesperado**: Error en el servicio.
@@ -231,7 +231,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Error inesperado.",
   "data": null,
-  "error": "Descripción del error inesperado"
+  "errors": "Descripción del errors inesperado"
 }
 *  **400 Error de tipo de argumento**: Cuando el id enviado no es un int.
 ```json
@@ -239,7 +239,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error de tipo de argumento",
   "data": null,
-  "error": "El parámetro 'id' debe ser un número entero válido."
+  "errors": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
   * * 
@@ -259,7 +259,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
     "id": 1,
     "nombre": "Azul"
   },
-  "error": null
+  "errors": null
 }
 ```
 *  **400 Bad Request**: 
@@ -269,7 +269,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "La talle no está eliminada."
+  "errors": "La talle no está eliminada."
 }
 ```
   *  **404 Not Found**: El ID no corresponde a ninguna talle.
@@ -278,7 +278,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "error": "No se encontró la talle con el ID."
+  "errors": "No se encontró la talle con el ID."
 }
 ```
 *  **500 Error inesperado**: Error en el servicio.
@@ -288,7 +288,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Error inesperado.",
   "data": null,
-  "error": "Descripción del error inesperado"
+  "errors": "Descripción del errors inesperado"
 }
 *  **400 Error de tipo de argumento**: Cuando el id enviado no es un int.
 ```json
@@ -296,7 +296,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error de tipo de argumento",
   "data": null,
-  "error": "El parámetro 'id' debe ser un número entero válido."
+  "errors": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
   * * 
@@ -321,7 +321,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
       "nombre": "Amarillo"
     }
   ],
-  "error": null
+  "errors": null
 }
 ```
 *  **400 Bad Request**: 
@@ -331,7 +331,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Bad request",
   "data": null,
-  "error": "No hay talles creadas."
+  "errors": "No hay talles creadas."
 }
 ```
   * * 
@@ -352,7 +352,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
     "id": 1,
     "nombre": "Azul"
   },
-  "error": null
+  "errors": null
 }
 ```
   *  **400 Bad Request**: 
@@ -362,7 +362,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "error": "No se encontró la talle con el ID."
+  "errors": "No se encontró la talle con el ID."
 }
 ```
   * No se puede traer un objeto que está eliminado.
@@ -371,7 +371,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "error": "No se puede traer un objeto que esté eliminado."
+  "errors": "No se puede traer un objeto que esté eliminado."
 }
 ```
   **400 Error inesperado**: Error en el servicio.
@@ -380,7 +380,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error: Error inesperado.",
   "data": null,
-  "error": "Descripción del error inesperado"
+  "errors": "Descripción del errors inesperado"
 }
 ```
 *  **400 Error de tipo de argumento**: Cuando el id pasado no es un int.
@@ -389,7 +389,7 @@ El modelo `Talle` representa una entidad de una talle en el sistema. A continuac
   "status": 400,
   "message": "Error de tipo de argumento",
   "data": null,
-  "error": "El parámetro 'id' debe ser un número entero válido."
+  "errors": "El parámetro 'id' debe ser un número entero válido."
 }
 ```
 
