@@ -1,7 +1,10 @@
-<html><body>
-<!--StartFragment--><h3>PLAN DE COMUNICACIÓN</h3>
-<p>PROYECTO MEGASTORE</p>
-<p>FECHA DE CREACIÓN: 04/09/2024</p>
+<html><body
+<h1>PLAN DE COMUNICACIÓN</strong></h1>
+
+PROYECTO MEGASTORE
+FECHA DE CREACIÓN: 04/09/2024
+
+# **INVESTIGACIÓN**
 <h1><strong>INVESTIGACIÓN</strong></h1>
 <h2><strong>ANÁLISIS DE SLACK y DISCORD</strong></h2>
 <blockquote>
