@@ -4,7 +4,7 @@ Bienvenido a la documentación del proyecto Mega Store, un e-commerce diseñado 
 
 La documentación aquí presentada ofrece una guía detallada sobre la arquitectura del sistema, los componentes clave, el flujo de trabajo, las herramientas utilizadas, y las mejores prácticas para contribuir o extender el proyecto. Está dirigida a desarrolladores y administradores interesados en comprender, modificar o desplegar el sistema.
 
-**GRUPO: **
+**GRUPO:**
 
 * 5bits
 
