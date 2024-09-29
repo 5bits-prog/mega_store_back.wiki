@@ -56,7 +56,8 @@ tickets y respuestas</li>
 <li><strong>Sistema de Soporte y Atención al Cliente</strong>: Provee asistencia a los usuarios y resuelve sus consultas.</li>
 <li><strong>Sistema de Promociones</strong>: Maneja las ofertas y descuentos aplicables dentro de la plataforma.</li>
 </ul>
-Link al Diagrama de Contexto:  <a href="https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing"</a>
+<p>Link al Diagrama de Contexto: <a href="https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing"</a></p>
+
 <p><strong>Diagrama de contenedor</strong></p>
 <p>Este diagrama de contenedor proporciona una visión detallada de cómo se estructura internamente el sistema de <strong>Mega Store</strong>, incluyendo los principales componentes, sus funciones específicas y las interacciones entre ellos.</p>
 <p><strong>Las decisiones tecnológicas</strong> como la elección de una base de datos relacional (Postgres) o la estructura en contenedores para el Frontend y Backend son fundamentales para la operatividad del sistema. Cada contenedor tiene una función específica y se comunica con otros para lograr el funcionamiento del sistema.</p>
