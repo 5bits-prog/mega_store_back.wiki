@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><h1>**PLAN DE PROYECTO DOCUMENTACIÓN IEEE 1058.1**</h1>
+<!--StartFragment--><h1>PLAN DE PROYECTO DOCUMENTACIÓN IEEE 1058.1</h1>
 **<h1>1.0 INTRODUCCIÓN</h1>**
 **<h2>1.1 PROPÓSITO</h2>**
 <p>El propósito del proyecto es desarrollar  una plataforma de comercio electrónico que aborde las siguientes necesidades específicas:</p>
