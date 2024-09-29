@@ -8,6 +8,7 @@
 * [Plan de Comunicación](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion)
 * [Herramientas de Tracking](https://github.com/juanpid2112/mega_store/wiki/Herramientas-de-Tracking)
 * [Meetings](https://github.com/juanpid2112/mega_store/wiki/Meetings)
+* [Reporte de Revisión] (https://github.com/juampid2112/mega_store/wiki/Reporte-de-Revision)
 ***
 **ENTREGA 1**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning)
