@@ -4,11 +4,11 @@
 <h2>1.1 PROPÓSITO</h2>
 <p>El propósito del proyecto es desarrollar  una plataforma de comercio electrónico que aborde las siguientes necesidades específicas:</p>
 <ol>
-<li>**Gestión de productos**: El sistema debe permitir el registro, actualización y eliminación
+<li>Gestión de productos: El sistema debe permitir el registro, actualización y eliminación
 de productos. Esto incluye la gestión de información detallada sobre los productos como
 nombre, descripción, categorías, precios, imágenes y niveles de inventario. Además, debe
 permitir la creación de talles y colores.</li>
-<li>**Gestión de usuarios y cuenta**s: El sistema debe permitir a los clientes registrarse, iniciar
+<li>Gestión de usuarios y cuentas: El sistema debe permitir a los clientes registrarse, iniciar
 sesión y gestionar sus cuentas. Esto incluye la actualización de información personal, la
 visualización del historial de compras y la gestión de direcciones de envío. Además, debe
 incluir la capacidad de recuperación de contraseñas y la autenticación de dos factores para
@@ -211,7 +211,7 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 <h2>3.1 OBJETIVOS Y PRIORIDADES</h2>
 <h3>3.1.0 OBJETIVO GENERAL</h3>
 <p>En <strong>5 Bits</strong>, nos comprometemos a desarrollar soluciones de software web adaptadas a las necesidades específicas de nuestros clientes. A través de un enfoque ágil basado en entregas incrementales, retroalimentación constante y mejora continua, buscamos entregar valor en cada fase del proyecto, garantizando un proceso colaborativo y transparente.</p>
-**<h3>3.1.1 OBJETIVOS ESPECÍFICOS</h3>**
+<h3>3.1.1 OBJETIVOS ESPECÍFICOS</h3>
 <ol>
 <li><strong>Desarrollo y entrega incremental</strong>: Implementar las funcionalidades del sistema de manera progresiva, entregando un incremento funcional en un tiempo determinado por el equipo (menor a 1 mes). Cada incremento debe cumplir con los requisitos acordados y pasar las pruebas de calidad correspondientes antes de ser entregado al cliente.</li>
 <li><strong>Cumplimiento de requisitos funcionales</strong>: Asegurar que el software desarrollado cumpla con el 100% de los requerimientos funcionales documentados en la especificación de requisitos, tal como lo verifiquen las pruebas funcionales correspondientes.</li>
@@ -280,8 +280,168 @@ Falta de testing | Al entregar el producto, podrían surgir numerosos problemas 
 Rotura del equipamiento de los miembros | Que alguno de los miembros sufra un desperfecto técnico en su dispositivo, lo que no le permita continuar su trabajo. | Técnico | Medio | Realizar revisiones técnicas cada 3 meses a los equipos y mantenerlos actualizados. | Baja | Medio | Conseguir un dispositivo provisorio hasta que se arregle el dispositivo. Conseguir un nuevo dispositivo.
 Mal funcionamiento de internet | Que la conectividad sea lenta y mala, provocando que no se puedan realizar reuniones virtuales ni utilizar servicios web de ningún tipo necesarios para el desarrollo de las distintas funciones. | Técnico | Bajo | Contratar un buen servicio de distribución de internet. Tener varias redes disponibles. | Baja | Medio | Si el internet falla, un plan alternativo es que los miembros sigan con su trabajo desde algún lugar con buena conexión como puede ser sus casas.
 Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de energía o rotura de algún equipo. | Técnico | Medio | Realizar backups de seguridad una vez a la semana en discos externos. Realizar backups de seguridad diarios automáticos localmente. Contar con almacenamiento redundante. | Baja | Alto | Contar con un procedimiento de recuperación de datos.
+## 3.4 MECANISMOS DE MONITOREO Y CONTROL
 
+### 1. **Velocidad de los equipos**
 
+- La velocidad de desarrollo de los equipos se evaluará mediante la comparación entre el trabajo planeado y el trabajo completado en sprint. Se utilizarán métricas como las historias de usuario completadas, puntos de historia y el cumplimiento de los plazos establecidos.
+
+### 2. **Monitoreo de Estimaciones**
+
+- Se realizará un seguimiento continuo de las estimaciones de esfuerzo comparadas con el esfuerzo real empleado en cada tarea. Esto permitirá evaluar la precisión de las estimaciones iniciales y ajustar los planes según sea necesario.
+- Se utilizará la técnica de análisis de variación para detectar diferencias entre el esfuerzo planeado y el esfuerzo real.
+
+## 3.5 PLAN DEL PERSONAL
+
+### ESTRUCTURA DE LOS EQUIPOS
+
+Cada equipo de desarrollo contará con roles claramente definidos. Los equipos tendrán la siguiente composición:
+
+**Desarrolladores FrontEnd**:
+
+Responsables de realizar prototipos de interfaces gráficas y codificarlas, asegurándose de que la experiencia del usuario (UX) sea intuitiva y atractiva y que las interfaces sean funcionales y alineadas con los requisitos del cliente.
+
+**Desarrolladores Backend**:
+
+Encargados de desarrollar la lógica de la aplicación, gestionando bases de datos, servidores y la integridad de los sistemas. 
+
+**Testers**:
+
+Se encargan de realizar los tipos de pruebas necesarios para asegurar la calidad (definido en el  punto 6.0 Planificación de la calidad) del software, tanto en el frontend como en el backend. Los testers identifican defectos, garantizan la fiabilidad del sistema y colaboran con los desarrolladores para corregir errores.
+
+**Scrum Master**:
+
+Responsable de guiar al equipo, remover impedimentos y asegurar que se sigan los principios ágiles. El Scrum Master facilita la comunicación y colaboración dentro del equipo, garantiza que los procesos fluyan y se cumplan los plazos.
+
+### GESTIÓN DE LA DISPONIBILIDAD DEL PERSONAL
+
+Además de la asignación de roles, es fundamental prever y gestionar situaciones en las que la disponibilidad del personal pueda verse comprometida. A continuación, se detallan los procedimientos y acciones a seguir en tales casos:
+
+**Ausencias Temporales (Enfermedad, Licencias, etc.)**:
+
+En caso de que un miembro del equipo se ausente temporalmente, se seguirá un proceso de reasignación de tareas para garantizar la continuidad del proyecto:
+
+- Las tareas del miembro ausente serán distribuidas temporalmente entre otros miembros del equipo, teniendo en cuenta las capacidades y disponibilidad de cada uno.
+- El Scrum Master será responsable de reorganizar el flujo de trabajo para mitigar los retrasos.
+
+**Renuncia o Abandono del Proyecto**:
+
+Si un miembro abandona permanentemente el equipo, se seguirán los siguientes pasos:
+
+- El Scrum Master y el equipo de gestión identificarán qué tareas o responsabilidades quedan vacantes.
+- Se evaluará si los miembros del equipo que siguen disponibles pueden tomar la responsabilidad del miembro ausente, sin comprometer el proyecto y los plazos de entrega. Si esto no se cree posible, se abrirá un proceso de contratación para reemplazar al miembro perdido.
+- Mientras se realiza la búsqueda del reemplazo, las tareas críticas serán asignadas a otros miembros con la supervisión directa del Scrum Master para evitar cuellos de botella.
+
+**Capacitación y Transferencia de Conocimiento**:
+
+Para asegurar que los proyectos no dependan de una sola persona, se implementará un proceso continuo de transferencia de conocimientos entre los miembros del equipo:
+
+- Se promoverá la documentación de cada fase del desarrollo.
+- Se realizarán reuniones de revisión y capacitación para compartir conocimientos sobre las áreas clave del proyecto.
+- En situaciones de cambio de personal, el nuevo integrante recibirá una capacitación específica sobre el estado actual del proyecto.
+
+### ESTRATEGIAS DE MITIGACIÓN DE RIESGOS EN EL PERSONAL
+
+Para minimizar los riesgos relacionados con el personal, se tomarán las siguientes medidas:
+
+1. **Planificación de Capacidad**: Se evaluará regularmente la carga de trabajo y la capacidad del equipo para evitar sobrecargas y garantizar que haya suficiente personal disponible para cualquier contingencia.
+2. **Equipo Multifuncional**: Fomentar que los miembros del equipo se capaciten en áreas fuera de su especialización para tener más flexibilidad en la reasignación de tareas si fuese necesario.
+3. **Uso de Herramientas de Colaboración**: Implementar herramientas que faciliten la comunicación y colaboración remota (por ejemplo, Discord, Slack, Jira) para asegurar que los equipos puedan seguir trabajando aun si algún miembro no puede estar físicamente presente.
+
+### DESARROLLO PROFESIONAL Y GESTIÓN DEL TALENTO
+
+- **Programas de Capacitación Continua:** La empresa se compromete a ofrecer cursos y talleres regulares para el desarrollo de habilidades técnicas y blandas de todos los empleados, para que estos puedan fortalecer sus conocimientos en sus respectivos puestos.
+- **Rotación de equipos:** Permitir a los empleados trabajar en diferentes equipos para adquirir una visión integral y desarrollar nuevas habilidades.
+- **Equipos de proyectos transversales:** Formar equipos temporales con miembros de diferentes áreas para trabajar en proyectos específicos, promoviendo la colaboración, retroalimentación y el aprendizaje interdisciplinario.
+- **Bonos y beneficios:** Ofrecer bonos, aumentos de sueldo y otros beneficios a aquellos que completen programas de desarrollo profesional con éxito.
+- **Mentoría:** Implementar programas de mentoría para apoyar el desarrollo de las habilidades y experiencia para los empleados nuevos o de menor experiencia en áreas específicas.
+- **Evaluaciones continuas:** Se realizarán evaluaciones de manera continua para medir el desempeño de cada trabajador, basadas en criterios objetivos previamente establecidos. Esto permite analizar las habilidades y cualidades de cada empleado, e identificar áreas con potencial de desarrollo.
+
+# 4.0 ASPECTOS TÉCNICOS
+
+## 4.1 MODELO DE PROCESOS DE SOFTWARE
+
+El modelo de desarrollo del proyecto se basará en algunos principios del modelo ágil Scrum, el cual se basa en la entrega incremental de valor. Scrum fomenta la adaptabilidad y la flexibilidad en el desarrollo, permitiendo la priorización de las tareas según el valor que aportan al cliente. Las características principales del modelo que implementaremos incluyen:
+
+- **Sprint Planning**: Planificación de sprints cortos (generalmente de 1 mes), donde se seleccionan las tareas prioritarias del Product Backlog.
+- **Daily Standup**: Reuniones diarias breves para revisar el progreso del equipo e identificar impedimentos.
+- **Sprint Review**: Presentación del trabajo completado al final de cada sprint para obtener retroalimentación inmediata.
+- **Sprint Retrospective**: Revisión de lo que funcionó y lo que no funcionó durante el sprint, buscando mejoras para el próximo ciclo.
+
+Este enfoque asegura que el equipo pueda adaptarse a los cambios en los requisitos y entregar funcionalidades utilizables de manera rápida y frecuente.
+
+## 4.2 TAREAS DEL PROCESO DE SOFTWARE
+
+Las principales tareas del proceso de desarrollo de software son:
+
+1. **Recolección de Requisitos**:
+    - Análisis de las necesidades del cliente y stakeholders.
+    - Definición de user stories y requisitos funcionales y no funcionales.
+2. **Diseño del Sistema**:
+    - Creación de diagramas de arquitectura del sistema.
+    - Diseño de la base de datos y diagramas de entidad-relación.
+    - Prototipado de interfaces de usuario con herramientas como Figma o Canva.
+3. **Desarrollo Backend**:
+    - Implementación de la lógica de negocio utilizando Spring Boot.
+    - Creación y gestión de la base de datos PostgreSQL.
+    - Desarrollo de APIs RESTful para la interacción entre frontend y backend.
+4. **Desarrollo Frontend**:
+    - Creación de la interfaz de usuario en React, utilizando HTML, CSS y TypeScript.
+    - Implementación de componentes responsivos.
+    - Integración de la interfaz con las APIs backend.
+5. **Pruebas y Verificación**:
+    - Pruebas unitarias y funcionales.
+    - Pruebas de interfaz de usuario .
+6. **Despliegue y Mantenimiento**:
+    - Despliegue de la aplicación en un servidor web.
+    - Monitoreo y mantenimiento de la plataforma, aplicando mejoras y corrigiendo errores.
+
+## 4.3 PLANES DE PRODUCTO DE TRABAJO DEL PROYECTO
+
+Los productos entregables del proyecto incluyen:
+
+1. **Documentación de Requisitos**: Detalle de todas las funcionalidades y especificaciones técnicas mediante Users Stories.
+2. **Prototipos de Interfaz de Usuario**: Maquetas visuales del frontend desarrolladas en Canva.
+3. **Código Fuente**:
+    - Backend: Código de la aplicación, incluyendo controladores, modelos y servicios.
+    - Frontend: Código de la interfaz de usuario desarrollado en React.
+4. **Base de Datos**: Estructura de la base de datos con los esquemas y tablas necesarias.
+5. **Informe de Pruebas**: Resultado de las pruebas ejecutadas con detalle de errores detectados y corregidos.
+6. **Sistema de Gestión de Comercio Electrónico**: Producto final entregado y funcional.
+
+## 4.4 REQUISITOS DE HARDWARE Y SOFTWARE
+
+### Requisitos de Hardware:
+
+**Estaciones de trabajo para el equipo de desarrollo:**
+
+- Procesador: Intel Core i5 o superior.
+- Memoria RAM: 8 GB mínimo (recomendado 16 GB).
+- Almacenamiento: 256 GB SSD mínimo.
+- Pantalla: Resolución Full HD (1920x1080) o superior.
+- Conectividad: Acceso a internet estable, es decir que permita mantener reuniones virtuales de manera fluida sin interrupciones.
+
+### Requisitos de Software:
+
+- **Backend**:
+    - Lenguaje de Programación: Java 21 (JDK v21LTS).
+    - Framework: Spring Boot 2.5 o superior.
+    - Base de Datos: PostgreSQL 12 o superior.
+    - Sistema Operativo del Servidor: Linux.
+    - Entorno de desarrollo: IntelliJ IDE.
+    - Herramienta de API Testing: PostMan.
+- **Frontend**:
+    - Framework: React 17 o superior.
+    - Lenguajes: HTML5, CSS3, JavaScript (ES6+).
+    - Herramientas de Desarrollo: Vite 5 o superior.
+    - Entorno de desarrollo: Visual Studio Code.
+    - NodeJS v20 LTS.
+    - MUI: Material UI (https://mui.com/material-ui/).
+- **Otros**:
+    - Herramienta de Control de Versiones: GitHub.
+    - Servidor web: DonWeb.
+    - Herramienta de gestión: Docker.
+- **Consideraciones:**
 <h1>5.0 PLANIFICACIÓN DE LOS RECURSOS</h1>
 <h2>5.1 REQUISITOS DE RECURSOS</h2>
 <h3>Recursos Humanos:</h3>**
