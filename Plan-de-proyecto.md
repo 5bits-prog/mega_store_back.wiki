@@ -1,50 +1,50 @@
 <html><body>
-<!--StartFragment--><h1>DOCUMENTACIÓN IEEE</h1>
-<h1>1.0 INTRODUCCIÓN</h1>
-<h2>1.1 PROPÓSITO</h2>
+<!--StartFragment--><h1>**PLAN DE PROYECTO DOCUMENTACIÓN IEEE 1058.1**</h1>
+**<h1>1.0 INTRODUCCIÓN</h1>**
+**<h2>1.1 PROPÓSITO</h2>**
 <p>El propósito del proyecto es desarrollar  una plataforma de comercio electrónico que aborde las siguientes necesidades específicas:</p>
 <ol>
-<li>Gestión de productos: El sistema debe permitir el registro, actualización y eliminación
+<li>**Gestión de productos**: El sistema debe permitir el registro, actualización y eliminación
 de productos. Esto incluye la gestión de información detallada sobre los productos como
 nombre, descripción, categorías, precios, imágenes y niveles de inventario. Además, debe
 permitir la creación de talles y colores.</li>
-<li>Gestión de usuarios y cuentas: El sistema debe permitir a los clientes registrarse, iniciar
+<li>**Gestión de usuarios y cuenta**s: El sistema debe permitir a los clientes registrarse, iniciar
 sesión y gestionar sus cuentas. Esto incluye la actualización de información personal, la
 visualización del historial de compras y la gestión de direcciones de envío. Además, debe
 incluir la capacidad de recuperación de contraseñas y la autenticación de dos factores para
 mejorar la seguridad.</li>
-<li>Gestión de pedidos: El sistema debe gestionar todo el ciclo de vida de los pedidos, desde
+<li>**Gestión de pedidos: **El sistema debe gestionar todo el ciclo de vida de los pedidos, desde
 la creación del carrito de compras hasta la confirmación del pedido. Esto incluye la
 capacidad de agregar productos al carrito, seleccionar métodos de pago y envío, generar
 confirmaciones de pedido, y actualizar el estado del pedido. También debe permitir a los
 clientes realizar seguimientos y devoluciones de sus pedidos.</li>
-<li>Gestión de Stock: El sistema debe controlar el stock en tiempo real, registrando las
+<li>**Gestión de Stock:** El sistema debe controlar el stock en tiempo real, registrando las
 entradas y salidas y generando alertas cuando los niveles de inventario se encuentren por
 debajo de un umbral definido. Además, debe soportar la gestión de inventarios múltiples
 para aquellos productos que tienen diferentes variantes de talle y color.</li>
-<li>Gestión de promociones y descuentos: El sistema debe permitir la creación y gestión
+<li>**Gestión de promociones y descuentos**: El sistema debe permitir la creación y gestión
 de promociones y descuentos. Esto incluye la capacidad de aplicar descuentos basados en
 códigos promocionales, ventas temporales, descuentos por volumen, y precios especiales
 para clientes recurrentes o leales.</li>
-<li>Gestión de pagos: El sistema debe integrar múltiples métodos de pago seguros, como
+<li>**Gestión de pagos:** El sistema debe integrar múltiples métodos de pago seguros, como
 tarjetas de crédito, PayPal, transferencias bancarias, y otros servicios de pago electrónico.
 Debe proporcionar mecanismos para la verificación de pagos y el manejo de transacciones
 fallidas.</li>
-<li>Gestión de envíos: El sistema debe soportar la gestión de envíos, incluyendo la
+<li**>Gestión de envíos:** El sistema debe soportar la gestión de envíos, incluyendo la
 integración con servicios de mensajería y la capacidad de calcular costos de envío basados
 en la ubicación del cliente y el peso del paquete. Debe permitir a los clientes seleccionar
 diferentes opciones de envío y realizar el seguimiento de sus envíos en tiempo real.</li>
-<li>Informes y estadísticas: El sistema debe ofrecer la generación de informes y estadísticas
+<li>**Informes y estadísticas:** El sistema debe ofrecer la generación de informes y estadísticas
 que permitan a la dirección tomar decisiones basadas en datos. Esto incluye informes sobre
 ventas, rendimiento de productos, comportamiento de los clientes, y análisis de
 tendencias. Los informes deben ser exportables y visualizables mediante gráficos
 interactivos.</li>
-<li>Soporte y atención al cliente: El sistema debe incluir una sección de soporte al cliente
+<li>**Soporte y atención al cliente:** El sistema debe incluir una sección de soporte al cliente
 que permita gestionar consultas, quejas y devoluciones. Debe ofrecer una interfaz para la
 comunicación con el equipo de soporte, así como la posibilidad de consultar un historial de
 tickets y respuestas</li>
 </ol>
-<h2>1.2 ALCANCE</h2>
+**<h2>1.2 ALCANCE</h2>**
 <p>Se realizará una aplicación web que le permita al cliente registrarse como usuario y gestionar su cuenta para poder visualizar los productos disponibles, seleccionarlos y agregarlos a un carrito. También permitirá al administrador registrarse y gestionar usuarios y roles así como cargar y gestionar los productos con su respectivo stock, categoría, color y talle. Permitirá también visualizar reportes y estadísticas sobre las ventas realizadas en distintas sucursales y clientes registrados y exportarlos a formatos PDF y Excel.</p>
 <p>No incluye gestión de pagos y tampoco permitirá gestionar envíos, seguimiento de estado de pedidos y pagos, gestión de stock de color y talle,  promociones y descuentos, atención y soporte al cliente, manejo de transacciones (pagos fallidos y rechazados), integración con servicios de distribución.</p>
 <p><strong>Diagrama de contexto</strong></p>
@@ -56,13 +56,13 @@ tickets y respuestas</li>
 <li><strong>Sistema de Soporte y Atención al Cliente</strong>: Provee asistencia a los usuarios y resuelve sus consultas.</li>
 <li><strong>Sistema de Promociones</strong>: Maneja las ofertas y descuentos aplicables dentro de la plataforma.</li>
 </ul>
-Link al Diagrama de Contexto: https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing
+**Link al Diagrama de Contexto: **https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing
 
 <p><strong>Diagrama de contenedor</strong></p>
 <p>Este diagrama de contenedor proporciona una visión detallada de cómo se estructura internamente el sistema de <strong>Mega Store</strong>, incluyendo los principales componentes, sus funciones específicas y las interacciones entre ellos.</p>
 <p><strong>Las decisiones tecnológicas</strong> como la elección de una base de datos relacional (Postgres) o la estructura en contenedores para el Frontend y Backend son fundamentales para la operatividad del sistema. Cada contenedor tiene una función específica y se comunica con otros para lograr el funcionamiento del sistema.</p>
-Link al Diagrama de Contenedor: https://drive.google.com/file/d/17z1St_hc3Km0DxwrsLKGrfoaho2W8uTw/view?usp=drive_link
-<h2>1.3 DEFINICIONES, ACRÓNIMOS y ABREVIATURAS</h2>
+**Link al Diagrama de Contenedor: **https://drive.google.com/file/d/17z1St_hc3Km0DxwrsLKGrfoaho2W8uTw/view?usp=drive_link
+**<h2>1.3 DEFINICIONES, ACRÓNIMOS y ABREVIATURAS</h2>**
 <ul>
 <li>
 <p><strong>Aplicación web:</strong> Una aplicación web es un software cliente-servidor que permite realizar funciones determinadas en internet, como enviar mensajes, realizar compras, editar imágenes, jugar videojuegos, hacer pagos, entre otras acciones.
@@ -141,7 +141,7 @@ Fuente: Qué es el diseño UX, para qué sirve y 5 ejemplos (<a href="http://hub
 Fuente: <a href="https://concepto.de/interfaz/#ixzz8jUeUCp3d">https://concepto.de/interfaz/#ixzz8jUeUCp3d</a></p>
 </li>
 </ul>
-<h2>1.4 REFERENCIAS</h2>
+**<h2>1.4 REFERENCIAS</h2>**
 <ul>
 <li><strong>IEEE Std 1058 1998, Standard for Software Project Management Plans:</strong> Esta
 norma proporciona una guía sobre la estructura y contenido de un Plan de Gestión de Proyectos de Software (SPMP).</li>
@@ -150,19 +150,19 @@ norma proporciona una guía sobre la estructura y contenido de un Plan de Gesti�
 <li><strong>Documentación Técnica de React y Spring Boot:</strong> Guías y referencias técnicas oficiales de las tecnologías utilizadas para el frontend y backend.</li>
 <li><strong>Aplicaciones:</strong> Aplicaciones o herramientas que sirven como referencia o inspiración para el desarrollo, ya sea por su diseño, funcionalidades o flujo de trabajo: Notion.</li>
 </ul>
-<h1>2.0 ORGANIZACIÓN DEL PROYECTO</h1>
-<h2>2.1 ESTRUCTURA ORGANIZATIVA</h2>
+**<h1>2.0 ORGANIZACIÓN DEL PROYECTO</h1>**
+**<h2>2.1 ESTRUCTURA ORGANIZATIVA</h2>**
 <p>En este proyecto, el equipo se organiza bajo el marco de trabajo Scrum, donde cada miembro asume un rol específico dentro del equipo multifuncional. La estructura se compone de los siguientes roles:</p>
 <ul>
 <li><strong>Scrum Master:</strong> Responsable de guiar al equipo en la implementación del marco Scrum, asegurando que se sigan las prácticas ágiles (entregas incrementales, reuniones con el cliente, feedback constante) y eliminando cualquier impedimento que pueda afectar el progreso del equipo.</li>
 <li><strong>Product Owner:</strong> Responsable de la visión del producto, gestionando y priorizando el Product Backlog para maximizar el valor del trabajo que realiza el equipo de desarrollo.</li>
 <li><strong>Development Team:</strong> Un equipo autogestionado que se encarga de desarrollar los incrementos del producto. En este proyecto, el equipo está compuesto por desarrolladores backend, desarrolladores frontend y tester.</li>
 </ul>
-<h2>2.2 INTERFACES ORGANIZATIVAS</h2>
+**<h2>2.2 INTERFACES ORGANIZATIVAS</h2>**
 <p>No aplica.</p>
-<h2>2.3 ROLES Y RESPONSABILIDADES</h2>
+**<h2>2.3 ROLES Y RESPONSABILIDADES</h2>**
 <p>A continuación, se presenta el organigrama del equipo encargado del desarrollo del proyecto, organizado bajo una metodología ágil con la figura de un <strong>Scrum Master</strong> como facilitador.</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/cad9db49-011b-4352-bb7b-08df85964470/74d164a9-5482-4dec-8697-ddf807c11f80/image.png" alt="image.png"></p>
+Link al Organigrama: [Organigrama](https://drive.google.com/file/d/1PGcyJh-RLOOv9v4QmnvQ5Z7cCuHs8ZiI/view?usp=sharing)
 <blockquote>
 <p><strong>Scrum Master: Abril Conrero</strong></p>
 </blockquote>
@@ -208,11 +208,11 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 <li>Automatización de pruebas: Desarrolla y mantiene scripts de pruebas automatizadas para agilizar la verificación continua del producto.</li>
 <li>Reporte de bugs: Documenta y comunica cualquier defecto encontrado durante las pruebas, colaborando con los desarrolladores para solucionarlos.</li>
 </ul>
-<h1>3.0 PROCESOS GERENCIALES</h1>
-<h2>3.1 OBJETIVOS Y PRIORIDADES</h2>
-<h3>3.1.0 OBJETIVO GENERAL</h3>
+**<h1>3.0 PROCESOS GERENCIALES</h1>**
+**<h2>3.1 OBJETIVOS Y PRIORIDADES</h2>**
+**<h3>3.1.0 OBJETIVO GENERAL</h3>**
 <p>En <strong>5 Bits</strong>, nos comprometemos a desarrollar soluciones de software web adaptadas a las necesidades específicas de nuestros clientes. A través de un enfoque ágil basado en entregas incrementales, retroalimentación constante y mejora continua, buscamos entregar valor en cada fase del proyecto, garantizando un proceso colaborativo y transparente.</p>
-<h3>3.1.1 OBJETIVOS ESPECÍFICOS</h3>
+**<h3>3.1.1 OBJETIVOS ESPECÍFICOS</h3>**
 <ol>
 <li><strong>Desarrollo y entrega incremental</strong>: Implementar las funcionalidades del sistema de manera progresiva, entregando un incremento funcional en un tiempo determinado por el equipo (menor a 1 mes). Cada incremento debe cumplir con los requisitos acordados y pasar las pruebas de calidad correspondientes antes de ser entregado al cliente.</li>
 <li><strong>Cumplimiento de requisitos funcionales</strong>: Asegurar que el software desarrollado cumpla con el 100% de los requerimientos funcionales documentados en la especificación de requisitos, tal como lo verifiquen las pruebas funcionales correspondientes.</li>
@@ -235,7 +235,7 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 <li><strong>Disponibilidad de Recursos Humanos:</strong> Se asumirá que todos los miembros del equipo estarán disponibles durante el proyecto.</li>
 <li><strong>Capacitación adecuada:</strong> El equipo estará capacitado para utilizar las herramientas propuestas (Sprint Boot, Postgres, React, javascript, Typescript, Html, CSS)</li>
 </ul>
-<h3>3.2.1 DEPENDENCIAS</h3>
+**<h3>3.2.1 DEPENDENCIAS</h3>**
 <ul>
 <li><strong>Servicios de Terceros</strong>: Dependencia de APIs externas e integración con servicios externos.</li>
 <li><strong>Cooperación de Stakeholders</strong>: Disponibilidad de feedback y decisiones rápidas por parte del cliente</li>
@@ -250,7 +250,7 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 </ul>
 </li>
 </ul>
-<h3>3.2.2 RESTRICCIONES</h3>
+**<h3>3.2.2 RESTRICCIONES</h3>**
 <ul>
 <li><strong>Plazo de Entrega:</strong>
 <ul>
@@ -268,9 +268,9 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 </ul>
 </li>
 </ul>
-<h2>3.3 PLANIFICACIÓN DE RIESGOS</h2>
+**<h2>3.3 PLANIFICACIÓN DE RIESGOS</h2>**
 
-RIESGO | DESCRIPCIÓN | TIPO RIESGO | NIVEL | MITIGACIÓN | PROBABILIDAD DE OCURRENCIA | IMPACTO | CONTINGENCIA
+**RIESGO | DESCRIPCIÓN | TIPO RIESGO | NIVEL | MITIGACIÓN | PROBABILIDAD DE OCURRENCIA | IMPACTO | CONTINGENCIA**
 -- | -- | -- | -- | -- | -- | -- | --
 Fallas en la integración | Problemas en la comunicación entre frontend y backend. | Técnico | Medio | Realizar pruebas de integración continuas. | Media | Alto | Configurar alertas automáticas (correo o SMS) para que el equipo se entere de la falla de inmediato y pueda reaccionar. Dejar un mensaje claro para el usuario con alguna otra alternativa como “intentar más tarde”
 Corte de energía | Puede que se corte el suministro de energía, privando al miembro afectado de poder continuar con su trabajo. | Técnico | Medio | Contratar un buen servicio de distribución de energía, con buenas reseñas. | Baja | Alto | Adquirir un generador de energía.
@@ -283,9 +283,9 @@ Mal funcionamiento de internet | Que la conectividad sea lenta y mala, provocand
 Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de energía o rotura de algún equipo. | Técnico | Medio | Realizar backups de seguridad una vez a la semana en discos externos. Realizar backups de seguridad diarios automáticos localmente. Contar con almacenamiento redundante. | Baja | Alto | Contar con un procedimiento de recuperación de datos.
 
 
-<h1>5.0 PLANIFICACIÓN DE LOS RECURSOS</h1>
-<h2>5.1 REQUISITOS DE RECURSOS</h2>
-<h3>Recursos Humanos:</h3>
+**<h1>5.0 PLANIFICACIÓN DE LOS RECURSOS</h1>**
+**<h2>5.1 REQUISITOS DE RECURSOS</h2>**
+**<h3>Recursos Humanos:</h3>**
 <ol>
 <li><strong>Desarrolladores Backend:</strong>
 <ul>
@@ -318,11 +318,11 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ul>
 </li>
 </ol>
-<h3>Recursos Físicos:</h3>
+**<h3>Recursos Físicos:</h3>**
 <p>No aplica. Ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">Requisitos de Hardware</a>.</p>
-<h3>Recursos de Soporte:</h3>
+**<h3>Recursos de Soporte:</h3>**
 <p>No aplica. Ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">Requisitos de Software</a>.</p>
-<h2>5.2 PLANIFICACIÓN DEL PERSONAL</h2>
+**<h2>5.2 PLANIFICACIÓN DEL PERSONAL</h2>**
 <p>Utilizamos la herramienta de “<strong>Notion”</strong> para la gestión de proyectos, aprovechando sus funciones gráficas como:</p>
 <ul>
 <li>El calendario para organizar tareas, lo que facilita la planificación y el seguimiento de plazos importantes en el proyecto.</li>
@@ -333,7 +333,7 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 <ul>
 <li>Versión web: <a href="https://www.notion.so/"><a href="https://www.notion.so">https://www.notion.so</a></a></li>
 </ul>
-<h3>Plan de Personal:</h3>
+**<h3>Plan de Personal:</h3>**
 <ol>
 <li><strong>Estructura del Equipo:</strong>
 <ul>
@@ -362,14 +362,15 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ul>
 </li>
 </ol>
-<h2>5.3 PLANIFICACIÓN DE HERRAMIENTAS</h2>
+**<h2>5.3 PLANIFICACIÓN DE HERRAMIENTAS</h2>**
 <p>No aplica, ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">4.4 Requisitos de Hardware y Software</a>.</p>
-<h3>5.4 CRONOGRAMA</h3>
+**<h3>5.4 CRONOGRAMA</h3>**
 <p>A continuación se presenta el cronograma propuesto para el desarrollo del proyecto:</p>
 <p>Para visualizar mejor el cronograma del proyecto, se ha creado un diagrama de Gantt:</p>
 <p>Este diagrama de Gantt muestra las principales fases y tareas del proyecto, junto con sus duraciones estimadas y dependencias. Las fechas son aproximadas y pueden ajustarse según las necesidades del proyecto.</p>
-<h1>6.0 PLANIFICACIÓN DE LA CALIDAD</h1>
-<h2>6.1 OBJETIVOS DE CALIDAD</h2>
+Link al Cronograma: [Cronograma](https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949e3fb6f5494df4bcb15309580bfd9a&pvs=4)
+**<h1>6.0 PLANIFICACIÓN DE LA CALIDAD</h1>**
+**<h2>6.1 OBJETIVOS DE CALIDAD</h2>**
 <p><strong>Definición de Objetivos de Calidad:</strong></p>
 <p>Los objetivos de calidad definen las metas específicas que el proyecto debe alcanzar para asegurar que el producto final cumpla con los estándares requeridos. Estos objetivos están alineados con las necesidades y expectativas del cliente y pueden incluir:</p>
 <ol>
@@ -404,7 +405,7 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ul>
 </li>
 </ol>
-<h2>6.2 PLAN DE ASEGURAMIENTO DE CALIDAD</h2>
+**<h2>6.2 PLAN DE ASEGURAMIENTO DE CALIDAD</h2>**
 <p><strong>Descripción del Plan de Aseguramiento de Calidad:</strong></p>
 <p>El plan de aseguramiento de calidad define las actividades y procedimientos que se seguirán para garantizar que el producto cumple con los objetivos de calidad. Incluye:</p>
 <ol>
@@ -442,7 +443,7 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ul>
 </li>
 </ol>
-<h2>6.3 REVISIÓN Y PRUEBA</h2>
+**<h2>6.3 REVISIÓN Y PRUEBA</h2>**
 <p><strong>Explicación del Proceso de Revisión y Prueba:</strong></p>
 <ol>
 <li><strong>Revisión de Productos:</strong>
@@ -473,14 +474,14 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ul>
 </li>
 </ol>
-<h1>7.0 PLANIFICACIÓN DE LA COMUNICACIÓN</h1>
+**<h1>7.0 PLANIFICACIÓN DE LA COMUNICACIÓN</h1>**
 <h2><strong>7.1 PLAN DE COMUNICACIÓN</strong></h2>
 <p>Definido en el siguiente link: <a href="https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion">PLAN DE COMUNICACIÓN</a></p>
 <h2><strong>7.2 INFORMES DE ESTADO</strong></h2>
 <p>No aplica.</p>
-<h1>8. PLANIFICACIÓN DE LOS CAMBIOS</h1>
-<h2><strong>8.1 PROCESO DE CAMBIO</strong></h2>
-<h3><strong>8.1.0 Solicitud de cambio:</strong></h3>
+**<h1>8. PLANIFICACIÓN DE LOS CAMBIOS</h1>**
+**<h2><strong>8.1 PROCESO DE CAMBIO</strong></h2>**
+**<h3><strong>8.1.0 Solicitud de cambio:</strong></h3>**
 <ul>
 <li><strong>Iniciador:</strong> Cualquier miembro del equipo, el Product Owner, o un stakeholder puede solicitar un cambio de requerimiento o de prioridad de requerimientos.</li>
 <li><strong>Formato:</strong> Se utilizará un formulario estándar de solicitud de cambio que incluirá la descripción del cambio propuesto, la justificación, el impacto esperado y la urgencia.</li>
