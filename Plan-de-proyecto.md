@@ -61,8 +61,8 @@ tickets y respuestas</li>
 <p><strong>Diagrama de contenedor</strong></p>
 <p>Este diagrama de contenedor proporciona una visión detallada de cómo se estructura internamente el sistema de <strong>Mega Store</strong>, incluyendo los principales componentes, sus funciones específicas y las interacciones entre ellos.</p>
 <p><strong>Las decisiones tecnológicas</strong> como la elección de una base de datos relacional (Postgres) o la estructura en contenedores para el Frontend y Backend son fundamentales para la operatividad del sistema. Cada contenedor tiene una función específica y se comunica con otros para lograr el funcionamiento del sistema.</p>
-**Link al Diagrama de Contenedor: **https://drive.google.com/file/d/17z1St_hc3Km0DxwrsLKGrfoaho2W8uTw/view?usp=drive_link
-**<h2>1.3 DEFINICIONES, ACRÓNIMOS y ABREVIATURAS</h2>**
+Link al Diagrama de Contenedor: https://drive.google.com/file/d/17z1St_hc3Km0DxwrsLKGrfoaho2W8uTw/view?usp=drive_link
+<h2>1.3 DEFINICIONES, ACRÓNIMOS y ABREVIATURAS</h2>
 <ul>
 <li>
 <p><strong>Aplicación web:</strong> Una aplicación web es un software cliente-servidor que permite realizar funciones determinadas en internet, como enviar mensajes, realizar compras, editar imágenes, jugar videojuegos, hacer pagos, entre otras acciones.
@@ -141,7 +141,7 @@ Fuente: Qué es el diseño UX, para qué sirve y 5 ejemplos (<a href="http://hub
 Fuente: <a href="https://concepto.de/interfaz/#ixzz8jUeUCp3d">https://concepto.de/interfaz/#ixzz8jUeUCp3d</a></p>
 </li>
 </ul>
-**<h2>1.4 REFERENCIAS</h2>**
+<h2>1.4 REFERENCIAS</h2>
 <ul>
 <li><strong>IEEE Std 1058 1998, Standard for Software Project Management Plans:</strong> Esta
 norma proporciona una guía sobre la estructura y contenido de un Plan de Gestión de Proyectos de Software (SPMP).</li>
@@ -150,8 +150,8 @@ norma proporciona una guía sobre la estructura y contenido de un Plan de Gesti�
 <li><strong>Documentación Técnica de React y Spring Boot:</strong> Guías y referencias técnicas oficiales de las tecnologías utilizadas para el frontend y backend.</li>
 <li><strong>Aplicaciones:</strong> Aplicaciones o herramientas que sirven como referencia o inspiración para el desarrollo, ya sea por su diseño, funcionalidades o flujo de trabajo: Notion.</li>
 </ul>
-**<h1>2.0 ORGANIZACIÓN DEL PROYECTO</h1>**
-**<h2>2.1 ESTRUCTURA ORGANIZATIVA</h2>**
+<h1>2.0 ORGANIZACIÓN DEL PROYECTO</h1>
+<h2>2.1 ESTRUCTURA ORGANIZATIVA</h2>
 <p>En este proyecto, el equipo se organiza bajo el marco de trabajo Scrum, donde cada miembro asume un rol específico dentro del equipo multifuncional. La estructura se compone de los siguientes roles:</p>
 <ul>
 <li><strong>Scrum Master:</strong> Responsable de guiar al equipo en la implementación del marco Scrum, asegurando que se sigan las prácticas ágiles (entregas incrementales, reuniones con el cliente, feedback constante) y eliminando cualquier impedimento que pueda afectar el progreso del equipo.</li>
@@ -163,7 +163,10 @@ norma proporciona una guía sobre la estructura y contenido de un Plan de Gesti�
 <h2>2.3 ROLES Y RESPONSABILIDADES</h2>
 <p>A continuación, se presenta el organigrama del equipo encargado del desarrollo del proyecto, organizado bajo una metodología ágil con la figura de un <strong>Scrum Master</strong> como facilitador.</p>
 Link al Organigrama: https://drive.google.com/file/d/1PGcyJh-RLOOv9v4QmnvQ5Z7cCuHs8ZiI/view?usp=sharing
-<p><strong>Scrum Master: Abril Conrero</strong></p>
+
+
+> **Scrum Master: Abril Conrero**
+>
 </blockquote>
 <ul>
 <li>Facilitador del proceso: Organiza y facilita las reuniones Scrum, incluyendo Daily Stand-ups, Sprint Planning, Sprint Reviews, y Sprint Retrospectives.</li>
@@ -441,10 +444,10 @@ Los productos entregables del proyecto incluyen:
     - Herramienta de Control de Versiones: GitHub.
     - Servidor web: DonWeb.
     - Herramienta de gestión: Docker.
-- **Consideraciones:**
+
 <h1>5.0 PLANIFICACIÓN DE LOS RECURSOS</h1>
 <h2>5.1 REQUISITOS DE RECURSOS</h2>
-<h3>Recursos Humanos:</h3>**
+<h3>Recursos Humanos:</h3>
 <ol>
 <li><strong>Desarrolladores Backend:</strong>
 <ul>
@@ -479,7 +482,7 @@ Los productos entregables del proyecto incluyen:
 </ol>
 <h3>Recursos Físicos:</h3>
 <p>No aplica. Ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">Requisitos de Hardware</a>.</p>
-**<h3>Recursos de Soporte:</h3>**
+<h3>Recursos de Soporte:</h3>
 <p>No aplica. Ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">Requisitos de Software</a>.</p>
 <h2>5.2 PLANIFICACIÓN DEL PERSONAL</h2>
 <p>Utilizamos la herramienta de “<strong>Notion”</strong> para la gestión de proyectos, aprovechando sus funciones gráficas como:</p>
@@ -525,9 +528,9 @@ Los productos entregables del proyecto incluyen:
 <p>No aplica, ya especificado en <a href="https://www.notion.so/DOCUMENTACI-N-IEEE-749c987ef2fc4da6b2408e3b8fd6cb0d?pvs=21">4.4 Requisitos de Hardware y Software</a>.</p>
 <h3>5.4 CRONOGRAMA</h3>
 <p>A continuación se presenta el cronograma propuesto para el desarrollo del proyecto:</p>
-<p>Para visualizar mejor el cronograma del proyecto, se ha creado un diagrama de Gantt:</p>
-<p>Este diagrama de Gantt muestra las principales fases y tareas del proyecto, junto con sus duraciones estimadas y dependencias. Las fechas son aproximadas y pueden ajustarse según las necesidades del proyecto.</p>
+<p>Para visualizar mejor el cronograma del proyecto, se ha creado un diagrama de Gantt, el cual muestra las principales fases y tareas del proyecto, junto con sus duraciones estimadas y dependencias. Las fechas son aproximadas y pueden ajustarse según las necesidades del proyecto:</p>
 Link al Cronograma: https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949e3fb6f5494df4bcb15309580bfd9a&pvs=4
+
 <h1>6.0 PLANIFICACIÓN DE LA CALIDAD</h1>
 <h2>6.1 OBJETIVOS DE CALIDAD</h2>
 <p><strong>Definición de Objetivos de Calidad:</strong></p>
