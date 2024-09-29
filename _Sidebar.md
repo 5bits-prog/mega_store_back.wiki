@@ -4,6 +4,7 @@
 * [Product Backlog del Proyecto](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-del-Proyecto)
 * [Product Backlog del MVP](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-Mvp)
 * [Exclusiones](https://github.com/juanpid2112/mega_store/wiki/Documentacion-de-Exclusiones)
+* [Plan de proyecto](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Proyecto)
 ***
 **[End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)**
 * [Products](https://github.com/juanpid2112/mega_store/wiki/Products)
