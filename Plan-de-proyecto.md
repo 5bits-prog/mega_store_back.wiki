@@ -474,7 +474,7 @@ Pérdida de datos | Que se pierda información o trabajo, ya sea por un corte de
 </ol>
 <h1>7.0 PLANIFICACIÓN DE LA COMUNICACIÓN</h1>
 <h2><strong>7.1 PLAN DE COMUNICACIÓN</strong></h2>
-<p>Definido en el siguiente link: <a href="https://www.notion.so/PLAN-DE-COMUNICACI-N-cf583f7680e24cfca3dea0feaa84ff44?pvs=21">PLAN DE COMUNICACIÓN</a></p>
+<p>Definido en el siguiente link: <a href="https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion">PLAN DE COMUNICACIÓN</a></p>
 <h2><strong>7.2 INFORMES DE ESTADO</strong></h2>
 <p>No aplica.</p>
 <h1>8. PLANIFICACIÓN DE LOS CAMBIOS</h1>
