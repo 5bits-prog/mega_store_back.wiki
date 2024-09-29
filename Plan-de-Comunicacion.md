@@ -1,14 +1,14 @@
-<html><body
-<h1>PLAN DE COMUNICACIÓN</strong></h1>
+# PLAN DE COMUNICACIÓN
 
 PROYECTO MEGASTORE
+
 FECHA DE CREACIÓN: 04/09/2024
 
 # **INVESTIGACIÓN**
-<h1><strong>INVESTIGACIÓN</strong></h1>
-<h2><strong>ANÁLISIS DE SLACK y DISCORD</strong></h2>
-<blockquote>
-<p><strong>SLACK</strong></p>
+
+## **ANÁLISIS DE SLACK y DISCORD**
+
+> **SLACK**
 </blockquote>
 <p>Slack es una herramienta de comunicación empresarial diseñada específicamente para la colaboración en equipos. Lanzada en 2013, su objetivo es mejorar la eficiencia de la comunicación interna en las organizaciones. Con una estructura basada en canales, permite organizar las conversaciones por temas, proyectos o equipos, y ofrece una extensa gama de integraciones con otras herramientas que las empresas suelen utilizar, como Google Drive, Jira, GitHub, entre otras. Slack se ha consolidado como una de las plataformas líderes en el mundo empresarial, especialmente para empresas de tecnología y equipos distribuidos.</p>
 <p><strong>Características Claves</strong>:</p>
@@ -182,17 +182,12 @@ FECHA DE CREACIÓN: 04/09/2024
 <li><strong>Incumplimiento de requisitos clave</strong>: Si se detecta que alguna funcionalidad no cumple con los requisitos establecidos por el cliente, y su corrección es imprescindible antes de la entrega final.</li>
 <li><strong>Impacto en la entrega</strong>: Cualquier problema cuya falta de resolución pueda comprometer la calidad o el cumplimiento del plazo del proyecto.</li>
 </ol>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/cad9db49-011b-4352-bb7b-08df85964470/eff3dba8-9a4a-4e5f-ae69-2fc397839a42/image.png" alt="       Imagen de nuestros canales de textos"></p>
-<pre><code>     Imagen de nuestros canales de textos
-</code></pre>
 </li>
 </ul>
 <ol>
 <li><strong>Canales de voz</strong>:</li>
 </ol>
 <p>Para facilitar reuniones rápidas o sesiones de trabajo colaborativo en tiempo real, se establecerán varios canales de voz. Tener varios canales de voz nos permite segmentar reuniones en base a las distintas áreas de desarrollo, como por ejemplo, que algunos miembros del equipo se reúnan para desarrollar frontend, mientras otros desarrollen el backend.</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/cad9db49-011b-4352-bb7b-08df85964470/65a12f6f-6a4b-40d0-ad5b-a6acbec13f13/image.png" alt="    Imagen de nuestros canales de voz"></p>
-<pre><code>Imagen de nuestros canales de voz
 </code></pre>
 </li>
 </ol>
