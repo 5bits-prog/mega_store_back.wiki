@@ -13,7 +13,7 @@ sesión y gestionar sus cuentas. Esto incluye la actualización de información 
 visualización del historial de compras y la gestión de direcciones de envío. Además, debe
 incluir la capacidad de recuperación de contraseñas y la autenticación de dos factores para
 mejorar la seguridad.</li>
-<li>Gestión de pedidos:El sistema debe gestionar todo el ciclo de vida de los pedidos, desde
+<li>Gestión de pedidos: El sistema debe gestionar todo el ciclo de vida de los pedidos, desde
 la creación del carrito de compras hasta la confirmación del pedido. Esto incluye la
 capacidad de agregar productos al carrito, seleccionar métodos de pago y envío, generar
 confirmaciones de pedido, y actualizar el estado del pedido. También debe permitir a los
@@ -56,7 +56,7 @@ tickets y respuestas</li>
 <li><strong>Sistema de Soporte y Atención al Cliente</strong>: Provee asistencia a los usuarios y resuelve sus consultas.</li>
 <li><strong>Sistema de Promociones</strong>: Maneja las ofertas y descuentos aplicables dentro de la plataforma.</li>
 </ul>
-**Link al Diagrama de Contexto: **https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing
+Link al Diagrama de Contexto: https://drive.google.com/file/d/19KAUX7rDMunCyLXG78jM5LAZ3ME8a5YX/view?usp=sharing
 
 <p><strong>Diagrama de contenedor</strong></p>
 <p>Este diagrama de contenedor proporciona una visión detallada de cómo se estructura internamente el sistema de <strong>Mega Store</strong>, incluyendo los principales componentes, sus funciones específicas y las interacciones entre ellos.</p>
