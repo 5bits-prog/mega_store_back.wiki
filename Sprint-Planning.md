@@ -67,7 +67,7 @@ Criterios de aceptación:
 - No debe ser posible eliminar una marca que se encuentre asignada a un producto.
 - Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 
-## 6.4 DEFINITION OF DONE (DoD)
+## 3 DEFINITION OF DONE (DoD)
 
 **Definition of Done (DoD):**
 
@@ -96,7 +96,7 @@ El Definition of Done es un conjunto de criterios que debe cumplir una tarea, hi
     - El equipo ha proporcionado instrucciones para el mantenimiento y el soporte, si es necesario.
     - Se han hecho los ajustes finales basados en feedback recibido en etapas finales del desarrollo.
 
-## 6.5 DEFINITION OF READY (DoR)
+## 4 DEFINITION OF READY (DoR)
 
 **Definition of Ready (DoR):**
 
