@@ -187,10 +187,16 @@ FECHA DE CREACIÓN: 04/09/2024
 <ol>
 <li><strong>Canales de voz</strong>:</li>
 </ol>
+
+![Discord](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/planComunicacion1.png)
+
 <p>Para facilitar reuniones rápidas o sesiones de trabajo colaborativo en tiempo real, se establecerán varios canales de voz. Tener varios canales de voz nos permite segmentar reuniones en base a las distintas áreas de desarrollo, como por ejemplo, que algunos miembros del equipo se reúnan para desarrollar frontend, mientras otros desarrollen el backend.</p>
 </code></pre>
 </li>
 </ol>
+
+![](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/planComunicacion1.png)
+
 <p><strong>4. Asignación de roles y permisos</strong>:</p>
 <p>Se definirán roles para los miembros del equipo, permitiendo una organización jerárquica si es necesario (administrador, moderador, miembro). Los permisos controlarán quién puede crear canales, administrar roles o realizar tareas específicas en la plataforma. En nuestro caso todos contamos con el rol de administradores.</p>
 <h2>6.0 EVOLUCIÓN Y MEJORA CONTINUA</h2>
