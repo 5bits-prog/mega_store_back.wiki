@@ -163,8 +163,8 @@ norma proporciona una guía sobre la estructura y contenido de un Plan de Gesti�
 <p>No aplica.</p>
 <h2>2.3 ROLES Y RESPONSABILIDADES</h2>
 <p>A continuación, se presenta el organigrama del equipo encargado del desarrollo del proyecto, organizado bajo una metodología ágil con la figura de un <strong>Scrum Master</strong> como facilitador.</p>
-Link al Organigrama: https://drive.google.com/file/d/1PGcyJh-RLOOv9v4QmnvQ5Z7cCuHs8ZiI/view?usp=sharing
 
+![Organigrama](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/Organigrama.png)
 
 > **Scrum Master: Abril Conrero**
 >
