@@ -445,7 +445,18 @@ Los productos entregables del proyecto incluyen:
     - Herramienta de Control de Versiones: GitHub.
     - Servidor web: DonWeb.
     - Herramienta de gestión: Docker.
+<html>
+<body>
+<!--StartFragment-->
+GitHub | Se trabajará en ramas. Estas se dividirán en tareas. Por ejemplo: Categoría. En esta rama se realizará todo el desarrollo para esta clase en específico y luego se integrará al proyecto general. | Home · juanpid2112/mega_store Wiki (github.com)
+-- | -- | --
+PostMan |   | https://app.getpostman.com/join-team?invite_code=c6fd19fabfb8f656b4a183290ae40097&target_code=6cd8c312cf2da095227d6e14f59b00ae
+Servidor DonWeb | Se subirá al servidor la BD para que cada miembro del equipo pueda tener acceso remoto a ella. |  
 
+
+<!-- notionvc: a371f758-8301-46a8-a820-a9e46197dade --><!--EndFragment-->
+</body>
+</html>
 <h1>5.0 PLANIFICACIÓN DE LOS RECURSOS</h1>
 <h2>5.1 REQUISITOS DE RECURSOS</h2>
 <h3>Recursos Humanos:</h3>
@@ -694,3 +705,4 @@ Link al Cronograma: https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949
 <li><strong>Plan de Entrega:</strong> Cada release será planificada detalladamente, especificando los Sprints necesarios y las users incluidas en ellos, las  correcciones incluidas, documentación de deuda técnica si hubiera y las pruebas necesarias.</li>
 </ul>
 <!-- notionvc: 9cd6c785-7948-4b1f-ab11-6acf21eb6aed --><!--EndFragment-->
+| GitHub | Se trabajará en ramas. Estas se dividirán en tareas. Por ejemplo: Categoría. En esta rama se realizará todo el desarrollo para esta clase en específico y luego se integrará al proyecto general. | [[Home · juanpid2112/mega_store Wiki (github.com)](https://github.com/juanpid2112/mega_store/wiki)](https://github.com/juanpid2112/mega_store/wiki) |
