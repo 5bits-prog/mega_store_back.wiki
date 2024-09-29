@@ -6,7 +6,9 @@
 * [Exclusiones](https://github.com/juanpid2112/mega_store/wiki/Documentacion-de-Exclusiones)
 * [Plan de proyecto](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Proyecto)
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning)
-* [Deuda técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
+* [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
+* [Plan de Comunicación](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion)
+* [Herramientas de Tracking](https://github.com/juanpid2112/mega_store/wiki/Herramientas-de-Tracking)
 ***
 **[End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)**
 * [Products](https://github.com/juanpid2112/mega_store/wiki/Products)
