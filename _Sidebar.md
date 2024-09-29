@@ -9,11 +9,11 @@
 * [Herramientas de Tracking](https://github.com/juanpid2112/mega_store/wiki/Herramientas-de-Tracking)
 * [Meetings](https://github.com/juanpid2112/mega_store/wiki/Meetings)
 ***
-*ENTREGA 1*
+**ENTREGA 1**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning)
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 
 **ENDPOINTS**
-**[End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)**
+* [End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)**
 * [Products](https://github.com/juanpid2112/mega_store/wiki/Products)
-* * [Categoria](https://github.com/juanpid2112/mega_store/wiki/Categoria)
+* [Categoria](https://github.com/juanpid2112/mega_store/wiki/Categoria)
