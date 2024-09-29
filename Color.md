@@ -40,7 +40,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "message": "Created.",
   "data": {
     "id": 1,
-    "nombre": "Electrónica"
+    "nombre": "Azul"
   },
   "error": null
 }
@@ -114,7 +114,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "message": "OK",
   "data": {
     "id": 1,
-    "nombre": "Electrónica"
+    "nombre": "Azul"
   },
   "error": null
 }
@@ -199,7 +199,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "message": "OK.",
   "data": {
     "id": 1,
-    "nombre": "Electrónica",
+    "nombre": "Azul",
     "fechaEliminacion": "2024-09-28T12:34:56" 
   },
   "error": null
@@ -257,7 +257,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "message": "OK",
   "data": {
     "id": 1,
-    "nombre": "Electrónica"
+    "nombre": "Azul"
   },
   "error": null
 }
@@ -314,11 +314,11 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "data": [
     {
       "id": 1,
-      "nombre": "Electrónica"
+      "nombre": "Azul"
     },
     {
       "id": 2,
-      "nombre": "Ropa"
+      "nombre": "Amarillo"
     }
   ],
   "error": null
@@ -350,7 +350,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "message": "OK",
   "data": {
     "id": 1,
-    "nombre": "Electrónica"
+    "nombre": "Azul"
   },
   "error": null
 }
