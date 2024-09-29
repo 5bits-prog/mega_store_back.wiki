@@ -21,3 +21,4 @@
     * [Categoria](https://github.com/juanpid2112/mega_store/wiki/Categoria)
     * [Color](https://github.com/juanpid2112/mega_store/wiki/Color)
     * [Marca](https://github.com/juanpid2112/mega_store/wiki/Marca)
+    * [Sucursal](https://github.com/juanpid2112/mega_store/wiki/Sucursal)
