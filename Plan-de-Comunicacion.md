@@ -89,6 +89,84 @@ FECHA DE CREACIÓN: 04/09/2024
 <li><strong>Patrocinador principal:</strong> No aplica</li>
 <li><strong>Gerente del proyecto:</strong></li>
 </ul>
+## 1.2 ALCANCE
+
+Se realizará una aplicación web que le permita al cliente registrarse como usuario y gestionar su cuenta para poder visualizar los productos disponibles, seleccionarlos y agregarlos a un carrito. También permitirá al administrador registrarse y gestionar usuarios y roles así como cargar y gestionar los productos con su respectivo stock, categoría, color y talle. Permitirá también visualizar reportes y estadísticas sobre las ventas realizadas en distintas sucursales y clientes registrados y exportarlos a formatos PDF y Excel. 
+
+No incluye gestión de pagos y tampoco permitirá gestionar envíos, seguimiento de estado de pedidos y pagos, gestión de stock de color y talle,  promociones y descuentos, atención y soporte al cliente, manejo de transacciones (pagos fallidos y rechazados), integración con servicios de distribución.
+
+**Diagrama de contexto**
+
+El siguiente diagrama de contexto presenta una visión general del sistema **MegaStore** y su interacción tanto con los usuarios como con otros sistemas externos. En este caso, se destacan dos tipos de usuarios: el **Cliente**, quien puede realizar compras y consultar productos, y el **Administrador**, encargado de la gestión y el mantenimiento del sistema.
+
+El diagrama también muestra las interacciones de **Mega Store** con otros sistemas externos que complementan su funcionalidad principal
+
+- **Sistema de Envíos**: Gestiona la logística de los productos comprados.
+- **Sistema de Pagos**: Procesa las transacciones realizadas por los clientes.
+- **Sistema de Soporte y Atención al Cliente**: Provee asistencia a los usuarios y resuelve sus consultas.
+- **Sistema de Promociones**: Maneja las ofertas y descuentos aplicables dentro de la plataforma.
+
+![image.png](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/diagramaContexto.png)
+
+**Diagrama de contenedor**
+
+Este diagrama de contenedor proporciona una visión detallada de cómo se estructura internamente el sistema de **Mega Store**, incluyendo los principales componentes, sus funciones específicas y las interacciones entre ellos.
+
+**Las decisiones tecnológicas** como la elección de una base de datos relacional (Postgres) o la estructura en contenedores para el Frontend y Backend son fundamentales para la operatividad del sistema. Cada contenedor tiene una función específica y se comunica con otros para lograr el funcionamiento del sistema.
+
+![image.png](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/diagramaContenedor.png)
+
+## 1.3 DEFINICIONES, ACRÓNIMOS y ABREVIATURAS
+
+- **Aplicación web:** Una aplicación web es un software cliente-servidor que permite realizar funciones determinadas en internet, como enviar mensajes, realizar compras, editar imágenes, jugar videojuegos, hacer pagos, entre otras acciones.
+Fuente: Qué son las aplicaciones web y 8 ejemplos ([[hubspot.es](https://blog.hubspot.es/website/que-es-aplicacion-web#:~:text=Una%20aplicaci%C3%B3n%20web%20es%20un%20software%20cliente-servidor%20que,im%C3%A1genes%2C%20jugar%20videojuegos%2C%20hacer%20pagos%2C%20entre%20otras%20acciones.))](https://blog.hubspot.es/website/que-es-aplicacion-web#:~:text=Una%20aplicación%20web%20es%20un%20software%20cliente-servidor%20que,imágenes%2C%20jugar%20videojuegos%2C%20hacer%20pagos%2C%20entre%20otras%20acciones.))
+- **Usuario:** Un usuario es alguien que opera, utiliza o pone algo en acción. En informática llamamos usuario a un individuo que usa una computadora. Esto incluye programadores expertos y principiantes. Las computadoras no son nada sin las personas que las usan, el usuario común y el profesional.
+Fuente:  [Usuario –  ¿Qué es usuario en Informática? Definición. Sinónimos. Tipos - CAVSI](https://www.cavsi.com/espanol/blog/usuario-informatica/#:~:text=Un%20usuario%20es%20alguien%20que%20opera%2C%20utiliza%20o,las%20usan%2C%20el%20usuario%20común%20y%20el%20profesional.)
+- **Norma IEEE 1058:** Se describe el formato y el contenido de los planes de gestión de proyectos de software, aplicables a cualquier tipo o tamaño de proyecto de software. Se identifican los elementos que deben aparecer en todos los planes de gestión de proyectos de software.
+Fuente: [[IEEE SA IEEE 1058 1998](https://standards.ieee.org/ieee/1058/1542/)](https://standards.ieee.org/ieee/1058/1542/)
+- **SPMP:** Software Project Managment Plan. Un plan de proyecto, a veces llamado plan de trabajo, es un esquema en el que se detallan los elementos clave que el equipo necesita lograr para alcanzar los objetivos del proyecto con éxito. Allí se debe incluir información sobre el programa, el alcance, los plazos y los entregables del proyecto. Además, debe crearse en una plataforma a la que puedan acceder todos los miembros del equipo del proyecto, además del gerente del proyecto principal. Al crear tu plan de proyecto en un sistema de gestión de trabajo, puedes planificar, dar seguimiento e informar sobre el trabajo, todo en un mismo lugar.
+Fuente:    [Plan de proyecto: Cómo crear uno {ejemplos + plantilla} [[2024 Asana](https://asana.com/es/resources/project-management-plan)](https://asana.com/es/resources/project-management-plan)
+- **Backend:** Es la parte invisible de una aplicación móvil o una página web, lo que no se ve. Es decir, si pensamos en una tienda física, el backend es el almacén, donde se gestionan los productos, se realiza el inventario y se asegura que todo funcione sin problemas.
+    
+    Fuente: [[digizonelabs.com](https://digizonelabs.com/backend-que-es/)](https://digizonelabs.com/backend-que-es/)
+    
+- **Frontend:** Un frontend es la interfaz gráfica de usuario de una página web o una aplicación. El frontend es donde se presenta la información y donde tienen lugar las interacciones del usuario.
+Fuente:  [[¿Qué es un frontend? Definición y explicación  IONOS MX](https://www.ionos.mx/digitalguide/paginas-web/creacion-de-paginas-web/que-es-el-frontend/)](https://www.ionos.mx/digitalguide/paginas-web/creacion-de-paginas-web/que-es-el-frontend/)
+- **Discord:** Facilita la comunicación en tiempo real y asincrónica entre los miembros del equipo Scrum, con canales específicos para diferentes etapas del proceso.
+- **Notion:** Organiza y centraliza la documentación, el Product Backlog, y el Sprint Backlog, permitiendo la colaboración en tiempo real.
+- **SCRUM:** Scrum es un marco ligero de trabajo que ayuda a las personas, equipos y a las organizaciones a generar valor a través de soluciones adaptativas de problemas complejos.
+Fuente: Guía de Scrum | Guías de Scrum ([[scrumguides.org](https://scrumguides.org/scrum-guide.html#scrum-definition)](https://scrumguides.org/scrum-guide.html#scrum-definition))
+- **Product Owner:** El Product Owner es un miembro del equipo de desarrollo de producto que administra el product backlog; esta es una lista de elementos, ordenados por importancia, en los que el equipo necesita trabajar. El product owner se asegura de que el equipo esté al tanto de todos los entregables, tanto externos como internos, que debe priorizar.
+Fuente: Product Owner: qué es, funciones y diferencia con product manager
+([[hubspot.es](https://blog.hubspot.es/service/product-owner#que-es)](https://blog.hubspot.es/service/product-owner#que-es))
+- **Scrum Team**: Es una unidad auto organizada y multidisciplinar, diseñada para maximizar la flexibilidad y la creatividad en el desarrollo de productos. Este equipo se distingue por su estructura plana, es decir, no existen jerarquías tradicionales que obstaculicen la comunicación o la toma de decisiones.
+Fuente: Scrum Team: Roles y Funciones ([[imaginaformacion.com](https://imaginaformacion.com/tutoriales/que-es-un-scrum-team)](https://imaginaformacion.com/tutoriales/que-es-un-scrum-team))
+- **Scrum Master:** El Scrum Master lidera el equipo de Scrum y mantiene a los miembros enfocados en los principios del marco de trabajo. Además, ayuda a los encargados de productos y sus organizaciones al compartir las prácticas de las metodologías Scrum y Agile con otras personas de la organización. En esta guía, exploraremos qué es un Scrum Master y cuál es su función.
+Fuente: [[¿Qué es un Scrum Master y cuál es su función? 2024Asana](https://asana.com/es/resources/scrum-master)](https://asana.com/es/resources/scrum-master)
+- **Sprint:** Es un proceso de gestión que reduce la complejidad en el desarrollo de productos para satisfacer las necesidades de los clientes. La gerencia y los equipos de Scrum trabajan juntos alrededor de requisitos y tecnologías para entregar productos funcionando de manera incremental usando el empirismo. Es un marco de trabajo simple.
+Fuente: ¿Qué es Scrum? | [[Scrum.org](https://www.scrum.org/resources/blog/que-es-scrum)](https://www.scrum.org/resources/blog/que-es-scrum)
+- **Sprint planning:** La planificación del sprint inicia delineando el trabajo que se realizará durante el Sprint. Este plan es creado mediante el trabajo colaborativo de todo el equipo Scrum.
+Fuente:   [[Scrum Guide | Scrum Guides](https://scrumguides.org/scrum-guide.html#sprint-planning)](https://scrumguides.org/scrum-guide.html#sprint-planning)
+- **Product Backlog:** Es una lista emergente y ordenada de lo que se necesita para mejorar el producto. Es la única fuente de trabajo del equipo Scrum.
+Fuente:  [[Scrum Guide | Scrum Guides](https://scrumguides.org/scrum-guide.html#product-backlog)](https://scrumguides.org/scrum-guide.html#product-backlog)
+- **Retroalimentación:** Una retrospectiva del sprint es un tipo de reunión dentro del marco Agile, donde los equipos reflexionan sobre qué salió bien y qué podría mejorarse en el próximo sprint. Estas son esenciales para mejorar continuamente el proceso de sprints y garantizar que se incorporen los aprendizajes clave para el siguiente.
+Fuente:  [[Guía de retrospectiva Scrum: qué es y cómo hacerla 2024Asana](https://asana.com/es/resources/sprint-retrospective)](https://asana.com/es/resources/sprint-retrospective)
+- **Tester:** Es un profesional especializado en el área de pruebas de software que se ocupa principalmente de evaluar la calidad y el funcionamiento de un desarrollo antes de su lanzamiento o implementación.
+Fuente: [Qué es un tester de software y cuáles son sus funciones - icaria
+Technology](https://icariatechnology.com/tester-de-software-funciones/)
+- **Diseño UX:** El diseño de experiencia de usuario es el proceso que se encarga de optimizar el punto de encuentro entre usuarios y productos, como los sitios web y aplicaciones móviles. Inicialmente estudia los comportamientos y perspectivas de los usuarios para lograr que esta interacción sea amigable, entendible y útil.
+Fuente: Qué es el diseño UX, para qué sirve y 5 ejemplos ([hubspot.es](http://hubspot.es/))
+- **Interfaz:** Se refiere a la dinámica física y lógica de interconexión entre dos aparatos o sistemas independientes, o bien entre un sistema informático y su usuario humano.
+Fuente: https://concepto.de/interfaz/#ixzz8jUeUCp3d
+
+## 1.4 REFERENCIAS
+
+- **IEEE Std 1058 1998, Standard for Software Project Management Plans:** Esta
+norma proporciona una guía sobre la estructura y contenido de un Plan de Gestión de Proyectos de Software (SPMP).
+- **Guía Scrum (The Scrum Guide), 2020:** Guía oficial que define el marco de trabajo Scrum, describiendo roles, eventos y artefactos.
+- **Política de Desarrollo de Software de la Organización:** Lineamientos y prácticas recomendadas que deben seguirse en todos los proyectos de software dentro de la organización.
+- **Documentación Técnica de React y Spring Boot:** Guías y referencias técnicas oficiales de las tecnologías utilizadas para el frontend y backend.
+- **Aplicaciones:** Aplicaciones o herramientas que sirven como referencia o inspiración para el desarrollo, ya sea por su diseño, funcionalidades o flujo de trabajo: Notion.
 <h2>2.0 INTRODUCCIÓN Y OBJETIVOS</h2>
 <h3>2.1 INTRODUCCIÓN</h3>
 <p>El objetivo principal del Plan de Comunicaciones es establecer un entorno de comunicación eficiente, una estructura eficaz y ágil para la colaboración y comunicación interna dentro del equipo, utilizando Discord como plataforma. La elección de Discord responde a la necesidad de una herramienta gratuita e intuitiva para la comunicación en tiempo real, adecuada para grupos pequeños que no requieren integraciones empresariales avanzadas. Este plan busca garantizar que todas las comunicaciones dentro del equipo se mantengan organizadas, accesibles y fluidas.</p>
