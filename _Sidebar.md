@@ -1,26 +1,27 @@
 **[Mega Store](https://github.com/juanpid2112/mega_store/wiki)**
 ***
-**DOCUMENTACIÓN**
-* [Product Backlog del Proyecto](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-del-Proyecto)
-* [Product Backlog del MVP](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-Mvp)
+**DOCUMENTACIÓN GENERAL**
 * [Exclusiones](https://github.com/juanpid2112/mega_store/wiki/Documentacion-de-Exclusiones)
-* [Plan de Proyecto](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Proyecto)
-* [Plan de Comunicación](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion)
 * [Herramientas de Tracking](https://github.com/juanpid2112/mega_store/wiki/Herramientas-de-Tracking)
 * [Meetings](https://github.com/juanpid2112/mega_store/wiki/Meetings)
-* [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
+* [Plan de Proyecto](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Proyecto)
+* [Plan de Comunicación](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion)
+* [Product Backlog del Proyecto](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-del-Proyecto)
+* [Product Backlog del MVP](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-Mvp)
+
 ***
-**ENTREGA 1**
+**DOCUMENTACIÓN ENTREGA 1**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning)
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
+* [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 ***
-**FRONT**
-* [Testing](https://github.com/juanpid2112/mega_store/wiki/Testing)
+**DOCUMENTACIÓN FRONTEND**
 * [Dependencias](https://github.com/juanpid2112/mega_store/wiki/Dependencias)
+* [Testing](https://github.com/juanpid2112/mega_store/wiki/Testing)
 * [Visual](https://github.com/juanpid2112/mega_store/wiki/Visual)
 ***
-**ENDPOINTS**
+**DOCUMENTACIÓN BACKEND**
 * [End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)
   * [Products](https://github.com/juanpid2112/mega_store/wiki/Products)
     * [Categoria](https://github.com/juanpid2112/mega_store/wiki/Categoria)
