@@ -21,7 +21,7 @@
 | **"   "**       | Falla              | Falla             |
 | **Hol@**        | Falla              | Falla             |
 | **Hola Mundo**  | Pasa               | Pasa              |
-| **Hola  Mundo** | Falla              | Falla             |
+| **Hola++Mundo** | Falla              | Falla             |
 |Categoria existente|Falla             | Falla
 
 
@@ -70,7 +70,7 @@
 | **"   "**       | Falla              | Falla             |
 | **Negro!**      | Falla              | Falla             |
 | **Azul Marino** | Pasa               | Pasa              |
-| **Azul  Marino**| Falla              | Falla             |
+| **Azul++Marino**| Falla              | Falla             |
 
 
 ## 4.SUCURSAL
@@ -94,7 +94,7 @@
 | **"   "**          | Falla              | Falla             |
 | **Sucursal!**      | Falla              | Falla             |
 | **Sucursal Norte** | Pasa               | Pasa              |
-| **Sucursal  Norte**| Falla              | Falla             |
+| **Sucursal++Norte**| Falla              | Falla             |
 
 ## 5.MARCA
 
@@ -117,7 +117,7 @@
 | **"   "**       | Falla              | Falla             |
 | **Adidas!**     | Falla              | Falla             |
 | **Nike Air**    | Pasa               | Pasa              |
-| **Nike  Air**   | Falla              | Falla             |
+| **Nike++Air**   | Falla              | Falla             |
 
 
 
