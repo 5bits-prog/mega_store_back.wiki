@@ -22,7 +22,7 @@ El logo de la aplicación está alojado en el directorio "public".
 La paleta de colores utilizada en la aplicación sigue estos tonos:
 
 * Color #000000 (Negro)
-* Color #a27eea (Púrpura Claro)
-* Color #b598ed (Púrpura Oscuro)
+* Color #a27eea (Violeta Claro)
+* Color #b598ed (Violeta Oscuro)
 * Color #FFFFFF (Blanco)
 * Color #e4e2e0 (Gris Claro)
