@@ -17,6 +17,8 @@
 ***
 **FRONT**
 * [Testing](https://github.com/juanpid2112/mega_store/wiki/Testing)
+* [Dependencias](https://github.com/juanpid2112/mega_store/wiki/Dependencias)
+* [Visual](https://github.com/juanpid2112/mega_store/wiki/Visual)
 ***
 **ENDPOINTS**
 * [End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)
