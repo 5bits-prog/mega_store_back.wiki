@@ -46,6 +46,7 @@ Fetch API: Para interactuar con el backend, se utiliza Fetch API. Se hacen petic
        
 Manejo de errores: Si ocurre un error desde el backend, se capturan los detalles de la respuesta y se muestran mensajes adecuados en el FrontEnd, para mejorar la experiencia de usuario.
 
-4. Validaciones del FrontEnd
+## 4. Validaciones del FrontEnd
 
-react-hook-form con Zod: Se utiliza Zod para definir los esquemas de validación de los formularios. Esto asegura que los datos enviados cumplan con los requisitos establecidos antes de ser procesados por el servidor.
+### react-hook-form con Zod: 
+Se utiliza Zod para definir los esquemas de validación de los formularios. Esto asegura que los datos enviados cumplan con los requisitos establecidos antes de ser procesados por el servidor.
