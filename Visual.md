@@ -18,6 +18,8 @@ El logo de la aplicación está alojado en el directorio "public".
 
 `<img src="public/logo.png">`
 
+![Logo](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/logo.png)
+
 ## Paleta de colores
 La paleta de colores utilizada en la aplicación sigue estos tonos:
 
@@ -26,3 +28,5 @@ La paleta de colores utilizada en la aplicación sigue estos tonos:
 * Color #b598ed (Violeta Oscuro)
 * Color #FFFFFF (Blanco)
 * Color #e4e2e0 (Gris Claro)
+
+![Paleta de Colores](https://github.com/juanpid2112/mega_store/blob/main/imagenesWiki/PaletaDeColores.png)
