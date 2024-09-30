@@ -1,3 +1,6 @@
+# COMPONENTES VISUALES
+En esta sección, se presentarán los aspectos visuales de la aplicación, que incluyen la paleta de colores, la tipografía y los iconos utilizados. Estos elementos son fundamentales para garantizar una experiencia de usuario agradable. La elección de colores no solo contribuye a la estética general, sino que también ayuda a transmitir la identidad de la marca y a facilitar la navegación dentro de la aplicación. Además, se detallará el uso de fuentes y iconos que complementan el diseño y mejoran la usabilidad.
+
 ## Fuente Tipográfica
 Fuente Principal: Lato
 Uso: Importada desde Google Fonts.
