@@ -46,7 +46,7 @@
 | **"   "**       | Falla              | Falla             |
 | **S@**          | Falla              | Falla             |
 | **XXL**         | Pasa               | Pasa              |
-| **XX L**        | Falla              | Falla             |
+| **XX++L**        | Falla              | Falla             |
 
 
 ## 3.COLOR
