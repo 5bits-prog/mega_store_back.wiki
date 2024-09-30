@@ -17,9 +17,10 @@
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 ***
 **DOCUMENTACIÓN FRONTEND**
+* [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
 * [Dependencias](https://github.com/juanpid2112/mega_store/wiki/Dependencias)
 * [Testing](https://github.com/juanpid2112/mega_store/wiki/Testing)
-* [Visual](https://github.com/juanpid2112/mega_store/wiki/Visual)
+
 ***
 **DOCUMENTACIÓN BACKEND**
 * [End Points](https://github.com/juanpid2112/mega_store/wiki/End-Points)
