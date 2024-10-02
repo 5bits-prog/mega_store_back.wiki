@@ -14,5 +14,4 @@ La documentación aquí presentada ofrece una guía detallada sobre la arquitect
 * Conrero, Abril
 * Dealbera, Juan Pablo
 * Menardi, Rocío
-* Monjes, Emanuel
 * Rosales, Lucía
