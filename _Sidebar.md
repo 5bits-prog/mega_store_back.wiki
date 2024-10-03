@@ -16,6 +16,13 @@
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 ***
+***
+**DOCUMENTACIÓN ENTREGA 2**
+* [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-2)
+* [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
+* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
+* [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
+***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
 * [Dependencias](https://github.com/juanpid2112/mega_store/wiki/Dependencias)
