@@ -1,6 +1,8 @@
 ## SPRINT PLANNING N°1
 
-Fecha: 02/09/2024
+Fecha realización: 02/09/2024
+Fecha finalización: 30/09/2024
+
 
 ### **1. OBJETIVO DEL SPRINT:**
 
