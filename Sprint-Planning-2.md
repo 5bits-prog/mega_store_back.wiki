@@ -1,12 +1,14 @@
-SPRINT PLANNING N°2
-Fecha: 03/10/2024
+# SPRINT PLANNING N°2
+* Fecha realización: 03/10/2024
+* Fecha finalización: 04/11/2024
 
-1. OBJETIVO DEL SPRINT:
+## 1. OBJETIVO DEL SPRINT:
 Terminar la deuda técnica generada en el sprint anterior (Terminar frontend de los abm simples). Desarrollar el ABM de producto, junto con su historial de precios, la autenticación de usuarios, roles, el registro de usuarios y actualización de su información personal. También se trabajara la recuperación de la contraseña de un usuario. Realizar el testing correspondiente para validar que el backend y frontend funcionan según lo esperado.
 
-2. USERS INCLUIDAS:
+## 2. USERS INCLUIDAS:
 
-**USER 1 : ABM producto (13 puntos)**
+**USER 1 : 
+ABM producto (13 puntos)**
 Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
 
 Criterios de Aceptación:
@@ -33,7 +35,8 @@ Criterios de Aceptación:
 * Al crear un nuevo producto por defecto se le asigna valor 0.
 * Se debe guardar el usuario que elimine un producto.
 
-**USER 6: Historial de precios (1 punto)**
+**USER 6: 
+Historial de precios (1 punto)**
 Como administrador quiero tener un detalle de los cambios de precio de los productos para tener un mayor control.
 
 Criterios de Aceptación:
@@ -43,7 +46,8 @@ Criterios de Aceptación:
 * Se podrá filtrar por fecha y usuario.
 * La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo).
 
-**USER 8: Registro de usuario (8 puntos)**
+**USER 8: 
+Registro de usuario (8 puntos)**
 Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de pedidos.
 
 Criterios de Aceptación:
@@ -57,7 +61,8 @@ Criterios de Aceptación:
 * Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
 * Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
 
-**USER 9: Actualización de información personal (1 punto)**
+**USER 9: 
+Actualización de información personal (1 punto)**
 Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
 
 Criterios de Aceptación:
@@ -69,7 +74,7 @@ Criterios de Aceptación:
 
 **Total de puntos: 23**
 
-3 DEFINITION OF DONE (DoD)
+## 3. DEFINITION OF DONE (DoD)
 Definition of Done (DoD):
 
 El Definition of Done es un conjunto de criterios que debe cumplir una tarea, historia de usuario o incremento de producto para considerarse completa. Este marco asegura que todos los aspectos necesarios para la finalización de un trabajo sean abordados antes de que se considere terminado. En el contexto de este proyecto, el DoD puede incluir:
@@ -96,8 +101,8 @@ El Definition of Done es un conjunto de criterios que debe cumplir una tarea, hi
 **Mantenimiento y Soporte:**
 * El equipo ha proporcionado instrucciones para el mantenimiento y el soporte, si es necesario.
 * Se han hecho los ajustes finales basados en feedback recibido en etapas finales del desarrollo.
-4 DEFINITION OF READY (DoR)
-Definition of Ready (DoR):
+## 4. DEFINITION OF READY (DoR)
+
 
 El Definition of Ready establece los criterios que deben cumplirse antes de que una tarea, historia de usuario o ítem del backlog pueda ser abordado por el equipo de desarrollo. Esto asegura que el trabajo esté suficientemente definido y claro para comenzar. En este proyecto, el DoR puede incluir:
 
