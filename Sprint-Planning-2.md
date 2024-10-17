@@ -29,7 +29,7 @@ Criterios de Aceptación:
 * No se podrá ingresar mas de una foto por producto.
 * Nombre, precio, peso y categoría serán campos obligatorios.
 * Nombre y descripción deberán ser un campo alfanumérico.
-* Precio y peso deberán ser campos decimales y deberán tomar valores > 0.
+* Precio y peso deberán ser campos decimales con hasta dos decimales y deberán tomar valores > 0.
 * Stock mínimo y medio deberán ser campos enteros y ≥ 0.
 * El stock medio debe ser >stock mínimo.
 * Al crear un nuevo producto por defecto se le asigna valor 0.
