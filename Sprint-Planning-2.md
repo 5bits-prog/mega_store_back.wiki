@@ -32,8 +32,7 @@ Criterios de Aceptación:
 * Precio y peso deberán ser campos decimales con hasta dos decimales y deberán tomar valores > 0.
 * Stock mínimo y medio deberán ser campos enteros y ≥ 0.
 * El stock medio debe ser >stock mínimo.
-* Al crear un nuevo producto por defecto se le asigna valor 0.
-* Se debe guardar el usuario que elimine un producto.
+* Al crear un nuevo producto por defecto se le asigna al stock el valor 0.
 
 **USER 6: 
 Historial de precios (1 punto)**
