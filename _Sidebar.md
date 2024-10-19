@@ -22,6 +22,9 @@
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
+* [Plan de Testing](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Testing)
+* [Plan de Gestión de la Configuración](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Gestion-de-la-Configuracion)
+* [Investigación IOT](https://github.com/juanpid2112/mega_store/wiki/Investigacion-IOT)
 ***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
