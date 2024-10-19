@@ -13,7 +13,7 @@ Criterios de Aceptación:
 - Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
 - Los productos deben ser listados en el catálogo después de ser agregados y guardados.
 - Antes de eliminar, se debe mostrar una confirmación para evitar eliminaciones accidentales.
-- Los productos eliminados no deben aparecer en el catálogo de productos para los clientes.
+- Los productos eliminados no se deben mostrar en pantalla.
 - Debe ser posible eliminar productos incluso si tienen stock.
 - Si se elimina un producto, se debe guardar la fecha y hora de eliminación y el usuario que lo realizó.
 - Si se crea un nuevo producto que ya fue eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto para evitar duplicaciones.  
@@ -32,7 +32,7 @@ Criterios de Aceptación:
 Esfuerzo: Alto
 Complejidad: Alta
 Incertidumbre: Baja
-Puntos: 13
+Puntos: 8
 
 ### USER 2: ABM categoría
 
