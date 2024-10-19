@@ -10,25 +10,15 @@ Desarrollar los ABM simples del proyecto, incluyendo sucursales, talle, color, c
 
 ### 2. USERS INCLUIDAS:
 
-ABM sucursal (3 puntos)
+**ABM sucursal (3 puntos):** Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
-Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
+**ABM talle (3 puntos):** Como administrador quiero registrar una nuevo talle de producto para poder categorizarlos.
 
-ABM talle (3 puntos)
+**ABM color (3 puntos):** Como administrador quiero registrar un color de producto para poder categorizarlos.
 
-Como administrador quiero registrar una nuevo talle de producto para poder categorizarlos.
+**ABM categoría (3 puntos):** Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
-ABM color (3 puntos)
-
-Como administrador quiero registrar un color de producto para poder categorizarlos.
-
-ABM categoría (3 puntos)
-
-Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
-
-ABM marca (3 puntos)
-
-Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
+**ABM marca (3 puntos):** Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
 
 TOTAL DE PUNTOS: 15
 
