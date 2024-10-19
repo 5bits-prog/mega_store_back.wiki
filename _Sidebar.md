@@ -10,13 +10,13 @@
 * [Product Backlog del MVP](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-Mvp)
 
 ***
-**DOCUMENTACIÓN ENTREGA 1**
+**SPRINT N°1**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning)
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 ***
-**DOCUMENTACIÓN ENTREGA 2**
+**SPRINT N° 2**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-2)
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
