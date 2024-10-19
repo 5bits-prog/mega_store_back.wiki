@@ -14,60 +14,21 @@ ABM sucursal (3 puntos)
 
 Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
-Criterios de Aceptación
-
-- Debe existir un formulario de registro que incluya: Nombre, descripción.
-- El nombre de la sucursal debe ser único.
-- Se debe poder eliminar una sucursal a la cual no haya ningún producto asociado.
-- Se debe poder recuperar una sucursal eliminada.
-- Se debe poder modificar una sucursal.
-
 ABM talle (3 puntos)
 
 Como administrador quiero registrar una nuevo talle de producto para poder categorizarlos.
-
-Criterios de aceptación:
-
-- Se debe verificar que el talle no se encuentre previamente registrado.
-- El talla debe ser una cadena de caracteres alfanumérico.
-- No debe ser posible eliminar un talle que se encuentre asignado a un producto existente.
-- Si algun talle es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
-- Debe ser posible editar una talle
 
 ABM color (3 puntos)
 
 Como administrador quiero registrar un color de producto para poder categorizarlos.
 
-Criterios de aceptación:
-
-- Se debe verificar que el color no se encuentre previamente registrado.
-- El color debe ser una cadena alfanumérica.
-- No debe ser posible eliminar un color que se encuentre asignado a un producto existente.
-- Si algún color es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
-- Debe ser posible editar un color.
-
 ABM categoría (3 puntos)
 
 Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
-Criterios de aceptación:
-
-- Se debe verificar que la categoría no se encuentre previamente registrada.
-- El nombre de categoría debe ser una cadena de caracteres.
-- No debe ser posible eliminar una categoría que se encuentre asignada a un producto.
-- Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
-- Debe ser posible editar una categoría.
-
 ABM marca (3 puntos)
 
 Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
-
-Criterios de aceptación:
-
-- Se debe verificar que la marca no se encuentre previamente registrada.
-- El nombre de la marca debe ser una cadena de caracteres.
-- No debe ser posible eliminar una marca que se encuentre asignada a un producto.
-- Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 
 TOTAL DE PUNTOS: 15
 
