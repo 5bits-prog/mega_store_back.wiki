@@ -8,7 +8,7 @@ Terminar la deuda técnica generada en el sprint anterior (Terminar frontend de 
 ## 2. USERS INCLUIDAS:
 
 **USER 1 : 
-ABM producto (13 puntos)**
+ABM producto (8 puntos)**
 Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
 
 **USER 8: 
