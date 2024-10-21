@@ -24,6 +24,9 @@
 * [Plan de Testing](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Testing)
 * [Plan de Gestión de la Configuración](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Gestion-de-la-Configuracion)
 * [Investigación IOT](https://github.com/juanpid2112/mega_store/wiki/Investigacion-IOT)
+* [Backlog de fallas](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-fallas)
+* [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias
+)
 ***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
