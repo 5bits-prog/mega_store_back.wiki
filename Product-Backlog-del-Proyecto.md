@@ -8,7 +8,7 @@ Como administrador, quiero poder agregar, modificar y eliminar productos al cat�
 Criterios de Aceptación:
 
 - El formulario de creación de productos debe permitir ingresar: nombre, descripción, precio, foto, peso.
-- El formulario de creación debe poder permitir seleccionar una categoría, una sucursal, una marca, un talle y un color.
+- El formulario de creación debe poder permitir seleccionar una categoría, una o más sucursales, una marca, un talle y un color
 - Se deberá guardar automáticamente la fecha y hora de creación
 - Las imágenes deben poder cargarse y previsualizarse antes de guardarlas.
 - Los productos deben ser listados en el catálogo después de ser agregados y guardados.
@@ -21,12 +21,13 @@ Criterios de Aceptación:
 - Se deberá poder obtener el valor actual del stock de un producto, el mismo no es directamente modificable, deberá hacerse mediante una entrada o salida de dicho producto.
 - La foto ingresada en la creación del producto no debe superar los 5 Mb (Mega bytes) y deberá ser .jpg o .png
 - No se podrá ingresar mas de una foto por producto.
-- Nombre, precio, peso y categoría serán campos obligatorios.
+- Nombre, precio, peso, stock mínimo, stock medio y categoría serán campos obligatorios.
+- Nombre y descripción deben tener un caracter como mínimo y 100 como máximo
 - Nombre y descripción deberán ser un campo alfanumérico.
 - Precio y peso deberán ser campos decimales y deberán tomar valores > 0.
 - Stock mínimo y medio deberán ser campos enteros y ≥ 0.
 - El stock medio debe ser >stock mínimo.
-- Al crear un nuevo producto por defecto se le asigna valor 0.
+- Al crear un nuevo producto al stock actual se le asignará valor 0 por defecto.
 - Se debe guardar el usuario que elimine un producto.
  
 Esfuerzo: Alto
@@ -42,6 +43,7 @@ Criterios de aceptación:
 
 - Se debe verificar que la categoría no se encuentre previamente registrada.
 - El nombre de categoría debe ser una cadena de caracteres.
+- El número de caracteres deberá ser mínimo 1 y máximo 100.
 - No debe ser posible eliminar una categoría que se encuentre asignada a un producto.
 - Si se crea una nueva categoría con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones). 
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
@@ -60,6 +62,7 @@ Como administrador quiero registrar una nueva marca para poder clasificar los pr
 Criterios de aceptación:
 
 - Se debe verificar que la marca no se encuentre previamente registrada.
+- El número de caracteres deberá ser mínimo 1 y máximo 100.
 - La marca debe ser una cadena de caracteres.
 - No debe ser posible eliminar una marca que se encuentre asignada a un producto.
 - Si alguna marca es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
@@ -79,6 +82,7 @@ Como administrador quiero registrar una nuevo talle de producto para poder categ
 Criterios de aceptación:
 
 - Se debe verificar que el talle no se encuentre previamente registrado.
+- El número de caracteres deberá ser mínimo 1 y máximo 100.
 - El talle debe ser una cadena de caracteres alfanuméricos.
 - No debe ser posible eliminar un talle que se encuentre asignado a un producto existente.
 - Si se crea un nuevo talle con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones). 
@@ -98,6 +102,7 @@ Como administrador quiero registrar un color de producto para poder categorizarl
 Criterios de aceptación:
 
 - Se debe verificar que el color no se encuentre previamente registrado.
+- El número de caracteres deberá ser mínimo 1 y máximo 100.
 - El color debe ser una cadena de caracteres alfanuméricos.
 - No debe ser posible eliminar un color que se encuentre asignado a un producto existente.
 - Si algún color es eliminado, solo se ocultará el nombre de este para poder recuperarlo en un futuro.
@@ -135,6 +140,7 @@ Como administrador quiero poder registrar las distintas sucursales en la platafo
 Criterios de Aceptación:
 
 - Debe existir un formulario de registro que incluya: Nombre, descripción.
+- El número de caracteres deberá ser mínimo 1 y máximo 100.
 - Nombre y descripción deben ser campos de caracteres alfanuméricos.
 - Nombre es un campo obligatorio.
 - El nombre de la sucursal debe ser único.
@@ -159,7 +165,8 @@ Criterios de Aceptación:
 
 - Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, dirección de envío, número de teléfono, contraseña y confirmación de contraseña.
 - Nombre y número de teléfono deberán ser una cadena de caracteres.
-- Dirección de envío deberá ser una cadena alfanumérica
+- Nombre deberá tener mínimo 1 y máximo 100 caracteres.
+- Dirección de envío deberá ser una cadena alfanumérica de al menos 5 caracteres y máximo 100.
 - Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
 - El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email).
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
@@ -181,6 +188,7 @@ Criterios de Aceptación:
 - Los campos editables deben incluir: nombre, dirección de correo electrónico, dirección de envío y número de teléfono.
 - Los cambios deben ser guardados y actualizados en la base de datos.
 - La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
+- El usuario debe tener permiso para editar los campos
 
 Esfuerzo: Baja
 Complejidad: Baja
