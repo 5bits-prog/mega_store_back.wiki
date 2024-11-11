@@ -1,7 +1,7 @@
 ###                                                     ****HISTORIAS INCLUIDAS EN EL MVP****
 
 ### GESTIÓN DE PRODUCTOS
-### USER 1 : ABM producto
+### ~~USER 1 : ABM producto~~
 
 Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
 
@@ -31,7 +31,7 @@ Criterios de Aceptación:
     
 
 
-### USER 2: ABM categoría
+### USER 2: ~~ABM categoría~~
 
 Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
@@ -44,7 +44,7 @@ Criterios de aceptación:
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 - Debe ser posible editar una categoría.
 
-### USER 3: ABM marca
+### USER 3: ~~ABM marca~~
 
 Como administrador quiero registrar una nueva marca para poder clasificar los productos en base a su marca.
 
@@ -58,7 +58,7 @@ Criterios de aceptación:
 - Si se elimina una marca, se debe guardar la fecha y hora de eliminación.
 - Debe ser posible editar una marca.
 
-### USER 4: ABM talle
+### ~~USER 4: ABM talle~~
 
 Como administrador quiero registrar una nuevo talle de producto para poder categorizarlos.
 
@@ -73,7 +73,7 @@ Criterios de aceptación:
 - Debe ser posible editar una talle.
 
 
-### USER 5: ABM color
+### ~~USER 5: ABM color~~
 
 Como administrador quiero registrar un color de producto para poder categorizarlos.
 
@@ -100,7 +100,7 @@ Criterios de Aceptación:
 
 ### GESTIÓN DE SUCURSALES
 
-### USER 7: ABM sucursal
+### ~~USER 7: ABM sucursal~~
 
 Como administrador quiero poder registrar las distintas sucursales en la plataforma para poder asignar productos a ellas para poder obtener estadísticas sobre las ventas por sucursal.
 
@@ -118,7 +118,7 @@ Criterios de Aceptación
 
 ### GESTIÓN DE USUARIOS
 
-### USER 8: Registro de usuario
+### ~~USER 8: Registro de usuario~~
 
 Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de pedidos.
 
@@ -133,7 +133,7 @@ Criterios de Aceptación:
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
 - Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
 
-### USER 9: Actualización de información personal
+### ~~USER 9: Actualización de información personal~~
 
 Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
 
