@@ -207,7 +207,7 @@ Criterios de Aceptación:
 - Se deberá guardar la fecha y hora de modificación del stock de forma automática
 - Se deberá calcular y mostrar el nuevo stock del producto
 - Se debe confirmar la operación y actualizar el stock del producto en la base de datos
-
+- La cantidad a ingresar o egresar deberá ser > 0
 
 ### USER 21: Consultar stock de productos
 
