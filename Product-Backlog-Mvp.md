@@ -97,6 +97,8 @@ Criterios de Aceptación:
 - Se deberá mostrar la fecha de modificación, el monto y el usuario que realizó el cambio.
 - Se podrá filtrar por fecha y usuario.
 - La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo).
+- Deberá existir un botón de historial en cada producto que permita visualizar el listado de precios.
+
 
 ### GESTIÓN DE SUCURSALES
 
