@@ -8,6 +8,11 @@
 * [Plan de Comunicación](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Comunicacion)
 * [Product Backlog del Proyecto](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-del-Proyecto)
 * [Product Backlog del MVP](https://github.com/juanpid2112/mega_store/wiki/Product-Backlog-Mvp)
+* [Plan de Testing](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Testing)
+* [Plan de Gestión de la Configuración](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Gestion-de-la-Configuracion)
+* [Investigación IOT](https://github.com/juanpid2112/mega_store/wiki/Investigacion-IOT)
+* [Backlog de fallas](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-fallas)
+* [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias
 
 ***
 **SPRINT N°1**
@@ -21,15 +26,12 @@
 * [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
-* [Plan de Testing](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Testing)
-* [Plan de Gestión de la Configuración](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Gestion-de-la-Configuracion)
-* [Investigación IOT](https://github.com/juanpid2112/mega_store/wiki/Investigacion-IOT)
-* [Backlog de fallas](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-fallas)
-* [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias
+
 )
 ***
 **SPRINT N° 3**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-3)
+* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 ***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
