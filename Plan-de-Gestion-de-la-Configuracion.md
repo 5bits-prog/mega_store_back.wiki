@@ -33,7 +33,7 @@ Baja | Cambios menores o mejoras adicionales, que no inciden en las funcionalida
 <h3>3.1 POLÍTICAS</h3>
 <p>Para gestionar las versiones del código y optimizar la colaboración del equipo, se utilizará <strong>GitHub</strong> como repositorio central. El repositorio será de tipo organización, lo que permitirá una mejor administración de los accesos y permisos de los diferentes colaboradores. Al momento de subir los cambios, se seguirá una estructura que incluirá:</p>
 <ul>
-<li><strong>Número de versión:</strong> Identificación única del cambio realizado.</li>
+<li><strong>Número de versión:</strong> Identificación única del cambio realizado. Cada cambio que se realice en el sistema llevará un número de versión específico, siguiendo una convención de versionado semántico (por ejemplo, 1.0.0 para una versión mayor inicial, 1.1.0 para una versión menor con nuevas funcionalidades, y 1.1.1 para correcciones de errores)</li>
 <li><strong>Descripción detallada:</strong> Explicación precisa de las modificaciones realizadas, incluyendo las funcionalidades codificadas y cualquier elemento pendiente de completar o mejorar.</li>
 </ul>
 <h3>3.2 MANEJO DE RAMAS, PULLS Y MERGES</h3>
@@ -78,10 +78,9 @@ Baja | Cambios menores o mejoras adicionales, que no inciden en las funcionalida
 <p>Se utilizarán dos repositorios diferentes: uno para el backend y otro para el frontend. A continuación se detallan los repositorios utilizados:</p>
 <p><a href="https://github.com/5bits-prog/mega_store_front.git">https://github.com/5bits-prog/mega_store_front.git</a></p>
 <p><a href="https://github.com/5bits-prog/mega_store_back.git">https://github.com/5bits-prog/mega_store_back.git</a></p>
-4.0 Gestión de entregas (Releases):</strong></h3>
-<ul>
-<li><strong>Plan de Entrega:</strong> Cada release será planificada detalladamente, especificando los Sprints necesarios y las users incluidas en ellos, las  correcciones incluidas, documentación de deuda técnica si hubiera y las pruebas necesarias.</li>
-</ul>
+<h2>4.0 GESTIÓN DE ENTREGAS (Releases)</h2>
+<p><strong>Plan de Entrega:</strong> Cada release será planificada detalladamente, especificando los Sprints necesarios y las users incluidas en ellos, las  correcciones incluidas, documentación de deuda técnica si hubiera y las pruebas necesarias.</p>
+
 <h2>5.0 LIBERACIÓN DE VERSIONES DEL SOFTWARE</h2>
 <p>Esto implica describir los pasos que se siguen para preparar, validar y publicar una nueva versión del software. A continuación detallaremos el proceso seguido por nuestro equipo:</p>
 <blockquote>
