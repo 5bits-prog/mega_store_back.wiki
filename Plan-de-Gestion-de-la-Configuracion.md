@@ -78,7 +78,11 @@ Baja | Cambios menores o mejoras adicionales, que no inciden en las funcionalida
 <p>Se utilizarán dos repositorios diferentes: uno para el backend y otro para el frontend. A continuación se detallan los repositorios utilizados:</p>
 <p><a href="https://github.com/5bits-prog/mega_store_front.git">https://github.com/5bits-prog/mega_store_front.git</a></p>
 <p><a href="https://github.com/5bits-prog/mega_store_back.git">https://github.com/5bits-prog/mega_store_back.git</a></p>
-<h2>4.0 LIBERACIÓN DE VERSIONES DEL SOFTWARE</h2>
+4.0 Gestión de entregas (Releases):</strong></h3>
+<ul>
+<li><strong>Plan de Entrega:</strong> Cada release será planificada detalladamente, especificando los Sprints necesarios y las users incluidas en ellos, las  correcciones incluidas, documentación de deuda técnica si hubiera y las pruebas necesarias.</li>
+</ul>
+<h2>5.0 LIBERACIÓN DE VERSIONES DEL SOFTWARE</h2>
 <p>Esto implica describir los pasos que se siguen para preparar, validar y publicar una nueva versión del software. A continuación detallaremos el proceso seguido por nuestro equipo:</p>
 <blockquote>
 <p><strong>PREPARACIÓN DE LA VERSIÓN</strong></p>
@@ -126,10 +130,10 @@ Baja | Cambios menores o mejoras adicionales, que no inciden en las funcionalida
 <li><strong>Actualización de la documentación:</strong> Actualizar manuales técnicos, de usuario y cualquier documentación asociada. Registrar el proceso y las lecciones aprendidas en una retrospectiva.</li>
 <li><strong>Plan de rollback:</strong> Validar que el procedimiento de retroceso (rollback) esté documentado y pueda ejecutarse rápidamente en caso de fallas.</li>
 </ol>
-<h2>5.0 MANTENIMIENTO DE LA CONFIGURACIÓN</h2>
+<h2>6.0 MANTENIMIENTO DE LA CONFIGURACIÓN</h2>
 <p>El equipo mantendrá una lista de todas las configuraciones relevantes, como dependencias del sistema, configuraciones de entorno y versiones de herramientas, en un archivo de configuración centralizado (por ejemplo, <code>README.md</code> o un archivo <code>.env</code> para variables de entorno sensibles). Este archivo debe actualizarse conforme cambien las configuraciones o requisitos del proyecto.</p>
-<h2>6.0 ESTRATEGIAS PARA GESTIONAR CONFIGURACIONES DE ENTORNOS DE DESARROLLO, TESTING Y PRODUCCIÓN</h2>
-<h3>6.1 ENTORNO DE DESARROLLO</h3>
+<h2>7.0 ESTRATEGIAS PARA GESTIONAR CONFIGURACIONES DE ENTORNOS DE DESARROLLO, TESTING Y PRODUCCIÓN</h2>
+<h3>7.1 ENTORNO DE DESARROLLO</h3>
 <blockquote>
 <p><strong>FRONTEND</strong></p>
 </blockquote>
