@@ -170,7 +170,7 @@ Baja | Cambios menores o mejoras adicionales, que no inciden en las funcionalida
 <li><strong>Pruebas Automáticas para el Frontend</strong>: Para el frontend, se empleará una combinación de <strong>Jest</strong> y <strong>React Testing Library</strong>.</li>
 <li><strong>Ejecución y Automatización</strong>: Se automatizará el 60% de los tests documentados.</li>
 </ul>
-<p>Se especifica más información en <a href="https://www.notion.so/PLAN-DE-TESTING-b3a6bdeb35a44d76b66383dc3d26364b?pvs=21">PLAN DE TESTING.</a></p>
+<p>Se especifica más en [PLAN DE TESTING](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Testing)</p>
 <blockquote>
 <p><strong>PRODUCCIÓN</strong></p>
 </blockquote>
