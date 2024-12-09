@@ -672,4 +672,4 @@ Link al Cronograma: https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949
 <li><strong>Verificación:</strong> Una vez implementado, el cambio será verificado mediante pruebas específicas para asegurar que cumple con los requisitos y que no introduce nuevos problemas. Si es necesario, se realizará una revisión post-implementación para evaluar el éxito del cambio.</li>
 </ul>
 <h2><strong>8.2 CONTROL DE CONFIGURACIÓN</strong></h2>
-<p>Definido en el siguiente link: <a href= https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Gestion-de-la-Configuracion</a></p>
+<p>Definido en el siguiente link: <a href=https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Gestion-de-la-Configuracion</a></p>
