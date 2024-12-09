@@ -12,7 +12,7 @@
 * [Plan de Gestión de la Configuración](https://github.com/juanpid2112/mega_store/wiki/Plan-de-Gestion-de-la-Configuracion)
 * [Investigación IOT](https://github.com/juanpid2112/mega_store/wiki/Investigacion-IOT)
 * [Backlog de fallas](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-fallas)
-* [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias
+* [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias)
 
 ***
 **SPRINT N°1**
@@ -27,7 +27,6 @@
 * [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 
-)
 ***
 **SPRINT N° 3**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-3)
