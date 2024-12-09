@@ -28,6 +28,9 @@
 * [Backlog de sugerencias](https://github.com/juanpid2112/mega_store/wiki/Backlog-de-sugerencias
 )
 ***
+**SPRINT N° 3**
+* [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-3)
+***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
 * [Dependencias](https://github.com/juanpid2112/mega_store/wiki/Dependencias)
