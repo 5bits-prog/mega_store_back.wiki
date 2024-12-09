@@ -605,13 +605,13 @@ Puntos: 13
 
 ### USER 35: Generación de informes de ventas
 
-Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda.
+Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
 
 Criterios de Aceptación:
 
-- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual).
-- Los informes deben incluir métricas como ventas totales, número de pedidos, y productos más vendidos.
-- Los informes deben poder visualizarse en gráficos y tablas.
+- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual, anual).
+- Los informes deben incluir métricas como ventas totales y productos más vendidos.
+- Los informes deben poder visualizarse en gráficos de barras.
 
 Esfuerzo: Medio
 Complejidad: Medio
@@ -620,13 +620,12 @@ Puntos: 8
 
 ### USER 36: Generación de informes de clientes
 
-Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones.
+Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
 
 Criterios de Aceptación:
 
-- Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio del pedido, y productos favoritos.
-- Las estadísticas deben ser visualizables en gráficos para facilitar la identificación de tendencias.
-- Los datos deben ser exportables para análisis más profundos.
+- Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio de la venta, y productos favoritos.
+- Las estadísticas deben ser visualizables en gráficos de barras para facilitar la identificación de tendencias.
 
 Esfuerzo: Medio
 Complejidad: Medio
@@ -635,13 +634,14 @@ Puntos: 8
 
 ### USER 37: Exportación de informes
 
-Como administrador, quiero exportar informes en formatos comunes como PDF o Excel para compartirlos con otros equipos.
+Como administrador, quiero exportar informes en formatos comunes como PDF para compartirlos con otros equipos.
 
 Criterios de Aceptación:
 
-- Todos los informes deben tener una opción para ser exportados a formatos PDF o Excel.
+- Todos los informes deben tener una opción para ser exportados a formatos PDF.
 - Los archivos exportados deben mantener la integridad de los datos y el formato.
 - Debe ser posible programar la generación y exportación de informes
+
 
 Esfuerzo: Bajo
 Complejidad: Medio
