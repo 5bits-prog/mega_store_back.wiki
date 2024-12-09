@@ -191,7 +191,7 @@ asegurando que cumpla con la definición de hecho.</li>
 <blockquote>
 <p><strong>Development Team:</strong></p>
 </blockquote>
-<p>Desarrolladores backend: Ramiro Berruezo, Juan Pablo Dealbera y Lucía Rosales.</p>
+<p>Desarrolladores backend: Juan Pablo Dealbera y Lucía Rosales.</p>
 <ul>
 <li>Desarrollo de funcionalidades: Implementan las características de la aplicación, escribiendo código que cumpla con los requisitos definidos por el Product Owner. Encargados de la implementación del código backend Spring Boot). Cada uno tiene responsabilidades
 específicas, como el desarrollo de la lógica del negocio, integración con la base de datos PostgreSQL.</li>
@@ -208,7 +208,7 @@ específicas, como el desarrollo de la lógica del negocio, integración con la 
 <li><strong>Integración con Backend</strong>: Conectar la interfaz frontend con los servicios backend a través de APIs, gestionando la comunicación y el manejo de datos. Implementar funciones para recuperar, mostrar y manipular datos desde el backend.</li>
 <li><strong>Mantenimiento y Actualización de Código:</strong> Mantener el código frontend actualizado y limpio. Implementar cambios y mejoras en el código basado en la retroalimentación del equipo y los usuarios.</li>
 </ul>
-<p>Tester: Emanuel Monjes</p>
+<p>Tester: Ramiro Berruezo</p>
 <ul>
 <li>Pruebas funcionales: Realiza pruebas para asegurarse de que cada incremento del producto cumple con los requisitos especificados y no tiene defectos.</li>
 <li>Automatización de pruebas: Desarrolla y mantiene scripts de pruebas automatizadas para agilizar la verificación continua del producto.</li>
