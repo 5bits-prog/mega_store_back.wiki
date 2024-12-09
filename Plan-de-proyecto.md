@@ -672,47 +672,4 @@ Link al Cronograma: https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949
 <li><strong>Verificación:</strong> Una vez implementado, el cambio será verificado mediante pruebas específicas para asegurar que cumple con los requisitos y que no introduce nuevos problemas. Si es necesario, se realizará una revisión post-implementación para evaluar el éxito del cambio.</li>
 </ul>
 <h2><strong>8.2 CONTROL DE CONFIGURACIÓN</strong></h2>
-## 6.0 ESTRATEGIAS PARA GESTIONAR CONFIGURACIONES DE ENTORNOS DE DESARROLLO, TESTING Y PRODUCCIÓN
-
-### 6.1 ENTORNO DE DESARROLLO
-
-> **FRONTEND**
-> 
-
-**Herramientas y Framework**: Se utiliza **React (** `version: '18.3'`) como biblioteca principal para el desarrollo del frontend, junto con **Vite (**`version: vite@5.4.6`**)** como herramienta de construcción rápida y eficiente.
-**Configuración del Entorno de Desarrollo (Vite)**:
-
-- **Archivo `vite.config.js`**: Configurado para definir alias, proxies para la API del backend (por ejemplo, rutas hacia Spring Boot), y manejo de variables de entorno específicas del entorno de desarrollo.
-- **Variables de Entorno**: Uso de un archivo `.env` para configurar variables específicas del entorno, como la URL del backend, claves API, y configuraciones personalizadas para el entorno de desarrollo.
-- **Gestión de Dependencias:** Las dependencias del proyecto se manejan a través de **npm.**
-- **Estilos y Diseño:** Se incluye una configuración inicial para manejar estilos utilizando **CSS Modules.**
-- **Lenguaje de desarrollo**: Typescript.
-
-> **BACKEND**
-> 
-
-**Configuración del Entorno de Desarrollo (Spring Boot):**
-
-- **Archivo `application.yml`: c**onfigurado con las propiedades específicas del entorno de desarrollo, como:
-    - Conexión a la base de datos PostgreSQL (por ejemplo, nombre de la base de datos, usuario y contraseña).
-    - Configuración del puerto del servidor (por defecto, `8080`).
-- **Base de Datos:** Uso de una base de datos PostgreSQL.
-- **Gestión de Dependencias:** Se utiliza **Maven** para gestionar las dependencias.
-- **Control de CORS:** Configurado para permitir solicitudes desde el frontend durante el desarrollo (habilitando CORS para `http://localhost:5173`) .
-- **Variables de Entorno:** Configuración de variables mediante un archivo `.env` para evitar exponer información sensible en los archivos del proyecto.
-- Lenguaje de desarrollo: Java
-
-> **TESTING**
-> 
-- **Frameworks de Testing Utilizados**: Se utilizarán **Mockito** y **JUnit** para realizar pruebas unitarias y de integración en el backend.
-- **Pruebas Automáticas para el Frontend**: Para el frontend, se empleará una combinación de **Jest** y **React Testing Library**.
-- **Ejecución y Automatización**: Se automatizará el 60% de los tests documentados.
-
-Se especifica más información en [[PLAN DE TESTING.](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Testing)](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Testing)
-
-> **PRODUCCIÓN**
-> 
-
-No aplica
-
-[[PLAN DE GESTIÓN DE LA CONFIGURACIÓN](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Gestion-de-la-Configuracion)](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Gestion-de-la-Configuracion)
+[[PLAN DE GESTIÓN DE LA CONFIGURACIÓN](https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Gestion-de-la-Configuracion)]
