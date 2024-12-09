@@ -672,29 +672,4 @@ Link al Cronograma: https://www.notion.so/10c9b2a44d548095b51ad1db5802389c?v=949
 <li><strong>Verificación:</strong> Una vez implementado, el cambio será verificado mediante pruebas específicas para asegurar que cumple con los requisitos y que no introduce nuevos problemas. Si es necesario, se realizará una revisión post-implementación para evaluar el éxito del cambio.</li>
 </ul>
 <h2><strong>8.2 CONTROL DE CONFIGURACIÓN</strong></h2>
-<h3><strong>8.2.0 Identificación de configuraciones:</strong></h3>
-<ul>
-<li><strong>Elementos de Configuración:</strong> Se definirán claramente los elementos que forman parte de la configuración del sistema, como código fuente, documentación, entornos de desarrollo, archivos de configuración, etc.</li>
-<li><strong>Registro:</strong> Cada elemento de configuración será registrado en un sistema de control de versiones (GitHub) que rastree todas las versiones y cambios realizados en los mismos.</li>
-</ul>
-<h3><strong>8.2.1 Control de versiones:</strong></h3>
-<ul>
-<li>
-<p><strong>Sistema de Control de Versiones:</strong> GitHub será el sistema principal para gestionar las versiones del código fuente y otros elementos críticos. Se realizarán dos repositorios distintos, uno para backend y otro para frontend.</p>
-<p>En cada uno de los repositorios se establecerán ramas específicas (branches) para cada una de las tareas que se realizaran en el sprint correspondiente, con reglas claras para el merging de código.</p>
-</li>
-<li>
-<p><strong>Política de Versionado:</strong> Cada cambio que se realice en el sistema llevará un número de versión específico, siguiendo una convención de versionado semántico (por ejemplo, 1.0.0 para una versión mayor inicial, 1.1.0 para una versión menor con nuevas funcionalidades, y 1.1.1 para correcciones de errores) y una breve descripción de qué se realizo en esa versión.</p>
-</li>
-</ul>
-<h3><strong>8.2.2 Auditorías de configuración:</strong></h3>
-<ul>
-<li><strong>Revisiones Periódicas:</strong> Se realizarán auditorías regulares de la configuración para asegurar que todos los cambios están debidamente registrados y que las versiones en uso están alineadas con las decisiones tomadas.</li>
-<li><strong>Documentación:</strong> Los resultados de las auditorías se documentarán y se tomarán acciones correctivas si se encuentran discrepancias.</li>
-</ul>
-<h3><strong>8.2.3 Gestión de entregas (Releases):</strong></h3>
-<ul>
-<li><strong>Plan de Entrega:</strong> Cada release será planificada detalladamente, especificando los Sprints necesarios y las users incluidas en ellos, las  correcciones incluidas, documentación de deuda técnica si hubiera y las pruebas necesarias.</li>
-</ul>
-<!-- notionvc: 9cd6c785-7948-4b1f-ab11-6acf21eb6aed --><!--EndFragment-->
-| GitHub | Se trabajará en ramas. Estas se dividirán en tareas. Por ejemplo: Categoría. En esta rama se realizará todo el desarrollo para esta clase en específico y luego se integrará al proyecto general. | [[Home · juanpid2112/mega_store Wiki (github.com)](https://github.com/juanpid2112/mega_store/wiki)](https://github.com/juanpid2112/mega_store/wiki) |
+Especificado en 
