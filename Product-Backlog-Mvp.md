@@ -87,7 +87,7 @@ Criterios de aceptación:
 - Si se crea un nuevo color con el mismo nombre de uno ya eliminado anteriormente, se recuperará solo el nombre del mismo, es decir, no se creará uno distinto (para evitar duplicaciones).
 - Debe ser posible editar un color.
 
-### USER 6: Historial de precios
+### USER 6: ~~Historial de precios~~
 
 Como administrador quiero tener un detalle de los cambios de precio de los productos para tener un mayor control.
 
@@ -196,7 +196,7 @@ Criterios de Aceptación:
 - El sistema debe enviar alertas cuando el stock de un producto cae por debajo de un umbral definido.
 - Cuando se ingrese al stock de un producto, se debe poder visualizar un cartel con una alerta por un nivel bajo de stock.
 
-### USER 19: Registro de entradas y salidas de stock
+### USER 19: ~~Registro de entradas y salidas de stock~~
 
 Como administrador, quiero registrar entradas y salidas de stock para mantener un control preciso.
 
