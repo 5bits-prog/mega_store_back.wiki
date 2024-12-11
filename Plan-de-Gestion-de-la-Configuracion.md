@@ -164,8 +164,8 @@ necesarios y las users incluidas en ellos, las  correcciones incluidas, document
 <p><strong>TESTING</strong></p>
 </blockquote>
 <ul>
-- **Frameworks de Testing Utilizados para automatización**: Se utilizarán **Mockito** , **JUnit y h2** para realizar pruebas unitarias y de integración en el backend.
-- **Pruebas Automáticas para el Frontend**: Para el frontend se empleará TESTIM.
+<li><strong>Frameworks de Testing Utilizados para automatización</strong>: Se utilizarán **Mockito** , **JUnit y h2** para realizar pruebas unitarias y de integración en el backend.
+<li><strong>Pruebas Automáticas para el Frontend</strong>: Para el frontend se empleará TESTIM.
 <li><strong>Ejecución y Automatización</strong>: Se automatizará el 60% de los tests documentados.</li>
 </ul>
 <p>Se especifica más información en <a href="https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Testing">PLAN DE TESTING.</a></p>
