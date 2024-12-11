@@ -103,7 +103,7 @@ Una vez que el fallo sea resuelto, deberá actualizarse su estado a resuelto.
 
 ### 7.2 SUGERENCIA DE CASOS DE PRUEBA
 
-En caso de que cualquier miembro considere necesario que deben añadirse más casos de pruebas, podrá documentarlos en un Backlog de Sugerencias. Cada sugerencia deberá incluir: 
+En caso de que cualquier miembro considere necesario que deben añadirse más casos de pruebas, podrá documentarlos en un [Backlog de Sugerencias](https://github.com/5bits-prog/mega_store_back/wiki/Backlog-de-sugerencias). Cada sugerencia deberá incluir: 
 
 - Descripción del caso de prueba
 - Tipo y nivel del caso de prueba
