@@ -140,7 +140,6 @@ necesarios y las users incluidas en ellos, las  correcciones incluidas, document
 <strong>Configuración del Entorno de Desarrollo (Vite)</strong>:</p>
 <ul>
 <li><strong>Archivo <code>vite.config.js</code></strong>: Configurado para definir alias, proxies para la API del backend (por ejemplo, rutas hacia Spring Boot), y manejo de variables de entorno específicas del entorno de desarrollo.</li>
-<li><strong>Variables de Entorno</strong>: Uso de un archivo <code>.env</code> para configurar variables específicas del entorno, como la URL del backend, claves API, y configuraciones personalizadas para el entorno de desarrollo.</li>
 <li><strong>Gestión de Dependencias:</strong> Las dependencias del proyecto se manejan a través de <strong>npm.</strong></li>
 <li><strong>Estilos y Diseño:</strong> Se incluye una configuración inicial para manejar estilos utilizando <strong>CSS Modules.</strong></li>
 <li><strong>Lenguaje de desarrollo</strong>: Typescript.</li>
@@ -159,15 +158,14 @@ necesarios y las users incluidas en ellos, las  correcciones incluidas, document
 <li><strong>Base de Datos:</strong> Uso de una base de datos PostgreSQL.</li>
 <li><strong>Gestión de Dependencias:</strong> Se utiliza <strong>Maven</strong> para gestionar las dependencias.</li>
 <li><strong>Control de CORS:</strong> Configurado para permitir solicitudes desde el frontend durante el desarrollo (habilitando CORS para <code>http://localhost:5173</code>) .</li>
-<li><strong>Variables de Entorno:</strong> Configuración de variables mediante un archivo <code>.env</code> para evitar exponer información sensible en los archivos del proyecto.</li>
 <li>Lenguaje de desarrollo: Java</li>
 </ul>
 <blockquote>
 <p><strong>TESTING</strong></p>
 </blockquote>
 <ul>
-<li><strong>Frameworks de Testing Utilizados</strong>: Se utilizarán <strong>Mockito</strong> y <strong>JUnit</strong> para realizar pruebas unitarias y de integración en el backend.</li>
-<li><strong>Pruebas Automáticas para el Frontend</strong>: Para el frontend, se empleará una combinación de <strong>Jest</strong> y <strong>React Testing Library</strong>.</li>
+- **Frameworks de Testing Utilizados para automatización**: Se utilizarán **Mockito** , **JUnit y h2** para realizar pruebas unitarias y de integración en el backend.
+- **Pruebas Automáticas para el Frontend**: Para el frontend se empleará TESTIM.
 <li><strong>Ejecución y Automatización</strong>: Se automatizará el 60% de los tests documentados.</li>
 </ul>
 <p>Se especifica más información en <a href="https://github.com/5bits-prog/mega_store_back/wiki/Plan-de-Testing">PLAN DE TESTING.</a></p>
