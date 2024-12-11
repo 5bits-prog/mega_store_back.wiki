@@ -1,5 +1,8 @@
+
 <html><body>
 <!--StartFragment--><h1>PLAN DE TESTING</h1>
+
+[LINK PARA VISUALIZACIÓN EN NOTION ](https://www.notion.so/PLAN-DE-TESTING-b3a6bdeb35a44d76b66383dc3d26364b?pvs=4)
 <h2>1.0 OBJETIVO</h2>
 <p>El objetivo del plan de testing es establecer los criterios y pruebas a realizar para validar que el producto de software construido satisfaga los requerimientos acordados y tratar de corregir las fallas antes de que llegue al usuario.</p>
 <p>Se testeará todo lo realizado durante el Sprint N°1, N°2 y N°3 que incluye las users incluidas dentro del Product Backlog MVP.</p>
