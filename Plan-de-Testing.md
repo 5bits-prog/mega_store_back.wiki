@@ -123,7 +123,7 @@ En esta sección se define el proceso para manejar los problemas hallados durant
 
 ### 7.1 CASOS DE PRUEBA NO EXITOSOS
 
-Los casos de prueba que resulten fallidos, serán documentados en un Backlog de Fallas. En este será necesario especificar la siguiente información:
+Los casos de prueba que resulten fallidos, serán documentados en un [Backlog de Fallas](https://github.com/5bits-prog/mega_store_back/wiki/Backlog-de-fallas). En este será necesario especificar la siguiente información:
 
 - N° caso de prueba
 - Motivos del fallo
@@ -138,7 +138,7 @@ Una vez que el fallo sea resuelto, deberá actualizarse su estado a resuelto.
 
 ### 7.2 SUGERENCIA DE CASOS DE PRUEBA
 
-En caso de que cualquier miembro considere necesario que deben añadirse más casos de pruebas, podrá documentarlos en un Bakclog de Sugerencias. Cada sugerencia deberá incluir: 
+En caso de que cualquier miembro considere necesario que deben añadirse más casos de pruebas, podrá documentarlos en un Backlog de Sugerencias. Cada sugerencia deberá incluir: 
 
 - Descripción del caso de prueba
 - Tipo y nivel del caso de prueba
