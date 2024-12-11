@@ -1,5 +1,7 @@
 <html><body>
 <!--StartFragment--><h1>PLAN DE GESTIÓN DE LA CONFIGURACIÓN</h1>
+
+[LINK PARA VISUALIZACIÓN EN NOTION](https://www.notion.so/PLAN-DE-GESTI-N-DE-LA-CONFIGURACI-N-124b3397e6c480aab2ffc04e1d2b89b4?pvs=4)
 <h2>1.0 OBJETIVO DEL DOCUMENTO</h2>
 <p>El objetivo de este plan es establecer un conjunto de prácticas y procedimientos para gestionar de forma eficiente las configuraciones del proyecto, asegurando que los cambios realizados sean controlados y documentados adecuadamente. Esto permite mantener la coherencia entre las diferentes versiones del software, minimizar riesgos asociados a errores de configuración y facilitar la colaboración entre los miembros del equipo.</p>
 <h2>2.0 PROCESO DE GESTIÓN DE CONFIGURACIÓN</h2>
