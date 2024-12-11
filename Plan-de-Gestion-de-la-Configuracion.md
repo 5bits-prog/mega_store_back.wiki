@@ -6,7 +6,7 @@
 <p>El objetivo de este plan es establecer un conjunto de prácticas y procedimientos para gestionar de forma eficiente las configuraciones del proyecto, asegurando que los cambios realizados sean controlados y documentados adecuadamente. Esto permite mantener la coherencia entre las diferentes versiones del software, minimizar riesgos asociados a errores de configuración y facilitar la colaboración entre los miembros del equipo.</p>
 <h2>2.0 PROCESO DE GESTIÓN DE CONFIGURACIÓN</h2>
 <h3>2.1 IDENTIFICACIÓN DE CAMBIOS</h3>
-<p>Todos los cambios identificados en el proyecto se registrarán en un Backlog de Cambios. Los cambios serán documentados con la siguiente información:</p>
+<p>Todos los cambios identificados en el proyecto se registrarán en un [Backlog de Cambios](https://github.com/5bits-prog/mega_store_back/wiki/Backlog-de-cambios). Los cambios serán documentados con la siguiente información:</p>
 <ul>
 <li><strong>Versión:</strong> versión actual del sistema en el momento de la solicitud de cambio.</li>
 <li><strong>Descripción del cambio:</strong> breve pero completa descripción del cambio solicitado.</li>
@@ -132,7 +132,7 @@ necesarios y las users incluidas en ellos, las  correcciones incluidas, document
 <li><strong>Plan de rollback:</strong> Validar que el procedimiento de retroceso (rollback) esté documentado y pueda ejecutarse rápidamente en caso de fallas.</li>
 </ol>
 <h2>5.0 MANTENIMIENTO DE LA CONFIGURACIÓN</h2>
-<p>El equipo mantendrá una lista de todas las configuraciones relevantes, como dependencias del sistema, configuraciones de entorno y versiones de herramientas, en un archivo de configuración centralizado (por ejemplo, <code>README.md</code> o un archivo <code>.env</code> para variables de entorno sensibles). Este archivo debe actualizarse conforme cambien las configuraciones o requisitos del proyecto.</p>
+<p>El equipo mantendrá una lista de todas las configuraciones relevantes, como dependencias del sistema, configuraciones de entorno y versiones de herramientas, en un archivo de configuración centralizado (por ejemplo, <code>README.md</code>). Este archivo debe actualizarse conforme cambien las configuraciones o requisitos del proyecto.</p>
 <h2>6.0 ESTRATEGIAS PARA GESTIONAR CONFIGURACIONES DE ENTORNOS DE DESARROLLO, TESTING Y PRODUCCIÓN</h2>
 <h3>6.1 ENTORNO DE DESARROLLO</h3>
 <blockquote>
@@ -141,7 +141,6 @@ necesarios y las users incluidas en ellos, las  correcciones incluidas, document
 <p><strong>Herramientas y Framework</strong>: Se utiliza <strong>React (</strong> <code>version: '18.3'</code>) como biblioteca principal para el desarrollo del frontend, junto con <strong>Vite (</strong><code>version: vite@5.4.6</code><strong>)</strong> como herramienta de construcción rápida y eficiente.
 <strong>Configuración del Entorno de Desarrollo (Vite)</strong>:</p>
 <ul>
-<li><strong>Archivo <code>vite.config.js</code></strong>: Configurado para definir alias, proxies para la API del backend (por ejemplo, rutas hacia Spring Boot), y manejo de variables de entorno específicas del entorno de desarrollo.</li>
 <li><strong>Gestión de Dependencias:</strong> Las dependencias del proyecto se manejan a través de <strong>npm.</strong></li>
 <li><strong>Estilos y Diseño:</strong> Se incluye una configuración inicial para manejar estilos utilizando <strong>CSS Modules.</strong></li>
 <li><strong>Lenguaje de desarrollo</strong>: Typescript.</li>
