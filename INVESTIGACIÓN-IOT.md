@@ -1,3 +1,4 @@
+[LINK PARA VISUALIZACIÓN EN NOTION](https://www.notion.so/INVESTIGACI-N-IOT-124b3397e6c48039bddfc4229364e8c1?pvs=4)
 ## **Presentación del Tema**
 
 El Internet de las Cosas (IoT) ha revolucionado múltiples industrias, incluido el comercio electrónico, al conectar dispositivos físicos con sistemas digitales para recopilar datos en tiempo real, automatizar procesos y ofrecer experiencias personalizadas. Esta tecnología permite mejorar la experiencia del cliente, optimizar la gestión de recursos y ofrecer soluciones innovadoras que integran los canales en línea y físicos.
