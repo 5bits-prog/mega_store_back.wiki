@@ -58,6 +58,7 @@ Se utilizará <strong>JUnit</strong>, una plataforma ampliamente utilizada para 
 <p><strong>MOCKITO</strong></p>
 <p>Se utilizó Mockito, una librería de mocking ampliamente utilizada en pruebas unitarias en Java. Su principal objetivo es crear objetos simulados (mock objects) para probar la interacción entre componentes del sistema sin necesidad de depender de implementaciones reales, como bases de datos, servicios web o APIs externas.</p>
 <h3>4.3 REPOSITORIO</h3>
+A continuación se especifica el link al repositorio de los test automatizados
 <p><a href="https://github.com/5bits-prog/mega_store_back">https://github.com/5bits-prog/mega_store_back</a></p>
 <h2>5.0 PRUEBAS MANUALES</h2>
 <p>Para las pruebas manuales, utilizaremos <strong>Postman</strong>, una herramienta que nos permitirá realizar pruebas exhaustivas de las APIs y verificar su correcto funcionamiento. A través de <strong>Postman</strong>, realizaremos pruebas de los endpoints, validando las respuestas, verificando los códigos de estado HTTP y asegurándonos de que los datos retornados sean correctos y estén formateados adecuadamente.</p>
@@ -80,44 +81,8 @@ I | Nivel integración
 S | Nivel de sistema
 
 <html><body>
-<!--StartFragment--><h2>7.0 PLAN DE GESTIÓN DE INCIDENCIAS</h2>
-<p>En esta sección se define el proceso para manejar los problemas hallados durante las pruebas.</p>
-<h3>7.1 CASOS DE PRUEBA NO EXITOSOS</h3>
-<p>Los casos de prueba que resulten fallidos, serán documentados en un Backlog de Fallas. En este será necesario especificar la siguiente información:</p>
-<ul>
-<li>N° caso de prueba</li>
-<li>Motivos del fallo</li>
-<li>Estimación de la prioridad (esta la determinará el tester y luego será validada por los demás miembros)</li>
-<li>Estado del fallo (abierto o resuelto)</li>
-</ul>
-<p>En caso de que la prioridad sea alta, se resolverá el fallo antes de la entrega del Sprint en curso.</p>
-<p>En caso de una prioridad media o baja, se postergará la resolución de los fallos en el próximo Sprint</p>
-<p>Una vez que el fallo sea resuelto, deberá actualizarse su estado a resuelto.</p>
-<h3>7.2 SUGERENCIA DE CASOS DE PRUEBA</h3>
-<p>En caso de que cualquier miembro considere necesario que deben añadirse más casos de pruebas, podrá documentarlos en un Bakclog de Sugerencias. Cada sugerencia deberá incluir:</p>
-<ul>
-<li>Descripción del caso de prueba</li>
-<li>Tipo y nivel del caso de prueba</li>
-<li>Razones que justifican la importancia de la sugerencia</li>
-<li>Nivel de prioridad (definido por quien haga la sugerencia)</li>
-</ul>
-<p>En caso de que la sugerencia tenga un nivel de prioridad alto, el tester será el encargado de evaluar si es necesario o no incluir el caso de prueba antes de la entrega del primer Sprint.</p>
-<p>En caso de que el nivel de prioridad sea bajo o medio, el tester evaluará la inclusión del test de prueba en el siguiente Sprint</p>
-<p>El backlog de sugerencias será revisado semanalmente por el tester para segurar una actualización constante y la incorporación de mejoras relevantes</p>
-<h3>7.3 TABLA DE PRIORIDAD</h3>
 
-PRIORIDAD | DESCRIPCIÓN
--- | --
-Alta | Fallas que afectan funcionalidades críticas del sistema y que impactan directamente en otras funcionalidades ya existentes. Sin resolver estas fallas, el producto no proporciona el valor esperado al finalizar el Sprint, comprometiendo el objetivo del mismo.
-Media | Fallas que afectan parcialmente el funcionamiento de algunas funcionalidades, pero no impiden que continúen operando. Estas fallas suelen manifestarse en casos específicos o poco frecuentes, sin afectar los flujos principales de uso.
-Baja | Fallas menores que no afectan la funcionalidad principal del sistema, sino que están relacionadas con aspectos estéticos o de experiencia de usuario. Aun con estos problemas, el sistema cumple con sus objetivos funcionales.
-
-
-<p><strong>Imagen Scenario (S-U9PD-014):</strong></p>
-<p>Dentro de la implementación anterior de registro de producto, por lo tanto es la misma imagen.</p>
-<!-- notionvc: e327cbb4-085d-4eac-907e-c6023081312e --><!--EndFragment-->
-</body>
-</html>## 7.0 PLAN DE GESTIÓN DE INCIDENCIAS
+## 7.0 PLAN DE GESTIÓN DE INCIDENCIAS
 
 En esta sección se define el proceso para manejar los problemas hallados durante las pruebas.
 
