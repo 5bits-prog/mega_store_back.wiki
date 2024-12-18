@@ -135,6 +135,9 @@ Criterios de Aceptación:
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
 - Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
+-La contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
+-Contraseña y confirmación de contraseña deben coincidir
+
 
 ### ~~USER 9: Actualización de información personal~~
 
@@ -146,6 +149,13 @@ Criterios de Aceptación:
 - Los campos editables deben incluir: nombre, dirección de correo electrónico, dirección de envío y número de teléfono.
 - Los cambios deben ser guardados y actualizados en la base de datos.
 - La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
+- Se deben validar los campos con las mismas condiciones que el registro:
+    -Nombre debe ser obligatorio, no puede tener mas de 100 caracteres, no permite espacios consecutivos
+    -Email debe tener un formato válido, ser obligatorio, no permite espacios consecutivso
+    -Direccion envío no puede superar los 100 caracteres
+    -Nro telefono debe tener entre 8 y 15 digitos y ser un número
+
+
 
 ### USER 10: Recuperación de contraseña
 
