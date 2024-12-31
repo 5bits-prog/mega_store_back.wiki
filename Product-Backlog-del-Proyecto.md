@@ -166,7 +166,7 @@ Criterios de Aceptación:
 - Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, dirección de envío, número de teléfono, contraseña y confirmación de contraseña.
 - Nombre y número de teléfono deberán ser una cadena de caracteres.
 - Nombre deberá tener mínimo 1 y máximo 100 caracteres.
-- Dirección de envío deberá ser una cadena alfanumérica de al menos 5 caracteres y máximo 100.
+- Dirección de envío deberá ser una cadena alfanumérica de máximo 100 caracteres.
 - Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
 - El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email).
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
@@ -186,6 +186,7 @@ Criterios de Aceptación:
 
 - Debe existir una sección de "Perfil" donde los clientes puedan ver y editar su información personal.
 - Los campos editables deben incluir: nombre, dirección de correo electrónico, dirección de envío y número de teléfono.
+- Los cambos deben cumplir con los mismos requisitos que en el registro en cuanto a cantidad máxima y mínima de caracteres, si se permiten números,etc.
 - Los cambios deben ser guardados y actualizados en la base de datos.
 - La información de contacto actualizada debe reflejarse en futuras órdenes y comunicaciones.
 - El usuario debe tener permiso para editar los campos
