@@ -128,15 +128,20 @@ Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para 
 Criterios de Aceptación:
 
 - Debe existir un formulario de registro que incluya: nombre, dirección de correo electrónico, dirección de envío, número de teléfono, contraseña y confirmación de contraseña.
-- Nombre y número de teléfono deberán ser una cadena de caracteres.
-- Dirección de envío deberá ser una cadena alfanumérica
-- Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
 - El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email).
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
 - Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
--La contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
--Contraseña y confirmación de contraseña deben coincidir
+-Se deben validar los siguientes campos:
+    -Nombre debe ser obligatorio, no puede tener mas de 100 caracteres, no permite espacios consecutivos
+    -Email debe tener un formato válido, ser obligatorio, no permite espacios consecutivso
+    -Direccion envío no puede superar los 100 caracteres
+    -Nro telefono debe tener entre 8 y 15 digitos y ser un número
+    -Nombre y número de teléfono deberán ser una cadena de caracteres.
+    -Dirección de envío deberá ser una cadena alfanumérica
+    -Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
+    -La contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
+    -Contraseña y confirmación de contraseña deben coincidir
 
 
 ### ~~USER 9: Actualización de información personal~~
