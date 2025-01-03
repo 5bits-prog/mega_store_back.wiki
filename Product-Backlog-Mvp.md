@@ -134,13 +134,13 @@ Criterios de Aceptación:
 - Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
 -Se deben validar los siguientes campos:
     -Nombre debe ser obligatorio, no puede tener mas de 100 caracteres, no permite espacios consecutivos
-    -Email debe tener un formato válido, ser obligatorio, no permite espacios consecutivso
+    -Email debe tener un formato válido, ser obligatorio, no permite espacios consecutivsohttps://github.com/5bits-prog/mega_store_back/wiki/_new
     -Direccion envío no puede superar los 100 caracteres
     -Nro telefono debe tener entre 8 y 15 digitos y ser un número
     -Nombre y número de teléfono deberán ser una cadena de caracteres.
     -Dirección de envío deberá ser una cadena alfanumérica
     -Todos los campos son obligatorios exceptuando número de teléfono y dirección de envío.
-    -La contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
+    -La contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres alfanuméricos, al menos una mayúscula, una minúscula y un número.
     -Contraseña y confirmación de contraseña deben coincidir
 
 
