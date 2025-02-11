@@ -4,7 +4,7 @@
 * En el historial de precios falta quién realizó el cambio
 * Historial de precios ordenado cronologicamente?
 * eliminar usuario con compra asociada?
-* modificar recuperación de contraseña
+* modificar user recuperación de contraseña
 * forma de pago en el carrito
 * búsqueda especifica (productos, sucursales, categorias, etc)
 * filtros
