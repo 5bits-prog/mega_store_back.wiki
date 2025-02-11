@@ -29,7 +29,7 @@ y solucionamos un inconveniente en el Sprint Review con el cliente.
 
 
 ## 5. ¿El equipo completó todas las tareas del sprint?
-- Pendiente.
+- No, existe deuda técnica.
 
 ## 6. ¿Se alcanzó el objetivo del sprint (Sprint Goal)?
 - Pendiente.
