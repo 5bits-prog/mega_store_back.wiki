@@ -8,4 +8,5 @@
 * forma de pago en el carrito
 * búsqueda especifica (productos, sucursales, categorias, etc)
 * filtros
+* cuando pones un usuario que no existe en el login, el error que sale es "objeto no encontrado". Modificar
 
