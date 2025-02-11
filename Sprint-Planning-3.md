@@ -25,23 +25,23 @@ Alertas de stock (3 puntos)**
 Como administrador, quiero recibir alertas cuando los niveles de Stock de un producto sean bajos para reabastecer a tiempo.
 
 **USER 19: 
-Registro de entradas y salidas de stock (5 puntos) **
+Registro de entradas y salidas de stock (5 puntos)**
 Como administrador, quiero registrar entradas y salidas de stock para mantener un control preciso.
 
 **USER 21: 
-Consultar stock de productos (1 punto) **
+Consultar stock de productos (1 punto)**
 Como administrador quiero visualizar el un listado de productos con su respectivo stock y nivel de reposición de los mismos (bajo, medio, alto) de un usuario para tener un mayor control de inventario.
 
-**USER 35 (8 puntos): 
-Generación de informes de ventas**
+**USER 35: 
+Generación de informes de ventas  (8 puntos)**
 Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
 
-**USER 36 (8 puntos): 
-Generación de informes de clientes**
+**USER 36 : 
+Generación de informes de clientes (8 puntos)**
 Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
 
-**USER 37 (5 puntos): 
-Exportación de informes**
+**USER 37 : 
+Exportación de informes (5 puntos)**
 Como administrador, quiero exportar informes en formatos comunes como PDF para compartirlos con otros equipos.
 
 **Total de puntos: 56**
