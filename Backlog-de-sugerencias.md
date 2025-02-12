@@ -6,7 +6,7 @@
 * eliminar usuario con compra asociada?
 * modificar user recuperación de contraseña
 * forma de pago en el carrito
-* búsqueda especifica (productos, sucursales, categorias, etc)
+* búsqueda especifica (productos, sucursales, categorias, etc) -> **EN PROCESO (Ro)**
 * filtros
 * cuando pones un usuario que no existe en el login, el error que sale es "objeto no encontrado". Modificar
 * definir una única tipografía
