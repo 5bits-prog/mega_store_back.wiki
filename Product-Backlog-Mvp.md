@@ -186,7 +186,7 @@ Criterios de aceptación:
 
 ### GESTIÓN DE PEDIDOS
 
-### USER 15: Carrito de compras
+### ~~USER 15: Carrito de compras~~
 
 Como cliente, quiero poder agregar productos a mi carrito de compras y proceder al pago para completar mi compra.
 
@@ -256,7 +256,7 @@ Criterios de Aceptación:
 - Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio de la venta, y productos favoritos.
 - Las estadísticas deben ser visualizables en gráficos de barras para facilitar la identificación de tendencias.
 
-### USER 37: Exportación de informes
+### ~~USER 37: Exportación de informes~~
 
 Como administrador, quiero exportar informes en formatos comunes como PDF para compartirlos con otros equipos.
 
@@ -264,7 +264,7 @@ Criterios de Aceptación:
 
 - Todos los informes deben tener una opción para ser exportados a formatos PDF.
 - Los archivos exportados deben mantener la integridad de los datos y el formato.
-- Debe ser posible programar la generación y exportación de informes
+
 
 
 > TOTAL USERS: 18
