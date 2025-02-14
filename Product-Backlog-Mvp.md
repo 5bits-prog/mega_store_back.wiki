@@ -243,7 +243,7 @@ Como administrador, quiero generar informes de ventas para analizar el rendimien
 
 Criterios de Aceptación:
 
-- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual, anual).
+- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual, anual). rango de fecha!
 - Los informes deben incluir métricas como ventas totales y productos más vendidos.
 - Los informes deben poder visualizarse en gráficos de barras.
 
