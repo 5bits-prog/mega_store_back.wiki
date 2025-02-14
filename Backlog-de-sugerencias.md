@@ -2,7 +2,7 @@
 * Agregar más caracteres en la descripción del producto (comas, acentos, puntos)
 * Eliminar categoria asignada a un producto?
 * En el historial de precios falta quién realizó el cambio
-* Historial de precios ordenado cronologicamente?
+* ~~Historial de precios ordenado cronologicamente~~
 * eliminar usuario con compra asociada?
 * modificar user recuperación de contraseña
 * forma de pago en el carrito
