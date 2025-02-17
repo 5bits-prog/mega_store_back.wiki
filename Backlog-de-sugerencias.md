@@ -1,4 +1,4 @@
-* Mostrar confirmación antes de eliminar un producto
+* ~~Mostrar confirmación antes de eliminar un producto~~~~
 * ~~Agregar más caracteres en la descripción del producto (comas, acentos, puntos)~~
 * Eliminar categoria asignada a un producto?
 * En el historial de precios falta quién realizó el cambio
