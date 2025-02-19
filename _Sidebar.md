@@ -24,8 +24,8 @@
 ***
 **SPRINT N° 2**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-2)
-* [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica)
-* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
+* [Deuda Técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Tecnica2)
+* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva2)
 * [Reporte de Revisión](https://github.com/juanpid2112/mega_store/wiki/Reporte-de-Revision)
 
 ***
