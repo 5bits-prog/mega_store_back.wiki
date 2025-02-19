@@ -237,15 +237,18 @@ Criterios de aceptación:
 - Se podrá filtrar por producto y por nivel de reposición.
 ### **GESTIÓN DE INFORMES**
 
-### USER 35: Generación de informes de ventas
+### ~~USER 35: Generación de informes de ventas~~
 
 Como administrador, quiero generar informes de ventas para analizar el rendimiento de la tienda
 
 Criterios de Aceptación:
 
-- Debe haber un panel de informes que permita generar reportes de ventas por período (diario, semanal, mensual, anual). rango de fecha!
-- Los informes deben incluir métricas como ventas totales y productos más vendidos.
+- Debe haber un panel de informes que permita generar reportes de ventas totales por período (diario, mensual, anual)
+- Debe poder ingresarse un rango de fecha desde hasta
+- Los informes deben incluir métricas como ventas totales y top ten de productos más vendidos.
 - Los informes deben poder visualizarse en gráficos de barras.
+- Deben realizarse validaciones como: fechaDesde < fechaHasta, campos fecha y tipo estadistisca obligatorios.
+- Se limitará la visualización diaria a 40 días y la mensual a 40 meses.
 
 ### USER 36: Generación de informes de clientes
 
