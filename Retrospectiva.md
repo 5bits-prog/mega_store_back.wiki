@@ -27,6 +27,7 @@ El objetivo principal es optimizar los procesos, la colaboración y la calidad d
 - Mejorar el Testing.
 - Dividir mejor las tareas a realizar por cada integrante.
 - Revisar detalles de las Users.
+- El tamaño del úlitmo sprint fue muy grande (faltó mejor planificación del desarrollo del proyecto)
 
 
 ## 5. ¿El equipo completó todas las tareas del sprint?
