@@ -95,8 +95,7 @@ Como administrador quiero tener un detalle de los cambios de precio de los produ
 Criterios de Aceptación:
 
 - Se deberá poder visualizar todos los cambios de precio realizados a un producto.
-- Se deberá mostrar la fecha de modificación, el monto y el usuario que realizó el cambio.
-- Se podrá filtrar por fecha y usuario.
+- Se deberá mostrar la fecha de modificación y el monto.
 - La lista se ordenará por defecto cronológicamente (del cambio más reciente al más antiguo).
 - Deberá existir un botón de historial en cada producto que permita visualizar el listado de precios.
 
@@ -109,8 +108,8 @@ Como administrador quiero poder registrar las distintas sucursales en la platafo
 
 Criterios de Aceptación
 
-- Debe existir un formulario de registro que incluya: Nombre, descripción.
-- Nombre y descripción deben ser campos de caracteres alfanuméricos.
+- Debe existir un formulario de registro que incluya: Nombre.
+- Nombre debe ser un campo de caracteres alfanuméricos.
 - El nombre de la sucursal debe ser único.
 - Nombre es un campo obligatorio.
 - Se debe poder eliminar una sucursal a la cual no haya ningún producto asociado.
@@ -123,7 +122,7 @@ Criterios de Aceptación
 
 ### ~~USER 8: Registro de usuario~~
 
-Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de pedidos.
+Como cliente, quiero poder registrarme y crear una cuenta en la plataforma para realizar compras y acceder a mi historial de compras.
 
 Criterios de Aceptación:
 
@@ -131,7 +130,7 @@ Criterios de Aceptación:
 - El correo electrónico debe ser único (que no exista en la BD nuestra) y validado (que tenga formato email).
 - Después del registro se implementa como control de seguridad adicional la verificación en dos pasos. Después de ingresar la contraseña, el sistema enviará un código de verificación único al correo electrónico registrado del usuario. El usuario deberá ingresar este código en la aplicación para completar el inicio de sesión. Este código será válido por un tiempo limitado (15 minutos) y solo podrá usarse una vez.
 - Los clientes deben poder iniciar sesión con sus credenciales después de activar su cuenta.
-- Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra.
+- Un usuario podrá eliminarse lógicamente siempre y cuando no tenga asociado una compra. (Deuda)
 -Se deben validar los siguientes campos:
     -Nombre debe ser obligatorio, no puede tener mas de 100 caracteres, no permite espacios consecutivos
     -Email debe tener un formato válido, ser obligatorio, no permite espacios consecutivsohttps://github.com/5bits-prog/mega_store_back/wiki/_new
@@ -169,11 +168,11 @@ Como cliente, quiero recuperar mi contraseña en caso de olvido para acceder nue
 Criterios de Aceptación:
 
 - Debe haber un enlace "¿Olvidaste tu contraseña?" en la página de inicio de sesión.
-- El cliente debe poder ingresar su dirección de correo electrónico para recibir un enlace de restablecimiento.
-- Al hacer clic en el enlace de restablecimiento, el cliente debe ser redirigido a una página donde pueda ingresar una nueva contraseña.
+- El cliente debe poder ingresar su dirección de correo electrónico para recibir un código de restablecimiento.
+- Al recibir el código lo ingresara y deberá ingresar la nueva contraseña.
 - La nueva contraseña debe cumplir con los requisitos de seguridad definidos: deberá tener longitud mínima de 8 caracteres, al menos una mayúscula, una minúscula y un número.
 
-### USER 12: Gestión de usuarios
+### USER 12: Gestión de usuarios (Deuda)
 
 Como administrador de la aplicación, quiero poder gestionar los roles de usuario y sus permisos correspondientes, para asegurar que cada usuario tenga acceso solo a las funcionalidades y datos necesarios para su trabajo.
 
@@ -209,8 +208,8 @@ Como administrador, quiero recibir alertas cuando los niveles de Stock de un pro
 
 Criterios de Aceptación:
 
-- El sistema debe enviar alertas cuando el stock de un producto cae por debajo de un umbral definido.
-- Cuando se ingrese al stock de un producto, se debe poder visualizar un cartel con una alerta por un nivel bajo de stock.
+- El sistema debe enviar alertas mediante email cuando el stock de un producto cae por debajo de un umbral definido.
+- Cuando se ingrese al stock de un producto, se debe poder visualizar una alerta por un nivel bajo/medio de stock.
 
 ### USER 19: ~~Registro de entradas y salidas de stock~~
 
@@ -221,7 +220,7 @@ Criterios de Aceptación:
 - Se deberá ingresar el ID o nombre del producto
 - Se deberá seleccionar un producto y la opción modificar stock
 - Se deberá seleccionar la opción de ingresar o egresar stock (solo se podrá elegir una)
-- Debe haber un formulario con los campos: Cantidad a ingresar o egresar, razón del ajuste.
+- Debe haber un formulario con los campos: Cantidad a ingresar o egresar.
 - Se deberá guardar la fecha y hora de modificación del stock de forma automática
 - Se deberá calcular y mostrar el nuevo stock del producto
 - Se debe confirmar la operación y actualizar el stock del producto en la base de datos
@@ -234,7 +233,6 @@ Como administrador quiero visualizar el un listado de productos con su respectiv
 Criterios de aceptación:
 
 - Se deberá listar todos los productos junto con su stock actual y su nivel de reposición
-- Se podrá filtrar por producto y por nivel de reposición.
 ### **GESTIÓN DE INFORMES**
 
 ### ~~USER 35: Generación de informes de ventas~~
@@ -256,7 +254,7 @@ Como administrador, quiero ver estadísticas sobre el comportamiento de los clie
 
 Criterios de Aceptación:
 
-- Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio de la venta, y productos favoritos.
+- Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio de la venta.
 - Las estadísticas deben ser visualizables en gráficos de barras para facilitar la identificación de tendencias.
 
 ### ~~USER 37: Exportación de informes~~
