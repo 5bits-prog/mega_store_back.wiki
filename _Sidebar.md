@@ -31,7 +31,9 @@
 ***
 **SPRINT N° 3**
 * [Sprint Planning](https://github.com/juanpid2112/mega_store/wiki/Sprint-Planning-3)
-* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva)
+* [Deuda técnica](https://github.com/juanpid2112/mega_store/wiki/Deuda-Técnica3)
+* [Retrospectiva](https://github.com/juanpid2112/mega_store/wiki/Retrospectiva3)
+
 ***
 **DOCUMENTACIÓN FRONTEND**
 * [Componentes Visuales](https://github.com/juanpid2112/mega_store/wiki/Visual)
