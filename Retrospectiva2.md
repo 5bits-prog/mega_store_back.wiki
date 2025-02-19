@@ -1,4 +1,3 @@
-# Retrospectiva de Sprint (29/09/24)
 # Retrospectiva de Sprint (11/12/24)
 
 ## 1. Objetivo
