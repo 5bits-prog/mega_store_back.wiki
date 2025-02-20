@@ -202,7 +202,7 @@ Criterios de Aceptación:
 
 ### **GESTIÓN DE STOCK**
 
-### USER 18: Alertas de stock
+### ~~USER 18: Alertas de stock~~
 
 Como administrador, quiero recibir alertas cuando los niveles de Stock de un producto sean bajos para reabastecer a tiempo.
 
@@ -226,7 +226,7 @@ Criterios de Aceptación:
 - Se debe confirmar la operación y actualizar el stock del producto en la base de datos
 - La cantidad a ingresar o egresar deberá ser > 0
 
-### USER 21: Consultar stock de productos
+### ~~USER 21: Consultar stock de productos~~
 
 Como administrador quiero visualizar el un listado de productos con su respectivo stock y nivel de reposición de los mismos (bajo, medio, alto) de un usuario para tener un mayor control de inventario.
 
@@ -248,7 +248,7 @@ Criterios de Aceptación:
 - Deben realizarse validaciones como: fechaDesde < fechaHasta, campos fecha y tipo estadistisca obligatorios.
 - Se limitará la visualización diaria a 40 días y la mensual a 40 meses.
 
-### USER 36: Generación de informes de clientes
+### ~~USER 36: Generación de informes de clientes~~
 
 Como administrador, quiero ver estadísticas sobre el comportamiento de los clientes para identificar tendencias y patrones
 
@@ -256,6 +256,7 @@ Criterios de Aceptación:
 
 - Debe haber una sección de análisis de clientes que muestre datos como frecuencia de compra, valor promedio de la venta.
 - Las estadísticas deben ser visualizables en gráficos de barras para facilitar la identificación de tendencias.
+- Debe poder seleccionarse que tipo de estadística quiere visualizarse.
 
 ### ~~USER 37: Exportación de informes~~
 
