@@ -161,7 +161,7 @@ Criterios de Aceptación:
 
 
 
-### USER 10: Recuperación de contraseña
+### ~~USER 10: Recuperación de contraseña~~
 
 Como cliente, quiero recuperar mi contraseña en caso de olvido para acceder nuevamente a mi cuenta.
 
