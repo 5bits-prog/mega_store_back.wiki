@@ -3,7 +3,7 @@
 * Fecha finalización: 20/02/2025
 
 ## 1. OBJETIVO DEL SPRINT:
-Terminar la deuda técnica generada en el sprint anterior. Desarrollar las funcionalidades de recuperación de contraseña, gestión de usuarios, carrito de compras, stock y estadísticas . Realizar el testing correspondiente para validar que el backend y frontend funcionan según lo esperado.
+Desarrollar las funcionalidades de recuperación de contraseña, gestión de usuarios, carrito de compras, stock y estadísticas . Realizar el testing correspondiente para validar que el backend y frontend funcionan según lo esperado.
 
 ## 2. USERS INCLUIDAS:
 
