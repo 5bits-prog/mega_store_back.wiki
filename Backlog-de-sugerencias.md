@@ -8,7 +8,7 @@
 * ~~filtros~~
 * cuando pones un usuario que no existe en el login, el error que sale es "objeto no encontrado". Modificar
 * definir una única tipografía
-* el admin de productos me aparece desordenado
+* ~~el admin de productos me aparece desordenado~~
 * ver la validación de caracteres de la descripción del producto
 * ~~recup de contraseña faltan validaciones~~
 * centrar el precio del producto 
