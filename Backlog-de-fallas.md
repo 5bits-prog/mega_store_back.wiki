@@ -13,7 +13,7 @@ FRONTEND
 * Nro caso prueba: Scenario(S-U9PD-014): Intentar guardar información con campos completos y formato inválido.
 * Motivos del fallo:  Solo el registro del producto no permitía guardar, por el formato del precio, de los distintos stock (Mínimo, Medio, Actual) y el nombre alfanumérico que no aceptaba ninguno (menor, mayor o igual a 100 caracteres).
 * Prioridad: alta
-* Estado: abierto
+* Estado: Cerrado (20-02-2025)
 
 
 
