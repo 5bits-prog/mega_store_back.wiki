@@ -10,6 +10,6 @@
 * definir una única tipografía
 * el admin de productos me aparece desordenado
 * ver la validación de caracteres de la descripción del producto
-* recup de contraseña faltan validaciones
+* ~~recup de contraseña faltan validaciones~~
 * centrar el precio del producto 
 
