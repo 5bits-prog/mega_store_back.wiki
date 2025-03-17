@@ -1,30 +1,30 @@
 # Modelo `Color`
 
-El modelo `Color` representa una entidad de una categoría en el sistema. A continuación, se describen sus atributos y métodos.
+El modelo `Color` representa una entidad de un color en el sistema. A continuación, se describen sus atributos y métodos.
 
 ## Atributos
 
 *  **`id`** (`Integer`):
-* *  Clave primaria de la categoría.
+* *  Clave primaria del color.
 * *  Se genera automáticamente con la estrategia `GenerationType.IDENTITY`.
 
 *  **`nombre`** (`String`):
-* *  Nombre de la categoría.
+* *  Nombre del color.
 * *  Tiene una longitud mínima de 1 carácter y máxima de 100 caracteres.
 * *  No puede ser nulo.
 
 *  **`fechaEliminacion`** (`LocalDateTime`):
-* *  Representa la fecha en la que la categoría fue eliminada (si es que lo fue).
-* *  Puede ser `null` si la categoría no está eliminada.
+* *  Representa la fecha en la que el color fue eliminado (si es que lo fue).
+* *  Puede ser `null` si el color no está eliminado.
 
 ---
 
 # Endpoints
 
-## 1. Crear una Categoría
+## 1. Crear un Color
 
 *  **Endpoint:** `POST /products/color`
-*  **Descripción:** Crea una nueva categoría en el sistema.
+*  **Descripción:** Crea un nuevo color en el sistema.
 *  **Cuerpo de la Solicitud:**
 * *  `nombre`: string (obligatorio, máximo 100 caracteres)
 ```json
@@ -33,7 +33,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 *  **Respuestas:**
-*  **201 Created**: Categoría creada exitosamente (Esto aplica tanto para cuando se crea una color, o cuando se quiere crear una color con el mismo nombre que una color eliminada, en ese caso lo que se hace es recuperar dicha color).
+*  **201 Created**: Color creado exitosamente (Esto aplica tanto para cuando se crea una color, o cuando se quiere crear una color con el mismo nombre que un color eliminado, en ese caso lo que se hace es recuperar dicho color).
 ```json
 {
   "status": 201,
@@ -46,13 +46,13 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 *  **400 Bad Request**: 
-* *  No se envió un nombre para la categoría.
+* *  No se envió un nombre para el color.
 ```json
 {
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "No se envió un nombre para la categoría."
+  "errors": "No se envió un nombre para el color."
 }
 ```
 * *  El nombre contiene caracteres no permitidos.
@@ -70,7 +70,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "Ya existe una categoría con este nombre."
+  "errors": "Ya existe un color con este nombre."
 }
 ```
 *  **400 Error inesperado**: Error en el servicio.
@@ -93,10 +93,10 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 ```
 ---
 
-## 2. Actualizar una Categoría
+## 2. Actualizar un Color
 
 *  **Endpoint:** `PUT /products/color`
-*  **Descripción:** Actualiza una categoría existente en el sistema.
+*  **Descripción:** Actualiza un color existente en el sistema.
 *  **Cuerpo de la Solicitud:**
 * *  `id`: integer (obligatorio)
 * *  `nombre`: string (obligatorio, máximo 100 caracteres)
@@ -107,7 +107,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 *  **Respuestas:**
-*  **201 Created**: Categoría actualizada exitosamente.
+*  **201 Created**: Color actualizado exitosamente.
 ```json
 {
   "status": 200,
@@ -119,17 +119,17 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "errors": null
 }
 ```
-*  **404 Not Found**: El ID no corresponde a ninguna categoría.
+*  **404 Not Found**: El ID no corresponde a ningun color.
 ```json
 {
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "errors": "No se encontró la categoría con el ID."
+  "errors": "No se encontró el color con el ID."
 }
 ```
 *  **400 Bad Request**: 
-* *  La categoría no se puede modificar porque está eliminada.
+* *  El color no se puede modificar porque está eliminado.
 ```json
 {
   "status": 400,
@@ -138,13 +138,13 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "errors": "No se puede modificar un objeto que está eliminado."
 }
 ```
-* *  La categoría debe tener un nombre.
+* *  El color debe tener un nombre.
 ```json
 {
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "La color debe de tener un nombre."
+  "errors": "El color debe de tener un nombre."
 }
 
 ```
@@ -157,13 +157,13 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "errors": "El nombre debe estar formado únicamente por letras y números."
 }
 ```
-* *  Ya existe una categoría con este nombre.
+* *  Ya existe un color con este nombre.
 ```json
 {
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "Ya existe una categoría con este nombre."
+  "errors": "Ya existe un color con este nombre."
 }
 ```
 *  **400 Error inesperado**: Error en el servicio.
@@ -185,14 +185,14 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 ---
-## 3. Eliminar una Categoría 
+## 3. Eliminar un Color 
 
 *  **Endpoint:** `DELETE /products/color/{id}`
-*  **Descripción:** Eliminar una color.
+*  **Descripción:** Eliminar un color.
 *  **Parámetros de Ruta:**
 * *  `id`: integer (obligatorio)
 *  **Respuestas:**
-*  **200 OK**: Categoría eliminada exitosamente.
+*  **200 OK**: Color eliminado exitosamente.
 ```json
 {
   "status": 200,
@@ -206,22 +206,22 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 *  **400 Bad Request**: 
-* *  La categoría ya está eliminada.
+* *  El color ya está eliminado.
 ```json
 {
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "La categoría ya se encuentra eliminada, se debe enviar el id de una categoría no eliminada."
+  "errors": "El color ya se encuentra eliminado, se debe enviar el id de un color no eliminado."
 }
 ```
-* *  **404 Not Found**: El ID no corresponde a ninguna categoría.
+* *  **404 Not Found**: El ID no corresponde a ningún color.
 ```json
 {
   "status": 404,
   "message": "Error: Not Found.",
   "data": null,
-  "errors": "El id no corresponde a ninguna categoría, se debe enviar el id de una categoría existente."
+  "errors": "El id no corresponde a ningun color, se debe enviar el id de un color existente."
 }
 ```
 *  **500 Error inesperado**: Error en el servicio.
@@ -243,14 +243,14 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 ---
-## 4. Recuperar una Categoría Eliminada
+## 4. Recuperar un Color Eliminado
 
 *  **Endpoint:** `PUT /products/color/recuperar/{id}`
-*  **Descripción:** Recupera una categoría que ha sido eliminada.
+*  **Descripción:** Recupera un color que ha sido eliminado.
 *  **Parámetros de Ruta:**
 * *  `id`: integer (obligatorio)
 *  **Respuestas:**
-*  **200 OK**: Categoría recuperada exitosamente.
+*  **200 OK**: Color recuperado exitosamente.
 ```json
 {
   "status": 200,
@@ -263,22 +263,22 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
 *  **400 Bad Request**: 
-* *  La categoría no está eliminada.
+* *  El color no está eliminado.
 ```json
 {
   "status": 400,
   "message": "Error: Bad Request.",
   "data": null,
-  "errors": "La categoría no está eliminada."
+  "errors": "El color no está eliminado."
 }
 ```
-* *  **404 Not Found**: El ID no corresponde a ninguna categoría.
+* *  **404 Not Found**: El ID no corresponde a ningun color.
 ```json
 {
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "errors": "No se encontró la categoría con el ID."
+  "errors": "No se encontró el color con el ID."
 }
 ```
 *  **500 Error inesperado**: Error en el servicio.
@@ -301,12 +301,12 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 ```
 ---
 
-## 5. Obtener Todas las Categorías
+## 5. Obtener Todos los Colores
 
 *  **Endpoint:** `GET /products/colors`
-*  **Descripción:** Obtiene una lista de todas las categorías.
+*  **Descripción:** Obtiene una lista de todos los colores.
 *  **Respuestas:**
-*  **200 OK**: Lista de categorías devuelta exitosamente.
+*  **200 OK**: Lista de colores devuelta exitosamente.
 ```json
 {
   "status": 200,
@@ -331,19 +331,19 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   "status": 400,
   "message": "Bad request",
   "data": null,
-  "errors": "No hay categorías creadas."
+  "errors": "No hay colores creados."
 }
 ```
 ---
 
-## 6. Obtener Categoría por ID
+## 6. Obtener Color por ID
 
 *  **Endpoint:** `GET /products/color/{id}`
-*  **Descripción:** Obtiene una categoría específica por su ID.
+*  **Descripción:** Obtiene un color específico por su ID.
 *  **Parámetros de Ruta:**
 **   `id`: integer (obligatorio)
 *  **Respuestas:**
-*  **200 OK**: Categoría devuelta exitosamente.
+*  **200 OK**: Color devuelto exitosamente.
 ```json
 {
   "status": 200,
@@ -356,13 +356,13 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 }
 ```
   *  **400 Bad Request**: 
-* * No se encontró la categoría con el ID.
+* * No se encontró el color con el ID.
 ```json
 {
   "status": 404,
   "message": "Error: Not Found",
   "data": null,
-  "errors": "No se encontró la categoría con el ID."
+  "errors": "No se encontró el color con el ID."
 }
 ```
 * * No se puede traer un objeto que está eliminado.
@@ -395,21 +395,21 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 
 # Testing
 
-## 1. POST: Crear una categoría
+## 1. POST: Crear un color
 
-### **Feature**: Crear una categoría  
-  Como administrador, quiero crear una categoría para que esté disponible en el sistema.
+### **Feature**: Crear un color
+  Como administrador, quiero crear un color para que esté disponible en el sistema.
 
 ### **Background**:
-  - **Given** El servicio de categorías está disponible
+  - **Given** El servicio de colores está disponible
 
 ### **Escenarios**:
 
-- **Scenario**: Enviar una categoría válida  
+- **Scenario**: Enviar un color válido  
   - **Given** Que el cuerpo del request contiene un nombre válido  
   - **When** Realizo un POST a `/products/color` con los datos  
   - **Then** La respuesta debe ser un código 201  
-  - **And** La respuesta debe contener un objeto de categoría creado  
+  - **And** La respuesta debe contener un objeto de color creado  
   - **And** El mensaje de respuesta debe ser "Created."
 
 **Probado**
@@ -418,7 +418,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
   - **Given** Que el cuerpo del request no contiene un nombre  
   - **When** Realizo un POST a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "No se envió un nombre para la categoría."
+  - **And** El mensaje de respuesta debe ser "No se envió un nombre para el color."
 
 **Probado**
 
@@ -431,19 +431,19 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 **Probado**
 
 - **Scenario**: Enviar un nombre que ya existe y está eliminado  
-  - **Given** Que el cuerpo del request contiene un nombre de una categoría eliminada  
+  - **Given** Que el cuerpo del request contiene un nombre de un color eliminado 
   - **When** Realizo un POST a `/products/color`  
   - **Then** La respuesta debe ser un código 201  
-  - **And** La categoría debe ser recuperada  
+  - **And** El color debe ser recuperado  
   - **And** El mensaje de respuesta debe ser "Created."
 
 **Probado**
 
 - **Scenario**: Enviar un nombre que ya existe y no está eliminado  
-  - **Given** Que el cuerpo del request contiene un nombre de una categoría existente no eliminada  
+  - **Given** Que el cuerpo del request contiene un nombre de un color existente no eliminado 
   - **When** Realizo un POST a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "Ya existe una categoría con este nombre."
+  - **And** El mensaje de respuesta debe ser "Ya existe un color con este nombre."
 
 **Probado**
 
@@ -457,7 +457,7 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 **Probado**
 
 - **Scenario**: Error inesperado durante la creación  
-  - **Given** Que el servicio de categorías falla inesperadamente  
+  - **Given** Que el servicio de color falla inesperadamente  
   - **When** Realizo un POST a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Error: Error inesperado."
@@ -474,46 +474,46 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 
 ---
 
-## 2. PUT: Actualizar una categoría
+## 2. PUT: Actualizar un color 
 
-### **Feature**: Actualizar una categoría  
-  Como administrador, quiero actualizar una categoría existente para mantener los datos actualizados en el sistema.
+### **Feature**: Actualizar un color
+  Como administrador, quiero actualizar un color existente para mantener los datos actualizados en el sistema.
 
 ### **Background**:
-  - **Given** El servicio de categorías está disponible
+  - **Given** El servicio de colores está disponible
 
 ### **Escenarios**:
 
-- **Scenario**: Actualizar una categoría válida  
+- **Scenario**: Actualizar un color válido  
   - **Given** Que el cuerpo del request contiene un ID válido y un nombre válido  
   - **When** Realizo un PUT a `/products/color` con los datos  
   - **Then** La respuesta debe ser un código 201  
-  - **And** La respuesta debe contener un objeto de categoría actualizado  
+  - **And** La respuesta debe contener un objeto de color actualizado  
   - **And** El mensaje de respuesta debe ser "Created."
 
 **Probado**
 
-- **Scenario**: Enviar una categoría sin ID  
+- **Scenario**: Enviar un color sin ID  
   - **Given** Que el cuerpo del request no contiene un ID  
   - **When** Realizo un PUT a `/products/color`  
   - **Then** La respuesta debe ser un código 404  
-  - **And** El mensaje de respuesta debe ser "El ID no corresponde a ninguna categoría."
+  - **And** El mensaje de respuesta debe ser "El ID no corresponde a ningun color."
 
 **Probado**
 
-- **Scenario**: Enviar una categoría con ID de una categoría eliminada  
-  - **Given** Que el cuerpo del request contiene un ID de una categoría eliminada  
+- **Scenario**: Enviar un color con ID de una color eliminado  
+  - **Given** Que el cuerpo del request contiene un ID de un color eliminado  
   - **When** Realizo un PUT a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "La categoría no se puede modificar debido a que se encuentra eliminada."
+  - **And** El mensaje de respuesta debe ser "El color no se puede modificar debido a que se encuentra eliminado."
 
 **Probado**
 
-- **Scenario**: Enviar una categoría sin nombre  
+- **Scenario**: Enviar un color sin nombre  
   - **Given** Que el cuerpo del request contiene un ID válido pero sin nombre  
   - **When** Realizo un PUT a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "La categoría debe tener un nombre."
+  - **And** El mensaje de respuesta debe ser "El color debe tener un nombre."
 
 **Probado**
 
@@ -525,11 +525,11 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 
 **Probado**
 
-- **Scenario**: Enviar un nombre de una categoría que ya existe  
-  - **Given** Que el cuerpo del request contiene un ID válido y un nombre de una categoría existente  
+- **Scenario**: Enviar un nombre de un color que ya existe  
+  - **Given** Que el cuerpo del request contiene un ID válido y un nombre de un color existente  
   - **When** Realizo un PUT a `/products/color`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "Ya existe una categoría con este nombre, no puede haber dos categorías con el mismo nombre."
+  - **And** El mensaje de respuesta debe ser "Ya existe un color con este nombre, no puede haber dos colores con el mismo nombre."
 
 **Probado**
 
@@ -543,42 +543,42 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 
 ---
 
-## 3. DELETE: Recuperar una categoría eliminada
+## 3. DELETE: Recuperar un color eliminado
 
-### **Feature**: Recuperar una categoría eliminada  
-  Como administrador, quiero recuperar una categoría eliminada para reutilizarla en el sistema.
+### **Feature**: Recuperar un color eliminado  
+  Como administrador, quiero recuperar un color eliminado para reutilizarlo en el sistema.
 
 ### **Background**:
-  - **Given** El servicio de categorías está disponible
+  - **Given** El servicio de colores está disponible
 
 ### **Escenarios**:
 
-- **Scenario**: Recuperar una categoría eliminada correctamente  
-  - **Given** Que la categoría con el ID proporcionado está eliminada  
+- **Scenario**: Recuperar un color eliminado correctamente  
+  - **Given** Que el color con el ID proporcionado está eliminado  
   - **When** Realizo un PUT a `/products/color/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 200  
   - **And** El mensaje de respuesta debe ser "OK."
 
 **Probado**
 
-- **Scenario**: Recuperar una categoría que no está eliminada  
-  - **Given** Que la categoría con el ID proporcionado no está eliminada  
+- **Scenario**: Recuperar un color que no está eliminado  
+  - **Given** Que el color con el ID proporcionado no está eliminado  
   - **When** Realizo un PUT a `/products/color/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El mensaje de respuesta debe ser "La categoría ya no se encuentra eliminada, se debe enviar el ID de una categoría eliminada."
+  - **And** El mensaje de respuesta debe ser "El color ya no se encuentra eliminado, se debe enviar el ID de un color eliminado."
 
 **Probado**
 
-- **Scenario**: Recuperar una categoría con un ID inexistente  
-  - **Given** Que no existe una categoría con el ID proporcionado  
+- **Scenario**: Recuperar un color con un ID inexistente  
+  - **Given** Que no existe un color con el ID proporcionado  
   - **When** Realizo un PUT a `/products/color/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 404  
-  - **And** El mensaje de respuesta debe ser "El ID no corresponde a ninguna categoría."
+  - **And** El mensaje de respuesta debe ser "El ID no corresponde a ningún color."
 
 **Probado**
 
 - **Scenario**: Error inesperado durante la recuperación  
-  - **Given** Que el servicio de categorías falla inesperadamente  
+  - **Given** Que el servicio de colores falla inesperadamente  
   - **When** Realizo un PUT a `/products/color/recuperar/{id}`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El mensaje de respuesta debe ser "Error: Error inesperado."
@@ -595,70 +595,70 @@ El modelo `Color` representa una entidad de una categoría en el sistema. A cont
 
 ---
 
-## 4. GET: Obtener todas las categorías
+## 4. GET: Obtener todos los colores
 
-### **Feature**: Obtener todas las categorías  
-  Como cliente, quiero obtener todas las categorías para ver las disponibles en el sistema.
+### **Feature**: Obtener todos los colores 
+  Como cliente, quiero obtener todos los colores para ver las disponibles en el sistema.
 
 ### **Escenarios**:
 
-- **Scenario**: Obtener todas las categorías exitosamente.  
+- **Scenario**: Obtener todos los colores exitosamente.  
   - **Given** Soy un cliente  
   - **When** Envío un GET a `/products/colors`  
   - **Then** La respuesta debe ser un código 200  
-  - **And** El cuerpo de la respuesta debe contener una lista de categorías  
-  - **And** Cada categoría debe tener atributos válidos como "id" y "nombre."
+  - **And** El cuerpo de la respuesta debe contener una lista de colores
+  - **And** Cada color debe tener atributos válidos como "id" y "nombre."
 
 **Probado**
 
-- **Scenario**: Obtener todas las categorías exitosamente  
+- **Scenario**: Obtener todos los colores exitosamente  
   - **Given** Soy un cliente  
-  - **And** No existe ninguna categoría
+  - **And** No existe ningún color
   - **When** Envío un GET a `/products/color/1`  
   - **Then** La respuesta debe ser un código 200  
   - **And** El cuerpo de la respuesta debe contener una lista vacía 
-  - **And** El cuerpo de la respuesta debe contener el mensaje "No hay categorías creadas."
+  - **And** El cuerpo de la respuesta debe contener el mensaje "No hay colores creados."
 
 **Probado**
 
 ---
 
-## 5. GET: Obtener categoría por ID
+## 5. GET: Obtener color por ID
 
-### **Feature**: Obtener categoría por ID  
-  Como cliente, quiero obtener una categoría por su ID para ver los detalles de la categoría específica.
+### **Feature**: Obtener color por ID  
+  Como cliente, quiero obtener un color por su ID para ver los detalles del color específico.
 
 ### **Escenarios**:
 
-- **Scenario**: Obtener categoría por ID exitosamente  
+- **Scenario**: Obtener color por ID exitosamente  
   - **Given** Soy un cliente  
-  - **And** Existe una categoría con el ID 1  
+  - **And** Existe un color con el ID 1  
   - **When** Envío un GET a `/products/color/1`  
   - **Then** La respuesta debe ser un código 200  
-  - **And** El cuerpo de la respuesta debe contener la categoría con ID 1  
-  - **And** La categoría debe tener un atributo válido "nombre."
+  - **And** El cuerpo de la respuesta debe contener el color con ID 1  
+  - **And** El color debe tener un atributo válido "nombre."
 
 **Probado**
 
-- **Scenario**: Obtener categoría con ID inexistente  
+- **Scenario**: Obtener color con ID inexistente  
   - **Given** Soy un cliente  
-  - **And** No existe una categoría con el ID 999  
+  - **And** No existe un color con el ID 999  
   - **When** Envío un GET a `/products/color/999`  
   - **Then** La respuesta debe ser un código 400  
-  - **And** El cuerpo de la respuesta debe contener el mensaje "No se encontró la categoría con el ID."
+  - **And** El cuerpo de la respuesta debe contener el mensaje "No se encontró el color con el ID."
 
 **Probado**
 
-- **Scenario**: Obtener categoría eliminada  
+- **Scenario**: Obtener color eliminado  
   - **Given** Soy un cliente  
-  - **And** Existe una categoría con el ID 2 pero está marcada como eliminada  
+  - **And** Existe un color con el ID 2 pero está marcada como eliminado  
   - **When** Envío un GET a `/products/color/2`  
   - **Then** La respuesta debe ser un código 400  
   - **And** El cuerpo de la respuesta debe contener el mensaje "No se puede traer un objeto que esté eliminado."
 
 **Probado**
 
-- **Scenario**: Obtener categoría con ID inválido  
+- **Scenario**: Obtener color con ID inválido  
   - **Given** Soy un cliente  
   - **When** Envío un GET a `/products/color/abc`  
   - **Then** La respuesta debe ser un código 400  
