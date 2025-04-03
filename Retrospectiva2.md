@@ -8,7 +8,6 @@ El objetivo principal es optimizar los procesos, la colaboración y la calidad d
 - Progresamos adecuadamente en el desarrollo del back y front, incluyendo sus respectivas pruebas.
 - Testing implementado.
 - Excelente ambiente de trabajo en equipo.
-- Recibimos un feedback positivo del cliente (¡Gracias, profes, los mejores!).
 - Recibimos un feedback positivo del cliente.
 - Manejo del riesgo adecuado, dado a que pudimos solucionar la salida de un integrante del grupo, 
 y solucionamos un inconveniente en el Sprint Review con el cliente.
@@ -22,7 +21,6 @@ y solucionamos un inconveniente en el Sprint Review con el cliente.
 - Planificación del sprint insuficiente.
 - Manejo de tiempos.
 - Sprint no terminado a tiempo.
-- Deuda tecnica obtenida en consecuencia por el punto anterior.
 
 ## 4. ¿Qué podemos mejorar?
 - Mejorar el Testing.
