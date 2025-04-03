@@ -1,0 +1,1 @@
+LINK PARA VISUALIZACIÓN EN NOTION: [Investigación IOT](https://www.notion.so/INVESTIGACI-N-IOT-124b3397e6c48039bddfc4229364e8c1?pvs=4)
