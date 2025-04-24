@@ -1,7 +1,7 @@
 ###                                                     ****HISTORIAS INCLUIDAS EN EL MVP****
 
 ### GESTIÓN DE PRODUCTOS
-### ~~USER 1 : ABM producto~~
+### USER 1 : ABM producto
 
 Como administrador, quiero poder agregar, modificar y eliminar productos al catálogo, incluyendo información detallada y fotos, para mantener actualizado el inventario.
 
@@ -32,7 +32,7 @@ Criterios de Aceptación:
     
 
 
-### USER 2: ~~ABM categoría~~
+### USER 2: ABM categoría
 
 Como administrador quiero registrar una nueva categoría de producto para poder categorizarlos.
 
@@ -143,7 +143,7 @@ Criterios de Aceptación:
     -Contraseña y confirmación de contraseña deben coincidir
 
 
-### ~~USER 9: Actualización de información personal~~
+###USER 9: Actualización de información personal
 
 Como cliente, quiero actualizar mi información personal y de contacto para asegurarme de que mis datos estén correctos.
 
