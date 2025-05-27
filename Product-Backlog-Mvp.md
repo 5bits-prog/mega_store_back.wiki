@@ -44,6 +44,8 @@ Criterios de aceptación:
 - Si se crea una nueva categoría con el mismo nombre de una ya eliminada anteriormente, se recuperará solo el nombre de la misma, es decir, no se creará una distinta (para evitar duplicaciones).
 - Si alguna categoría es eliminada, solo se ocultará el nombre de esta para poder ser recuperada en un futuro.
 - Debe ser posible editar una categoría.
+- Una categoría no podrá contener más de 100 caracteres
+- Una categoría no podrá estar vacía o tener espacios consecutivos
 
 ### USER 3: ~~ABM marca~~
 
